@@ -1,0 +1,23 @@
+{
+  "_notes": "Edit a value and run make_report.py again. Delete a line to have it worked out again.",
+  "opponent": "Wandsworth",
+  "date": "2026-11-07",
+  "goals_against": {
+    "1st half": 0,
+    "2nd half": 1
+  },
+  "goalkeeper": "Sean Foster",
+  "first_half_direction": "right-to-left",
+  "opposition_goals": [
+    {
+      "minute": 93,
+      "second": 28,
+      "period": "2nd half",
+      "shirt": 7
+    }
+  ],
+  "notes": [
+    "Hammersmith attacked right to left in the first half and left to right in the second; the maps, thirds and zones in this report follow that direction.",
+    "Wandsworth's only goal (93:28, second half, their jersey #7) is not part of the event log; it was added by the analyst, so the final score is 2-1. Sami Omaar's shirt number was corrected from #13 to #15 in both logs."
+  ]
+}

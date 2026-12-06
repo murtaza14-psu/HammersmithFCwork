@@ -1,0 +1,8 @@
+Sub Kay #4 off: sub_in Oscar Quaye -> Charles Frimpong; time 64:58 -> 66:00
+Sub Charles #12 off / Tom McGivern on: time 64:58 -> 62:06
+Deleted sub row 79:29 Oscar Quaye off -> Nick Wharton on
+Deleted sub row 79:29 Nick Wharton off -> Charles Frimpong on
+Retag 77:37 2nd half Duel: Oscar Quaye #14 -> Charles Frimpong #12
+Retag 76:35 2nd half Duel: Oscar Quaye #14 -> Charles Frimpong #12
+Retag 67:19 2nd half Duel: Oscar Quaye #14 -> Charles Frimpong #12
+Passing log names (player+receiver cells): Stavros->Stavros Akriviadis x63, Quaye->Oscar Quaye x14, Charless Frimpong->Charles Frimpong x47, Isiah->Isiah Fraser x42, Aaron->Aaron McGuigan x29, Azer->Azer Sedrak x66, Tom->Tom McGivern x12

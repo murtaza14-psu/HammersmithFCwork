@@ -1,0 +1,295 @@
+match_minute,match_second,period,event_type,team_name,player_name,jersey_number,pitch_x,pitch_y,chain_number,pass_in_chain,chain_length,chain_outcome,receiver_name,receiver_jersey
+86,5,2nd half,Goal,Hammersmith Smith FC 2nd Half,,,0.12555066079295155,0.6030405405405406,59,,1,Goal,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.1420704845814978,0.7989864864864865,59,1,1,Goal,,
+85,53,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,58,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.17290748898678415,0.7871621621621622,58,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.737885462555066,0.5067567567567568,58,1,2,Them,Winsbury,14
+85,23,2nd half,Stoppage,Hammersmith Smith FC 2nd Half,,,,,57,,1,Stoppage,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.8381057268722467,0.3952702702702703,57,1,1,Stoppage,,
+84,57,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,56,,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.6607929515418502,0.8293918918918919,56,2,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.7555066079295154,0.8175675675675675,56,1,2,Out of play,Tom,3
+84,20,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,55,,1,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.3392070484581498,0.7297297297297297,55,1,1,Them,,
+84,7,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.13325991189427314,0.41216216216216217,54,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.2753303964757709,0.31756756756756754,54,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.3898678414096916,0.15371621621621623,54,1,2,Shot,Winsbury,14
+83,39,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,53,,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.2643171806167401,0.17398648648648649,53,2,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8557268722466961,0.4375,53,1,2,Out of play,Azer,9
+83,5,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.1354625550660793,0.3902027027027027,52,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.2566079295154185,0.3547297297297297,52,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8623348017621145,0.6148648648648649,52,1,2,Shot,Winsbury,14
+81,49,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.18612334801762115,0.34628378378378377,51,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.10462555066079295,0.19594594594594594,51,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3997797356828194,0.2905405405405405,51,1,2,Shot,Azer,9
+80,39,2nd half,Goal,Hammersmith Smith FC 2nd Half,,,0.22026431718061673,0.3952702702702703,50,,1,Goal,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.3623348017621145,0.2989864864864865,50,1,1,Goal,,
+80,35,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,49,,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5715859030837004,0.34121621621621623,49,7,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8557268722466961,0.4391891891891892,49,6,7,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.7081497797356828,0.36655405405405406,49,5,7,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.8359030837004405,0.38006756756756754,49,4,7,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8469162995594713,0.6266891891891891,49,3,7,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.776431718061674,0.8006756756756757,49,2,7,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.7940528634361234,0.652027027027027,49,1,7,Them,Tom,3
+79,23,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,48,,19,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.34801762114537443,0.6942567567567568,48,19,19,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.4052863436123348,0.7449324324324325,48,18,19,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.2907488986784141,0.839527027027027,48,17,19,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.3381057268722467,0.7195945945945946,48,16,19,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.539647577092511,0.7246621621621622,48,15,19,Them,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6255506607929515,0.5878378378378378,48,14,19,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6200440528634361,0.7179054054054054,48,13,19,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.4185022026431718,0.7280405405405406,48,12,19,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.39537444933920707,0.847972972972973,48,11,19,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.6453744493392071,0.6199324324324325,48,10,19,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.7334801762114538,0.7179054054054054,48,9,19,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6883259911894273,0.6908783783783784,48,8,19,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.789647577092511,0.768581081081081,48,7,19,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.6905286343612335,0.7364864864864865,48,6,19,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.6574889867841409,0.8226351351351351,48,5,19,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8612334801762115,0.6148648648648649,48,4,19,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.8270925110132159,0.36824324324324326,48,3,19,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8370044052863436,0.5405405405405406,48,2,19,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.829295154185022,0.7702702702702703,48,1,19,Them,Sean,1
+77,47,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,47,,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6806167400881057,0.34459459459459457,47,5,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8116740088105727,0.46959459459459457,47,4,5,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6574889867841409,0.24324324324324326,47,3,5,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6861233480176211,0.3885135135135135,47,2,5,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.697136563876652,0.23310810810810811,47,1,5,Them,Kofi G,13
+77,2,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,46,,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3524229074889868,0.5929054054054054,46,2,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6541850220264317,0.6570945945945946,46,1,2,Out of play,Jamo,6
+75,20,2nd half,Stoppage,Hammersmith Smith FC 2nd Half,,,,,45,,2,Stoppage,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.552863436123348,0.7077702702702703,45,2,2,Stoppage,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6508810572687225,0.6570945945945946,45,1,2,Stoppage,Oli B,8
+74,57,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,44,,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3854625550660793,0.6114864864864865,44,7,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5803964757709251,0.6368243243243243,44,6,7,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6453744493392071,0.5152027027027027,44,5,7,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5881057268722467,0.7043918918918919,44,4,7,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4129955947136564,0.7347972972972973,44,3,7,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.3755506607929515,0.8226351351351351,44,2,7,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3491189427312775,0.6114864864864865,44,1,7,Them,Tom,3
+74,37,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,43,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.46145374449339205,0.46452702702702703,43,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5462555066079295,0.5641891891891891,43,1,2,Them,Dan,10
+74,24,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,42,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.4041850220264317,0.2922297297297297,42,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.3436123348017621,0.20945945945945946,42,1,2,Them,Dan,10
+74,13,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,41,,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4041850220264317,0.2956081081081081,41,7,7,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.381057268722467,0.3125,41,6,7,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.3711453744493392,0.20439189189189189,41,5,7,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.5451541850220264,0.46621621621621623,41,4,7,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.6299559471365639,0.5168918918918919,41,3,7,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5759911894273128,0.5253378378378378,41,2,7,Them,Joycey,7
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.7059471365638766,0.6216216216216216,41,1,7,Them,Oli B,8
+73,35,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,40,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.32929515418502203,0.30067567567567566,40,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.3755506607929515,0.3530405405405405,40,1,2,Them,Azer,9
+73,19,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,39,,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.30947136563876654,0.6165540540540541,39,3,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3700440528634361,0.6486486486486487,39,2,3,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3799559471365639,0.6216216216216216,39,1,3,Them,Oli B,8
+71,18,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,38,,1,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.44052863436123346,0.7432432432432432,38,1,1,Out of play,,
+69,55,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,37,,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.6464757709251101,0.22804054054054054,37,6,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6574889867841409,0.34121621621621623,37,5,6,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6343612334801763,0.5,37,4,6,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6574889867841409,0.652027027027027,37,3,6,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6145374449339207,0.38175675675675674,37,2,6,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.6156387665198237,0.6131756756756757,37,1,6,Them,Oli B,8
+69,17,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,36,,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.32709251101321585,0.16385135135135134,36,6,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.41740088105726875,0.32094594594594594,36,5,6,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.670704845814978,0.27533783783783783,36,4,6,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.75,0.47635135135135137,36,3,6,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6123348017621145,0.7128378378378378,36,2,6,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.34801762114537443,0.8175675675675675,36,1,6,Them,Kofi G,13
+68,16,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,35,,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.2698237885462555,0.6013513513513513,35,4,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3436123348017621,0.6334459459459459,35,3,4,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.45704845814977973,0.5219594594594594,35,2,4,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.36123348017621143,0.6858108108108109,35,1,4,Them,Oli B,8
+67,37,2nd half,Stoppage,Hammersmith Smith FC 2nd Half,,,,,34,,4,Stoppage,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.3733480176211454,0.6368243243243243,34,4,4,Stoppage,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6321585903083701,0.714527027027027,34,3,4,Stoppage,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.748898678414097,0.5135135135135135,34,2,4,Stoppage,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.43942731277533037,0.3091216216216216,34,1,4,Stoppage,Sean,1
+67,14,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,33,,10,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.27422907488986786,0.3344594594594595,33,10,10,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.42951541850220265,0.6807432432432432,33,9,10,Them,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5451541850220264,0.668918918918919,33,8,10,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.5418502202643172,0.36486486486486486,33,7,10,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.3634361233480176,0.5236486486486487,33,6,10,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.39537444933920707,0.7533783783783784,33,5,10,Them,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.34691629955947134,0.8496621621621622,33,4,10,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4107929515418502,0.5422297297297297,33,3,10,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.5033039647577092,0.36317567567567566,33,2,10,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.32929515418502203,0.5422297297297297,33,1,10,Them,Rory,11
+66,35,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,32,,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.29295154185022027,0.44256756756756754,32,5,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.30616740088105726,0.6165540540540541,32,4,5,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.2422907488986784,0.847972972972973,32,3,5,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.3303964757709251,0.6993243243243243,32,2,5,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.44162995594713655,0.7567567567567568,32,1,5,Them,Joycey,7
+66,4,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,31,,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.3513215859030837,0.2685810810810811,31,3,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.3799559471365639,0.1570945945945946,31,2,3,Them,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6563876651982379,0.3141891891891892,31,1,3,Them,Angus,4
+65,46,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,30,,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5308370044052864,0.2635135135135135,30,4,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.3579295154185022,0.28378378378378377,30,3,4,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.44273127753303965,0.15202702702702703,30,2,4,Them,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5330396475770925,0.21452702702702703,30,1,4,Them,Angus,4
+65,16,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.15859030837004406,0.5118243243243243,29,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.14427312775330398,0.24493243243243243,29,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.08259911894273128,0.13682432432432431,29,1,2,Shot,Dan,10
+64,58,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,28,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.3436123348017621,0.6469594594594594,28,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6442731277533039,0.6402027027027027,28,1,2,Them,Joycey,7
+64,36,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,27,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.2422907488986784,0.3327702702702703,27,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.33590308370044053,0.24662162162162163,27,1,2,Them,Winsbury,14
+64,28,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,26,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.5605726872246696,0.33952702702702703,26,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.45484581497797355,0.2905405405405405,26,1,2,Them,Dan,10
+63,38,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,25,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.5286343612334802,0.2533783783783784,25,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.44383259911894274,0.2635135135135135,25,1,2,Them,Rory,11
+63,27,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,24,,8,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.46806167400881055,0.1554054054054054,24,8,8,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6431718061674009,0.13851351351351351,24,7,8,Them,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.7676211453744494,0.3125,24,6,8,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6916299559471366,0.643581081081081,24,5,8,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.7433920704845814,0.8327702702702703,24,4,8,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6784140969162996,0.5287162162162162,24,3,8,Them,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.7654185022026432,0.6300675675675675,24,2,8,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8006607929515418,0.4864864864864865,24,1,8,Them,Kofi G,13
+62,42,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.17731277533039647,0.41385135135135137,23,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.17180616740088106,0.7466216216216216,23,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.3909691629955947,0.7483108108108109,23,1,2,Shot,Joycey,7
+60,14,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,22,,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6751101321585903,0.4155405405405405,22,3,3,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.7213656387665198,0.6030405405405406,22,2,3,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.5649779735682819,0.2652027027027027,22,1,3,Them,Sean,1
+59,23,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.22797356828193832,0.30236486486486486,21,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.15969162995594713,0.3158783783783784,21,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.10022026431718062,0.14695945945945946,21,1,2,Shot,Angus,4
+58,57,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,20,,1,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.08920704845814978,0.8716216216216216,20,1,1,Them,,
+58,29,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.16519823788546256,0.527027027027027,19,,6,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.20044052863436124,0.3141891891891892,19,6,6,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.40748898678414097,0.7381756756756757,19,5,6,Shot,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4460352422907489,0.5675675675675675,19,4,6,Shot,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5044052863436124,0.4543918918918919,19,3,6,Shot,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.4129955947136564,0.7212837837837838,19,2,6,Shot,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.41519823788546256,0.6773648648648649,19,1,6,Shot,Joycey,7
+58,4,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,18,,1,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.5187224669603524,0.731418918918919,18,1,1,Them,,
+57,35,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.19273127753303965,0.48986486486486486,17,,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.13876651982378854,0.38006756756756754,17,7,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3381057268722467,0.44932432432432434,17,6,7,Shot,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.3535242290748899,0.49324324324324326,17,5,7,Shot,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5969162995594713,0.6047297297297297,17,4,7,Shot,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.32158590308370044,0.5709459459459459,17,3,7,Shot,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3656387665198238,0.7871621621621622,17,2,7,Shot,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.34251101321585903,0.7077702702702703,17,1,7,Shot,Oli B,8
+57,13,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,16,,1,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3392070484581498,0.8175675675675675,16,1,1,Them,,
+56,9,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.30066079295154186,0.31756756756756754,15,,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3711453744493392,0.35135135135135137,15,7,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.42951541850220265,0.3277027027027027,15,6,7,Shot,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.4008810572687225,0.4172297297297297,15,5,7,Shot,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.5231277533039648,0.16385135135135134,15,4,7,Shot,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6431718061674009,0.15371621621621623,15,3,7,Shot,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.7048458149779736,0.4543918918918919,15,2,7,Shot,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8171806167400881,0.46114864864864863,15,1,7,Shot,Rory,11
+55,21,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,14,,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.31497797356828194,0.6790540540540541,14,6,6,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6795154185022027,0.49155405405405406,14,5,6,Them,Joycey,7
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.6178414096916299,0.32263513513513514,14,4,6,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.7720264317180616,0.30574324324324326,14,3,6,Them,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8370044052863436,0.44256756756756754,14,2,6,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.8469162995594713,0.7702702702702703,14,1,6,Them,Sean,1
+54,31,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.1949339207048458,0.33783783783783783,13,,10,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.2301762114537445,0.4189189189189189,13,10,10,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.2786343612334802,0.5692567567567568,13,9,10,Shot,Joycey,7
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.27422907488986786,0.6148648648648649,13,8,10,Shot,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.3997797356828194,0.6672297297297297,13,7,10,Shot,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.42951541850220265,0.27533783783783783,13,6,10,Shot,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.3370044052863436,0.16722972972972974,13,5,10,Shot,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3634361233480176,0.35135135135135137,13,4,10,Shot,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.3755506607929515,0.28716216216216217,13,3,10,Shot,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5627753303964758,0.49493243243243246,13,2,10,Shot,Azer,9
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.3535242290748899,0.8023648648648649,13,1,10,Shot,Oli B,8
+53,33,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,12,,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3766519823788546,0.34797297297297297,12,2,2,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.30947136563876654,0.27702702702702703,12,1,2,Out of play,Oli B,8
+53,24,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,11,,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.29625550660792954,0.1875,11,5,5,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.579295154185022,0.16722972972972974,11,4,5,Them,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6211453744493393,0.3766891891891892,11,3,5,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5914096916299559,0.2905405405405405,11,2,5,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6200440528634361,0.38006756756756754,11,1,5,Them,Oli B,8
+52,39,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,10,,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.4922907488986784,0.7280405405405406,10,4,4,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4592511013215859,0.5067567567567568,10,3,4,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3755506607929515,0.6756756756756757,10,2,4,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.3634361233480176,0.49493243243243246,10,1,4,Them,Jamo,6
+52,15,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,9,,11,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.44933920704845814,0.7381756756756757,9,11,11,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6398678414096917,0.4847972972972973,9,10,11,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.7973568281938326,0.5912162162162162,9,9,11,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.802863436123348,0.22804054054054054,9,8,11,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6828193832599119,0.16722972972972974,9,7,11,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6464757709251101,0.36993243243243246,9,6,11,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.7742290748898678,0.30405405405405406,9,5,11,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.8039647577092511,0.5557432432432432,9,4,11,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Dan,10,0.6178414096916299,0.5929054054054054,9,3,11,Them,Sean,1
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.6806167400881057,0.6486486486486487,9,2,11,Them,Dan,10
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Sean,1,0.7389867841409692,0.6300675675675675,9,1,11,Them,Rory,11
+50,27,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.19383259911894274,0.3158783783783784,8,,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.28854625550660795,0.31925675675675674,8,2,2,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.3711453744493392,0.19763513513513514,8,1,2,Shot,Winsbury,14
+49,32,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.197136563876652,0.5540540540540541,7,,1,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.2533039647577093,0.7635135135135135,7,1,1,Shot,,
+49,3,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.1685022026431718,0.40202702702702703,6,,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.10682819383259912,0.34966216216216217,6,7,7,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.31497797356828194,0.6469594594594594,6,6,7,Shot,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.32709251101321585,0.7263513513513513,6,5,7,Shot,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.4008810572687225,0.7618243243243243,6,4,7,Shot,Joycey,7
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Tom,3,0.6167400881057269,0.8327702702702703,6,3,7,Shot,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.5936123348017621,0.7162162162162162,6,2,7,Shot,Tom,3
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.6343612334801763,0.6638513513513513,6,1,7,Shot,Rory,11
+48,33,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,5,,1,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6101321585903083,0.7364864864864865,5,1,1,Them,,
+47,55,2nd half,Out of play,Hammersmith Smith FC 2nd Half,,,,,4,,1,Out of play,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.3986784140969163,0.7381756756756757,4,1,1,Out of play,,
+47,35,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,3,,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5638766519823789,0.6959459459459459,3,2,2,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.460352422907489,0.7922297297297297,3,1,2,Them,Oli B,8
+46,30,2nd half,Shot,Hammersmith Smith FC 2nd Half,,,0.1277533039647577,0.6131756756756757,2,,4,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.27312775330396477,0.19256756756756757,2,4,4,Shot,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.3601321585903084,0.19932432432432431,2,3,4,Shot,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.26762114537444937,0.15878378378378377,2,2,4,Shot,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Azer,9,0.22797356828193832,0.16554054054054054,2,1,4,Shot,Angus,4
+46,13,2nd half,Them,Hammersmith Smith FC 2nd Half,,,,,1,,14,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.6112334801762115,0.30236486486486486,1,14,14,Them,,
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.6024229074889867,0.17905405405405406,1,13,14,Them,Jamo,6
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.6453744493392071,0.2989864864864865,1,12,14,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Angus,4,0.5881057268722467,0.21621621621621623,1,11,14,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Kofi G,13,0.5671806167400881,0.3277027027027027,1,10,14,Them,Angus,4
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.6321585903083701,0.6266891891891891,1,9,14,Them,Kofi G,13
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Joycey,7,0.6013215859030837,0.6925675675675675,1,8,14,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.6244493392070485,0.6199324324324325,1,7,14,Them,Joycey,7
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.5627753303964758,0.4543918918918919,1,6,14,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.4834801762114537,0.5016891891891891,1,5,14,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Rory,11,0.6541850220264317,0.5658783783783784,1,4,14,Them,Winsbury,14
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Oli B,8,0.6729074889867841,0.4222972972972973,1,3,14,Them,Rory,11
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Jamo,6,0.6222466960352423,0.4864864864864865,1,2,14,Them,Oli B,8
+,,2nd half,Pass,Hammersmith Smith FC 2nd Half,Winsbury,14,0.4944933920704846,0.47466216216216217,1,1,14,Them,Jamo,6

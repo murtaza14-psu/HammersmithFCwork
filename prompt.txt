@@ -1,0 +1,88 @@
+You are working in a project folder that contains:
+- /wandsworth/ — a complete, working match report pipeline (benchmark)
+- /polytechnic/ — raw data files for the new match (events + passing CSVs)
+
+---
+
+## PHASE 1 — UNDERSTAND THE BENCHMARK
+
+Analyze the /wandsworth/ folder completely before writing a single line of code.
+Map out:
+1. Every input file and its schema
+2. Every calculated datapoint (how it is derived from raw data, step by step)
+3. Every visual: type, data source, colors, legend text, axis labels, font sizes
+4. The exact layout of report.pdf: page order, section order, element positions
+5. The pitch.svg file — note its exact path; it must be reused unchanged
+
+Do not proceed to Phase 2 until you can describe every element above.
+
+---
+
+## PHASE 2 — DATA CLEANING (POLYTECHNIC FILES)
+
+Apply these rules to the polytechnic data before any calculation:
+
+1. PLAYER NAMES & JERSEY NUMBERS: The events file is ground truth.
+   Map passing file player names to the closest match in the events file
+   (fuzzy match on name, then confirm jersey number). Log every mapping made.
+
+2. GOALS: Events file is ground truth. Do not use passing file goal records.
+
+3. SHOTS: Union of both files. If a shot appears in one file but not the other,
+   include it. Never discard a shot. Log any shot found only in one file.
+
+4. JERSEY 11 SUBSTITUTION: Jersey 11 comes off at 45' and comes back on later.
+   Treat these as two separate spells. Stats should cover total minutes across
+   both spells. Do not double-count.
+
+5. FINAL SCORE: Hammersmith 5 – 3 Polytechnic. If your goal tally from the
+   data does not match this, flag it and do not silently override — stop and
+   report the discrepancy.
+
+After cleaning, output a data_validation.txt that lists:
+- Final player roster with jersey numbers (from events file)
+- Total goals, assists, shots per player
+- Substitution timeline
+- Any discrepancy between files and how it was resolved
+
+---
+
+## PHASE 3 — BUILD THE REPORT
+
+Reproduce the wandsworth report exactly:
+- Same folder structure as /wandsworth/
+- Same script structure and naming conventions
+- Same pitch.svg (copy from wandsworth, do not regenerate)
+- Same visual types, colors, legend text, axis labels, font sizes
+- Same page layout and section order
+- Same text format (no additions, no extra sections, no extra datapoints)
+
+Output:
+1. /polytechnic/report/ — exact format match to wandsworth
+2. /polytechnic/report/ — same content, editable Word format
+
+---
+
+## PHASE 4 — VERIFICATION REPORT
+
+After generating the report, produce /polytechnic/report/verification.pdf.
+
+For every number and every visual in report.pdf:
+- State the source rows/columns in the raw data
+- Show the calculation
+- Confirm the number in the report matches the calculation
+- For graphs: sample at least 3 data points per visual and verify them
+
+End with a summary table: PASS / FAIL / FLAG for each element.
+State clearly: "All verified elements in this report are consistent with
+the source data files."
+
+---
+
+## CONSTRAINTS
+- No text, visuals, or datapoints beyond what exists in the wandsworth report
+- No placeholder values — if data is missing, flag it, do not estimate
+- PDF must render without overflow, clipping, or truncation
+- All file paths must be relative (not hardcoded absolute paths)
+- Commit all intermediate files (cleaned data, figures) to the folder so
+  the pipeline is fully reproducible

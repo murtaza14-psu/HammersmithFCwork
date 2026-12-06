@@ -1,0 +1,3722 @@
+{
+ "A": {
+  "cells": 1318,
+  "mismatches": [],
+  "by_table": {
+   "Overview (by half)": [
+    30,
+    0
+   ],
+   "By 15-minute period": [
+    66,
+    0
+   ],
+   "General": [
+    24,
+    0
+   ],
+   "Chance creation": [
+    12,
+    0
+   ],
+   "Defence": [
+    15,
+    0
+   ],
+   "Transitions": [
+    4,
+    0
+   ],
+   "Duels": [
+    9,
+    0
+   ],
+   "Possession": [
+    6,
+    0
+   ],
+   "Substitutions": [
+    28,
+    0
+   ],
+   "Player stats": [
+    212,
+    0
+   ],
+   "Passing by player": [
+    191,
+    0
+   ],
+   "Goalkeeper saves": [
+    16,
+    0
+   ],
+   "Passing": [
+    33,
+    0
+   ],
+   "Passing chains": [
+    30,
+    0
+   ],
+   "Chains by length": [
+    73,
+    0
+   ],
+   "Longest chains": [
+    48,
+    0
+   ],
+   "Who ended the chains": [
+    94,
+    0
+   ],
+   "Key pass list": [
+    91,
+    0
+   ],
+   "Shots KPI": [
+    5,
+    0
+   ],
+   "Shots by player": [
+    35,
+    0
+   ],
+   "Shot list": [
+    102,
+    0
+   ],
+   "Goalkeeper stats": [
+    9,
+    0
+   ],
+   "Aaron distribution": [
+    12,
+    0
+   ],
+   "Passing KPI strip": [
+    6,
+    0
+   ],
+   "Passing by 15-minute period": [
+    72,
+    0
+   ],
+   "Chains started": [
+    9,
+    0
+   ],
+   "Combinations": [
+    10,
+    0
+   ],
+   "Corners": [
+    11,
+    0
+   ],
+   "Fouls and offsides": [
+    65,
+    0
+   ]
+  },
+  "numeric_cells_in_tables": 938
+ },
+ "A2_cells_available": 1059,
+ "A2": {
+  "planted": 100,
+  "detected": 100,
+  "planted_data": 89,
+  "detected_data": 89,
+  "missed": []
+ },
+ "B": {
+  "X0": {
+   "name": "Passing-log structure (receiver = next passer, one missed pass per chain, last pass only, ...)",
+   "n": 99,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.9626454664260378,
+    1.0
+   ]
+  },
+  "X1": {
+   "name": "Chain end falls while the possession log has Hammersmith in possession (previous 8 s)",
+   "n": 99,
+   "fail": 5,
+   "items": [
+    "chain 27 (20:36, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "chain 51 (45:24, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "chain 79 (77:58, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "chain 86 (85:52, Them): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "chain 98 (94:59, Them): possession log shows no Hammersmith possession in the 8 s before the chain end"
+   ],
+   "pass_rate": 0.9494949494949495,
+   "ci": [
+    0.8871714641821189,
+    0.9782370864433088
+   ]
+  },
+  "X2": {
+   "name": "After a chain ended in a loss / out / stoppage, the possession log leaves Hammersmith within 10 s",
+   "n": 86,
+   "fail": 7,
+   "items": [
+    "chain 17 (12:56, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 18 (13:03, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 30 (22:01, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 64 (61:00, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 66 (61:51, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 69 (64:15, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "chain 95 (92:47, Them): possession log still shows Hammersmith for 10 s after the chain end"
+   ],
+   "pass_rate": 0.9186046511627907,
+   "ci": [
+    0.8413964054350904,
+    0.9600140770140196
+   ]
+  },
+  "X3": {
+   "name": "Shot / goal chain ends match an event-log shot or goal (same player, within 5 s, same type)",
+   "n": 13,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.7718981569447084,
+    1.0
+   ]
+  },
+  "X18": {
+   "name": "Goal assists agree between the logs (last passer of the goal chain = event-log assist)",
+   "n": 5,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.565508505247919,
+    1.0000000000000002
+   ]
+  },
+  "X3b": {
+   "name": "Event-log shots with no passing chain (informational)",
+   "n": 17,
+   "fail": 4,
+   "items": [
+    "1st half 46:40 Azer (off_target)",
+    "1st half 42:25 Azer (on_target)",
+    "1st half 32:51 Oscar K (blocked)",
+    "1st half 29:02 Ruaridh (off_target)"
+   ],
+   "pass_rate": 0.7647058823529411,
+   "ci": [
+    0.5273775411082839,
+    0.9044511092832406
+   ]
+  },
+  "X4": {
+   "name": "After a Hammersmith interception the possession log shows Hammersmith with the ball (within 10 s)",
+   "n": 59,
+   "fail": 22,
+   "items": [
+    "2nd half 91:26 James: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 87:08 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 80:04 Charles: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 78:33 Charlie: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 77:56 James: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 76:58 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 76:45 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 71:32 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 71:15 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 70:59 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 68:16 Kofi G: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 67:36 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 51:20 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "2nd half 51:13 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 40:57 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 37:12 Charles: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 28:24 Ruaridh: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 20:31 Charlie: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 15:26 Oscar K: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 14:02 Nick: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 4:36 Ruaridh: possession log never shows Hammersmith in the 10 s after the interception",
+    "1st half 4:27 James: possession log never shows Hammersmith in the 10 s after the interception"
+   ],
+   "pass_rate": 0.6271186440677966,
+   "ci": [
+    0.49953356682142125,
+    0.7391618196741485
+   ]
+  },
+  "X5": {
+   "name": "Substitutions fall inside out-of-play spells (+/-10 s)",
+   "n": 4,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.5100999795960008,
+    1.0
+   ]
+  },
+  "X6": {
+   "name": "Corners follow an out-of-play spell; fouls / offsides by Hammersmith hand the ball over",
+   "n": 21,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.8453561767357979,
+    0.9999999999999998
+   ]
+  },
+  "X7": {
+   "name": "Events and passes are by players who are on the pitch (given the substitutions)",
+   "n": 479,
+   "fail": 1,
+   "items": [
+    "event 90:46 Foul by Azer who is not on the pitch"
+   ],
+   "pass_rate": 0.9979123173277662,
+   "ci": [
+    0.9882702352744467,
+    0.9996313871209728
+   ]
+  },
+  "X8": {
+   "name": "All coordinates are inside the pitch",
+   "n": 471,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.9919097231582069,
+    1.0
+   ]
+  },
+  "X9": {
+   "name": "Shots recorded from the defending half or the centre circle (unusual; verify on video)",
+   "n": 17,
+   "fail": 2,
+   "items": [
+    "1st half 46:40 Azer (off_target): shot recorded 58 m from goal (attack_x 0.45)",
+    "1st half 29:02 Ruaridh (off_target): shot recorded 64 m from goal (attack_x 0.39)"
+   ],
+   "pass_rate": 0.8823529411764706,
+   "ci": [
+    0.6566315750229009,
+    0.9671209199870792
+   ]
+  },
+  "X10": {
+   "name": "Goalkeeper's passes start in his own half",
+   "n": 21,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.8453561767357979,
+    0.9999999999999998
+   ]
+  },
+  "X11": {
+   "name": "Consecutive completed passes are less than 55 m apart (assumed 105 x 68 m pitch)",
+   "n": 212,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.9822017627741826,
+    1.0
+   ]
+  },
+  "X12": {
+   "name": "Missed-pass end points agree with the reason ('out' near the boundary)",
+   "n": 41,
+   "fail": 3,
+   "items": [
+    "chain 49 (43:32): 'out' but the end point is 9+ m inside the pitch",
+    "chain 27 (20:36): 'out' but the end point is 13+ m inside the pitch",
+    "chain 1 (0:08): 'out' but the end point is 11+ m inside the pitch"
+   ],
+   "pass_rate": 0.926829268292683,
+   "ci": [
+    0.8057225998278871,
+    0.9748026267474359
+   ]
+  },
+  "X13": {
+   "name": "Chain numbers run in time order",
+   "n": 99,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.9626454664260378,
+    1.0
+   ]
+  },
+  "X14": {
+   "name": "No duplicated rows, and one player is not in two places at once (>8 m/s)",
+   "n": 517,
+   "fail": 0,
+   "items": [],
+   "pass_rate": 1.0,
+   "ci": [
+    0.9926242450679822,
+    1.0
+   ]
+  },
+  "X15": {
+   "name": "Event-log rows are in newest-first order",
+   "n": 516,
+   "fail": 2,
+   "items": [
+    "rows 148 and 149 of the file are out of order (64:48 then 64:52; the file is newest-first)",
+    "rows 244 and 245 of the file are out of order (46:37 then 46:40; the file is newest-first)"
+   ],
+   "pass_rate": 0.9961240310077519,
+   "ci": [
+    0.9859789575546037,
+    0.9989364474456888
+   ]
+  },
+  "X16": {
+   "name": "Hammersmith possession spells of 10 s or more contain a passing chain (coverage of the passing log)",
+   "n": 61,
+   "fail": 5,
+   "items": [
+    "1st half 40:21-40:31 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "2nd half 67:19-67:29 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "2nd half 69:24-69:37 (13 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "2nd half 72:56-73:07 (11 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "2nd half 78:49-78:59 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log"
+   ],
+   "pass_rate": 0.9180327868852459,
+   "ci": [
+    0.8220511457586209,
+    0.9644809570889336
+   ]
+  },
+  "X17": {
+   "name": "Possession passing from Hammersmith to Enfield Old is explained by a 'Them' / 'Missed pass' chain (+/-12 s)",
+   "n": 56,
+   "fail": 10,
+   "items": [
+    "1st half 14:36: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 28:21: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 34:10: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 34:23: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 42:19: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 42:28: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "1st half 42:45: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "2nd half 67:29: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "2nd half 75:00: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "2nd half 95:39: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s"
+   ],
+   "pass_rate": 0.8214285714285714,
+   "ci": [
+    0.7015856902425105,
+    0.9000025025865582
+   ]
+  },
+  "oop": {
+   "oop": 2915,
+   "total": 5754
+  }
+ },
+ "B2": {
+  "X4": [
+   26,
+   1
+  ],
+  "X6corners": [
+   13,
+   0
+  ],
+  "X5": [
+   2,
+   0
+  ],
+  "oop_share": 30.310077519379846,
+  "oop_mean": 17.377777777777776,
+  "oop_spells": 90,
+  "X1": [
+   128,
+   8
+  ],
+  "X2": [
+   91,
+   16
+  ],
+  "n_interceptions": 26
+ },
+ "C": [
+  {
+   "kind": "Wrong passer name (passing log)",
+   "n": 60,
+   "detected": 43,
+   "rate": 0.7166666666666667,
+   "ci": [
+    0.5923247495026484,
+    0.8149332139569141
+   ],
+   "by_test": {
+    "X7": 13,
+    "X0": 36,
+    "X10": 3,
+    "X18": 1
+   }
+  },
+  {
+   "kind": "Pass wrongly marked missed",
+   "n": 60,
+   "detected": 60,
+   "rate": 1.0,
+   "ci": [
+    0.939826069522067,
+    0.9999999999999998
+   ],
+   "by_test": {
+    "X0": 60
+   }
+  },
+  {
+   "kind": "Missed pass: wrong reason",
+   "n": 60,
+   "detected": 40,
+   "rate": 0.6666666666666666,
+   "ci": [
+    0.540566298666634,
+    0.7727090578407217
+   ],
+   "by_test": {
+    "X12": 40
+   }
+  },
+  {
+   "kind": "Chain ending mis-typed",
+   "n": 60,
+   "detected": 51,
+   "rate": 0.85,
+   "ci": [
+    0.7388517410884039,
+    0.9190265075770431
+   ],
+   "by_test": {
+    "X0": 36,
+    "X3": 17,
+    "X17": 31
+   }
+  },
+  {
+   "kind": "Pass row deleted",
+   "n": 60,
+   "detected": 59,
+   "rate": 0.9833333333333333,
+   "ci": [
+    0.911446617732205,
+    0.9970519161391264
+   ],
+   "by_test": {
+    "X0": 59
+   }
+  },
+  {
+   "kind": "Chain end time shifted 60 s",
+   "n": 60,
+   "detected": 57,
+   "rate": 0.95,
+   "ci": [
+    0.8629926537490016,
+    0.9828508088208587
+   ],
+   "by_test": {
+    "X1": 34,
+    "X13": 42,
+    "X16": 26,
+    "X17": 26,
+    "X3": 7,
+    "X2": 1,
+    "X7": 1
+   }
+  },
+  {
+   "kind": "Pass origin moved",
+   "n": 60,
+   "detected": 18,
+   "rate": 0.3,
+   "ci": [
+    0.19898010252726894,
+    0.4250894696639042
+   ],
+   "by_test": {
+    "X11": 16,
+    "X10": 3
+   }
+  },
+  {
+   "kind": "Wrong player on an event",
+   "n": 60,
+   "detected": 10,
+   "rate": 0.16666666666666666,
+   "ci": [
+    0.09313077201321034,
+    0.28031851497207827
+   ],
+   "by_test": {
+    "X3": 4,
+    "X7": 6
+   }
+  },
+  {
+   "kind": "Wrong scorer",
+   "n": 60,
+   "detected": 60,
+   "rate": 1.0,
+   "ci": [
+    0.939826069522067,
+    0.9999999999999998
+   ],
+   "by_test": {
+    "X3": 60,
+    "X7": 7
+   }
+  },
+  {
+   "kind": "Duel outcome flipped",
+   "n": 60,
+   "detected": 0,
+   "rate": 0.0,
+   "ci": [
+    -6.521353384539763e-18,
+    0.060173930477932895
+   ],
+   "by_test": {}
+  },
+  {
+   "kind": "Shot outcome changed",
+   "n": 60,
+   "detected": 0,
+   "rate": 0.0,
+   "ci": [
+    -6.521353384539763e-18,
+    0.060173930477932895
+   ],
+   "by_test": {}
+  },
+  {
+   "kind": "Event time shifted 90 s",
+   "n": 60,
+   "detected": 59,
+   "rate": 0.9833333333333333,
+   "ci": [
+    0.911446617732205,
+    0.9970519161391264
+   ],
+   "by_test": {
+    "X4": 11,
+    "X15": 58,
+    "X3": 4
+   }
+  },
+  {
+   "kind": "Event position moved",
+   "n": 60,
+   "detected": 4,
+   "rate": 0.06666666666666667,
+   "ci": [
+    0.02622827414319793,
+    0.15925579893767722
+   ],
+   "by_test": {
+    "X9": 4,
+    "X14": 1
+   }
+  },
+  {
+   "kind": "Possession tag changed",
+   "n": 60,
+   "detected": 33,
+   "rate": 0.55,
+   "ci": [
+    0.424917145489815,
+    0.6690654614623919
+   ],
+   "by_test": {
+    "X4": 7,
+    "X1": 18,
+    "X16": 5,
+    "X2": 4,
+    "X5": 1,
+    "X6": 2,
+    "X17": 6
+   }
+  },
+  {
+   "kind": "Substitution: wrong player coming on",
+   "n": 60,
+   "detected": 60,
+   "rate": 1.0,
+   "ci": [
+    0.939826069522067,
+    0.9999999999999998
+   ],
+   "by_test": {
+    "X7": 60
+   }
+  }
+ ],
+ "D": [
+  {
+   "claim": "1st half ran to 50:04",
+   "expected": "50:04",
+   "ok": true
+  },
+  {
+   "claim": "2nd half resumed at 50:13",
+   "expected": "50:13",
+   "ok": true
+  },
+  {
+   "claim": "match ended 96:03 (window note)",
+   "expected": "96:03",
+   "ok": true
+  },
+  {
+   "claim": "window 50-60 length 9:47",
+   "expected": "9:47",
+   "ok": true
+  },
+  {
+   "claim": "17 shots and goals in the event log",
+   "expected": 17,
+   "ok": true
+  },
+  {
+   "claim": "13 chain-ending shots all matched",
+   "expected": 13,
+   "ok": true
+  },
+  {
+   "claim": "4 shots did not come from a chain",
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "claim": "8 chains ended with nobody responsible",
+   "expected": 8,
+   "ok": true
+  },
+  {
+   "claim": "one yellow card (Azer 24:10)",
+   "expected": "Azer 24:10",
+   "ok": true
+  },
+  {
+   "claim": "four substitutions",
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "claim": "five goals on the cover (minutes, scorers)",
+   "expected": 5,
+   "ok": true
+  },
+  {
+   "claim": "score 5-0 supplied by the user (not in the data)",
+   "expected": "5 - 0",
+   "ok": true
+  },
+  {
+   "claim": "Wiseman text left in the report",
+   "expected": 0,
+   "ok": true
+  }
+ ],
+ "E": {
+  "rows": 240,
+  "by_stratum": {
+   "Census:goals and shots": 17,
+   "Census:substitutions": 4,
+   "Census:fouls": 13,
+   "Census:corners": 8,
+   "Census:goalkeeper saves": 4,
+   "Sample:ball lost": 12,
+   "Sample:missed passes": 25,
+   "Sample:completed passes": 42,
+   "Sample:interceptions": 20,
+   "Sample:duels": 20,
+   "Census:out-of-play spells of 60 s or more": 11,
+   "Sample:other out-of-play spells": 10,
+   "Priority:exception from test X1": 5,
+   "Priority:exception from test X2": 7,
+   "Priority:exception from test X4": 22,
+   "Priority:exception from test X9": 2,
+   "Priority:exception from test X12": 3,
+   "Priority:exception from test X16": 5,
+   "Priority:exception from test X17": 10
+  },
+  "sheet": [
+   {
+    "id": 1,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "96:03",
+    "what_to_verify": "Goal by Stavros (goal; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 2",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 2,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "93:14",
+    "what_to_verify": "Goal by Oscar Q (goal; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 17",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 3,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "87:31",
+    "what_to_verify": "Shot by Oscar Q (off_target; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 45",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 4,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "86:28",
+    "what_to_verify": "Shot by Charlie (off_target; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 50",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 5,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "75:00",
+    "what_to_verify": "Shot by Azer (blocked; assist -)",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 105",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 6,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "56:06",
+    "what_to_verify": "Goal by Azer (goal; assist -)",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 189",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 7,
+    "stratum": "Census: goals and shots",
+    "half": "2nd half",
+    "time": "51:48",
+    "what_to_verify": "Shot by Azer (off_target; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 216",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 8,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "50:04",
+    "what_to_verify": "Goal by Stavros (goal; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 229",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 9,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "46:40",
+    "what_to_verify": "Shot by Azer (off_target; assist -)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 245",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 10,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "42:25",
+    "what_to_verify": "Shot by Azer (on_target; assist -)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 273",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 11,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "40:01",
+    "what_to_verify": "Shot by Stavros (blocked; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 292",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 12,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "33:07",
+    "what_to_verify": "Shot by Azer (off_target; assist -)",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 335",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 13,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "32:51",
+    "what_to_verify": "Shot by Oscar K (blocked; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 337",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 14,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "29:02",
+    "what_to_verify": "Shot by Ruaridh (off_target; assist -)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 351",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 15,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "17:18",
+    "what_to_verify": "Goal by Oscar K (goal; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 408",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 16,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "14:35",
+    "what_to_verify": "Shot by Azer (blocked; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 425",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 17,
+    "stratum": "Census: goals and shots",
+    "half": "1st half",
+    "time": "11:25",
+    "what_to_verify": "Shot by Kofi G (off_target; assist -)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 449",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 18,
+    "stratum": "Census: substitutions",
+    "half": "2nd half",
+    "time": "90:46",
+    "what_to_verify": "Azer off, Nick on",
+    "where_on_pitch": "",
+    "source": "event log row 24",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 19,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "2nd half",
+    "time": "90:46",
+    "what_to_verify": "Foul by Azer",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 25",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 20,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "2nd half",
+    "time": "85:01",
+    "what_to_verify": "Offside by Azer",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 56",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 21,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "2nd half",
+    "time": "80:31",
+    "what_to_verify": "Foul by Oscar Q",
+    "where_on_pitch": "own third, left",
+    "source": "event log row 72",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 22,
+    "stratum": "Census: substitutions",
+    "half": "2nd half",
+    "time": "79:29",
+    "what_to_verify": "Nick off, Oscar Q on",
+    "where_on_pitch": "",
+    "source": "event log row 77",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 23,
+    "stratum": "Census: corners",
+    "half": "2nd half",
+    "time": "76:02",
+    "what_to_verify": "Corner taken by Stavros",
+    "where_on_pitch": "",
+    "source": "event log row 98",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 24,
+    "stratum": "Census: corners",
+    "half": "2nd half",
+    "time": "69:37",
+    "what_to_verify": "Corner taken by Stavros",
+    "where_on_pitch": "",
+    "source": "event log row 124",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 25,
+    "stratum": "Census: corners",
+    "half": "2nd half",
+    "time": "68:58",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 127",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 26,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "2nd half",
+    "time": "66:23",
+    "what_to_verify": "Offside by Oscar K",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 145",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 27,
+    "stratum": "Census: substitutions",
+    "half": "2nd half",
+    "time": "66:00",
+    "what_to_verify": "Ruaridh off, Charles on",
+    "where_on_pitch": "",
+    "source": "event log row 147",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 28,
+    "stratum": "Census: substitutions",
+    "half": "2nd half",
+    "time": "62:06",
+    "what_to_verify": "Charles off, Tom on",
+    "where_on_pitch": "",
+    "source": "event log row 159",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 29,
+    "stratum": "Census: corners",
+    "half": "2nd half",
+    "time": "58:52",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 171",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 30,
+    "stratum": "Census: corners",
+    "half": "2nd half",
+    "time": "58:32",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 175",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 31,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "2nd half",
+    "time": "57:26",
+    "what_to_verify": "Foul by Charlie",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 186",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 32,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "47:29",
+    "what_to_verify": "Offside by Charlie",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 240",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 33,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "43:52",
+    "what_to_verify": "Foul by Oscar K",
+    "where_on_pitch": "attacking third, left",
+    "source": "event log row 263",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 34,
+    "stratum": "Census: corners",
+    "half": "1st half",
+    "time": "40:01",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 290",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 35,
+    "stratum": "Census: goalkeeper saves",
+    "half": "1st half",
+    "time": "37:38",
+    "what_to_verify": "Save, deflected",
+    "where_on_pitch": "",
+    "source": "event log row 303",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 36,
+    "stratum": "Census: corners",
+    "half": "1st half",
+    "time": "32:20",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 340",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 37,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "24:10",
+    "what_to_verify": "Foul by Azer (yellow card)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 374",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 38,
+    "stratum": "Census: goalkeeper saves",
+    "half": "1st half",
+    "time": "21:10",
+    "what_to_verify": "Save, held",
+    "where_on_pitch": "",
+    "source": "event log row 386",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 39,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "18:57",
+    "what_to_verify": "Foul by Ruaridh",
+    "where_on_pitch": "own third, left",
+    "source": "event log row 399",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 40,
+    "stratum": "Census: corners",
+    "half": "1st half",
+    "time": "10:55",
+    "what_to_verify": "Corner taken by Azer",
+    "where_on_pitch": "",
+    "source": "event log row 451",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 41,
+    "stratum": "Census: goalkeeper saves",
+    "half": "1st half",
+    "time": "8:08",
+    "what_to_verify": "Save, held",
+    "where_on_pitch": "",
+    "source": "event log row 461",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 42,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "7:24",
+    "what_to_verify": "Foul by Stavros",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 464",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 43,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "6:25",
+    "what_to_verify": "Offside by Oscar K",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 470",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 44,
+    "stratum": "Census: goalkeeper saves",
+    "half": "1st half",
+    "time": "5:19",
+    "what_to_verify": "Save, held",
+    "where_on_pitch": "",
+    "source": "event log row 478",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 45,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "4:39",
+    "what_to_verify": "Foul by Nick",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 480",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 46,
+    "stratum": "Census: fouls, offsides, cards",
+    "half": "1st half",
+    "time": "3:23",
+    "what_to_verify": "Foul by James",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 485",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 47,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "1st half",
+    "time": "13:37",
+    "what_to_verify": "Chain 19: Stavros received the last pass of 9 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 19",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 48,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "94:40",
+    "what_to_verify": "Chain 97: Stavros received the last pass of 5 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 97",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 49,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "72:39",
+    "what_to_verify": "Chain 74: Isiah received the last pass of 11 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 74",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 50,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "94:59",
+    "what_to_verify": "Chain 98: Charlie received the last pass of 2 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 98",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 51,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "64:15",
+    "what_to_verify": "Chain 69: Charlie received the last pass of 4 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 69",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 52,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "1st half",
+    "time": "13:03",
+    "what_to_verify": "Chain 18: Charlie received the last pass of 1 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 18",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 53,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "1st half",
+    "time": "45:11",
+    "what_to_verify": "Chain 50: Stavros received the last pass of 1 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 50",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 54,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "84:46",
+    "what_to_verify": "Chain 84: Oscar K received the last pass of 4 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 84",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 55,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "1st half",
+    "time": "16:26",
+    "what_to_verify": "Chain 23: Azer received the last pass of 1 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 23",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 56,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "68:15",
+    "what_to_verify": "Chain 72: James received the last pass of 2 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 72",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 57,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "1st half",
+    "time": "32:41",
+    "what_to_verify": "Chain 38: Charlie received the last pass of 1 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 38",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 58,
+    "stratum": "Sample: ball lost (Them), 12 of 27",
+    "half": "2nd half",
+    "time": "63:45",
+    "what_to_verify": "Chain 68: Charlie received the last pass of 2 and lost the ball",
+    "where_on_pitch": "",
+    "source": "passing log chain 68",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 59,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "2nd half",
+    "time": "92:28",
+    "what_to_verify": "Chain 94: Aaron's pass not completed - intercepted",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 94",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 60,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "2nd half",
+    "time": "61:09",
+    "what_to_verify": "Chain 65: James's pass not completed - intercepted",
+    "where_on_pitch": "own third, left",
+    "source": "passing log chain 65",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 61,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "2nd half",
+    "time": "84:23",
+    "what_to_verify": "Chain 83: Tom's pass not completed - intercepted",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 83",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 62,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "35:04",
+    "what_to_verify": "Chain 40: Azer's pass not completed - intercepted",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 40",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 63,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "15:27",
+    "what_to_verify": "Chain 22: Oscar K's pass not completed - intercepted",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 22",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 64,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "14:02",
+    "what_to_verify": "Chain 20: Aaron's pass not completed - intercepted",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 20",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 65,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "1:42",
+    "what_to_verify": "Chain 3: Ruaridh's pass not completed - intercepted",
+    "where_on_pitch": "own third, left",
+    "source": "passing log chain 3",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 66,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "32:18",
+    "what_to_verify": "Chain 37: James's pass not completed - intercepted",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 37",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 67,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "28:52",
+    "what_to_verify": "Chain 34: Oscar K's pass not completed - intercepted",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 34",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 68,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "36:22",
+    "what_to_verify": "Chain 43: James's pass not completed - intercepted",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 43",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 69,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "3:14",
+    "what_to_verify": "Chain 6: Ruaridh's pass not completed - intercepted",
+    "where_on_pitch": "own third, left",
+    "source": "passing log chain 6",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 70,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "2nd half",
+    "time": "64:42",
+    "what_to_verify": "Chain 70: Ruaridh's pass not completed - intercepted",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 70",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 71,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "49:31",
+    "what_to_verify": "Chain 53: Aaron's pass not completed - intercepted",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 53",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 72,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "2:27",
+    "what_to_verify": "Chain 5: Azer's pass not completed - intercepted",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 5",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 73,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "24:08",
+    "what_to_verify": "Chain 32: Stavros's pass not completed - intercepted",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 32",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 74,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "29:39",
+    "what_to_verify": "Chain 35: Stavros's pass not completed - intercepted",
+    "where_on_pitch": "attacking third, centre",
+    "source": "passing log chain 35",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 75,
+    "stratum": "Sample: missed passes (intercepted)",
+    "half": "1st half",
+    "time": "6:20",
+    "what_to_verify": "Chain 9: Ruaridh's pass not completed - intercepted",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 9",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 76,
+    "stratum": "Sample: missed passes (out)",
+    "half": "2nd half",
+    "time": "60:05",
+    "what_to_verify": "Chain 63: Stavros's pass not completed - out",
+    "where_on_pitch": "attacking third, centre",
+    "source": "passing log chain 63",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 77,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "1:55",
+    "what_to_verify": "Chain 4: Ruaridh's pass not completed - out",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 4",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 78,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "31:24",
+    "what_to_verify": "Chain 36: Charlie's pass not completed - out",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 36",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 79,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "20:36",
+    "what_to_verify": "Chain 27: Oscar K's pass not completed - out",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 27",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 80,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "0:08",
+    "what_to_verify": "Chain 1: Ruaridh's pass not completed - out",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 1",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 81,
+    "stratum": "Sample: missed passes (out)",
+    "half": "2nd half",
+    "time": "52:54",
+    "what_to_verify": "Chain 57: Ruaridh's pass not completed - out",
+    "where_on_pitch": "attacking third, centre",
+    "source": "passing log chain 57",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 82,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "9:53",
+    "what_to_verify": "Chain 13: Nick's pass not completed - out",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 13",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 83,
+    "stratum": "Sample: missed passes (out)",
+    "half": "1st half",
+    "time": "43:32",
+    "what_to_verify": "Chain 49: Stavros's pass not completed - out",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 49",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 84,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "14:35",
+    "what_to_verify": "Chain 21, pass 3: Azer to Azer",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 21",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 85,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "6:17",
+    "what_to_verify": "Chain 8, pass 10: Stavros to Nick",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 8",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 86,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "6:17",
+    "what_to_verify": "Chain 8, pass 4: Azer to Kofi G",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 8",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 87,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "8:57",
+    "what_to_verify": "Chain 11, pass 9: James to Kofi G",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 11",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 88,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "6:17",
+    "what_to_verify": "Chain 8, pass 7: Kofi G to James",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 8",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 89,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "5:31",
+    "what_to_verify": "Chain 7, pass 1: Aaron to Charles",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 7",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 90,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "6:17",
+    "what_to_verify": "Chain 8, pass 8: James to Kofi G",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 8",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 91,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "8:57",
+    "what_to_verify": "Chain 11, pass 12: Kofi G to Azer",
+    "where_on_pitch": "own third, right",
+    "source": "passing log chain 11",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 92,
+    "stratum": "Sample: completed passes, window 1-15",
+    "half": "1st half",
+    "time": "8:57",
+    "what_to_verify": "Chain 11, pass 6: Ruaridh to Aaron",
+    "where_on_pitch": "own third, left",
+    "source": "passing log chain 11",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 93,
+    "stratum": "Sample: completed passes, window 16-30",
+    "half": "1st half",
+    "time": "17:19",
+    "what_to_verify": "Chain 24, pass 6: Oscar K to Nick",
+    "where_on_pitch": "own third, left",
+    "source": "passing log chain 24",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 94,
+    "stratum": "Sample: completed passes, window 16-30",
+    "half": "1st half",
+    "time": "27:37",
+    "what_to_verify": "Chain 33, pass 1: Aaron to Ruaridh",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 33",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 95,
+    "stratum": "Sample: completed passes, window 16-30",
+    "half": "1st half",
+    "time": "18:38",
+    "what_to_verify": "Chain 25, pass 2: Aaron to Oscar K",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 25",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 96,
+    "stratum": "Sample: completed passes, window 16-30",
+    "half": "1st half",
+    "time": "18:38",
+    "what_to_verify": "Chain 25, pass 1: Kofi G to Aaron",
+    "where_on_pitch": "own third, right",
+    "source": "passing log chain 25",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 97,
+    "stratum": "Sample: completed passes, window 16-30",
+    "half": "1st half",
+    "time": "18:50",
+    "what_to_verify": "Chain 26, pass 1: Charles to Oscar K",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 26",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 98,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "32:18",
+    "what_to_verify": "Chain 37, pass 4: James to Isiah",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 37",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 99,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "38:22",
+    "what_to_verify": "Chain 44, pass 5: James to Nick",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 44",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 100,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "32:18",
+    "what_to_verify": "Chain 37, pass 3: Ruaridh to James",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 37",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 101,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "40:05",
+    "what_to_verify": "Chain 47, pass 3: James to Azer",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 47",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 102,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "39:19",
+    "what_to_verify": "Chain 45, pass 4: Nick to Azer",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 45",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 103,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "40:05",
+    "what_to_verify": "Chain 47, pass 1: Isiah to Nick",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 47",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 104,
+    "stratum": "Sample: completed passes, window 31-50+",
+    "half": "1st half",
+    "time": "39:19",
+    "what_to_verify": "Chain 45, pass 5: Azer to Kofi G",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 45",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 105,
+    "stratum": "Sample: completed passes, window 50-60",
+    "half": "2nd half",
+    "time": "58:30",
+    "what_to_verify": "Chain 62, pass 1: Isiah to Stavros",
+    "where_on_pitch": "own third, right",
+    "source": "passing log chain 62",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 106,
+    "stratum": "Sample: completed passes, window 50-60",
+    "half": "2nd half",
+    "time": "50:43",
+    "what_to_verify": "Chain 55, pass 1: Isiah to Nick",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 55",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 107,
+    "stratum": "Sample: completed passes, window 50-60",
+    "half": "2nd half",
+    "time": "52:54",
+    "what_to_verify": "Chain 57, pass 2: Charles to Ruaridh",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 57",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 108,
+    "stratum": "Sample: completed passes, window 50-60",
+    "half": "2nd half",
+    "time": "52:54",
+    "what_to_verify": "Chain 57, pass 1: Oscar K to Charles",
+    "where_on_pitch": "attacking third, left",
+    "source": "passing log chain 57",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 109,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "74:13",
+    "what_to_verify": "Chain 75, pass 4: Tom to Stavros",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 75",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 110,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "74:13",
+    "what_to_verify": "Chain 75, pass 13: Aaron to James",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 75",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 111,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "64:42",
+    "what_to_verify": "Chain 70, pass 1: Charlie to Azer",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 70",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 112,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "74:13",
+    "what_to_verify": "Chain 75, pass 5: Stavros to Tom",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 75",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 113,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "72:39",
+    "what_to_verify": "Chain 74, pass 11: Isiah to Isiah",
+    "where_on_pitch": "own third, right",
+    "source": "passing log chain 74",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 114,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "72:39",
+    "what_to_verify": "Chain 74, pass 4: Charles to Nick",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 74",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 115,
+    "stratum": "Sample: completed passes, window 61-75",
+    "half": "2nd half",
+    "time": "61:09",
+    "what_to_verify": "Chain 65, pass 1: Kofi G to Ruaridh",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 65",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 116,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "96:01",
+    "what_to_verify": "Chain 99, pass 3: Charlie to Nick",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 99",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 117,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "94:40",
+    "what_to_verify": "Chain 97, pass 4: Oscar K to Nick",
+    "where_on_pitch": "attacking third, right",
+    "source": "passing log chain 97",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 118,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "87:28",
+    "what_to_verify": "Chain 88, pass 1: Azer to Stavros",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 88",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 119,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "85:00",
+    "what_to_verify": "Chain 85, pass 1: James to Stavros",
+    "where_on_pitch": "attacking third, centre",
+    "source": "passing log chain 85",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 120,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "83:35",
+    "what_to_verify": "Chain 82, pass 1: Charles to Oscar Q",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 82",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 121,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "92:47",
+    "what_to_verify": "Chain 95, pass 2: Kofi G to Nick",
+    "where_on_pitch": "own third, centre",
+    "source": "passing log chain 95",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 122,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "85:52",
+    "what_to_verify": "Chain 86, pass 1: Isiah to Charles",
+    "where_on_pitch": "own third, right",
+    "source": "passing log chain 86",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 123,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "83:35",
+    "what_to_verify": "Chain 82, pass 8: Isiah to Kofi G",
+    "where_on_pitch": "middle third, right",
+    "source": "passing log chain 82",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 124,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "84:23",
+    "what_to_verify": "Chain 83, pass 3: Azer to Tom",
+    "where_on_pitch": "middle third, left",
+    "source": "passing log chain 83",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 125,
+    "stratum": "Sample: completed passes, window 76-96+",
+    "half": "2nd half",
+    "time": "90:29",
+    "what_to_verify": "Chain 93, pass 1: James to Charles",
+    "where_on_pitch": "middle third, centre",
+    "source": "passing log chain 93",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 126,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "68:16",
+    "what_to_verify": "Interception by Kofi G",
+    "where_on_pitch": "middle third, left",
+    "source": "event log row 132",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 127,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "35:09",
+    "what_to_verify": "Interception by Isiah",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 322",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 128,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "28:53",
+    "what_to_verify": "Interception by Charlie",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 355",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 129,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "6:19",
+    "what_to_verify": "Interception by Ruaridh",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 472",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 130,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "12:56",
+    "what_to_verify": "Interception by James",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 435",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 131,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "73:00",
+    "what_to_verify": "Interception by Nick",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 113",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 132,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "57:46",
+    "what_to_verify": "Interception by Nick",
+    "where_on_pitch": "own third, right",
+    "source": "event log row 183",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 133,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "71:32",
+    "what_to_verify": "Interception by Tom",
+    "where_on_pitch": "own third, left",
+    "source": "event log row 118",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 134,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "34:07",
+    "what_to_verify": "Interception by Isiah",
+    "where_on_pitch": "own third, right",
+    "source": "event log row 332",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 135,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "24:04",
+    "what_to_verify": "Interception by Ruaridh",
+    "where_on_pitch": "own third, left",
+    "source": "event log row 376",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 136,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "87:08",
+    "what_to_verify": "Interception by Isiah",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 47",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 137,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "34:53",
+    "what_to_verify": "Interception by Charles",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 325",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 138,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "4:27",
+    "what_to_verify": "Interception by James",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 482",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 139,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "36:27",
+    "what_to_verify": "Interception by Oscar K",
+    "where_on_pitch": "attacking third, left",
+    "source": "event log row 311",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 140,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "77:56",
+    "what_to_verify": "Interception by James",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 86",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 141,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "89:32",
+    "what_to_verify": "Interception by James",
+    "where_on_pitch": "attacking third, left",
+    "source": "event log row 33",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 142,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "1st half",
+    "time": "20:31",
+    "what_to_verify": "Interception by Charlie",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 393",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 143,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "51:38",
+    "what_to_verify": "Interception by Isiah",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 218",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 144,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "94:21",
+    "what_to_verify": "Interception by Charles",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 14",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 145,
+    "stratum": "Sample: interceptions (20 of 59)",
+    "half": "2nd half",
+    "time": "74:47",
+    "what_to_verify": "Interception by Kofi G",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 107",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 146,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "73:00",
+    "what_to_verify": "Duel by James (aerial, won)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 112",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 147,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "80:20",
+    "what_to_verify": "Duel by Oscar Q (grounded, lost)",
+    "where_on_pitch": "own third, left",
+    "source": "event log row 73",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 148,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "20:00",
+    "what_to_verify": "Duel by Charles (aerial, won)",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 396",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 149,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "60:49",
+    "what_to_verify": "Duel by Ruaridh (aerial, lost)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 164",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 150,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "41:27",
+    "what_to_verify": "Duel by Stavros (aerial, lost)",
+    "where_on_pitch": "attacking third, centre",
+    "source": "event log row 283",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 151,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "52:30",
+    "what_to_verify": "Duel by Azer (grounded, won)",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 213",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 152,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "75:07",
+    "what_to_verify": "Duel by Kofi G (aerial, won)",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 103",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 153,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "42:42",
+    "what_to_verify": "Duel by Ruaridh (aerial, won)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 271",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 154,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "54:06",
+    "what_to_verify": "Duel by Kofi G (aerial, won)",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 204",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 155,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "88:04",
+    "what_to_verify": "Duel by Kofi G (aerial, won)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 42",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 156,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "0:59",
+    "what_to_verify": "Duel by Nick (aerial, won)",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 511",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 157,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "0:41",
+    "what_to_verify": "Duel by Oscar K (aerial, won)",
+    "where_on_pitch": "middle third, left",
+    "source": "event log row 515",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 158,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "16:06",
+    "what_to_verify": "Duel by James (aerial, lost)",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 415",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 159,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "51:23",
+    "what_to_verify": "Duel by James (aerial, lost)",
+    "where_on_pitch": "middle third, right",
+    "source": "event log row 219",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 160,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "90:20",
+    "what_to_verify": "Duel by Charlie (grounded, won)",
+    "where_on_pitch": "middle third, centre",
+    "source": "event log row 28",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 161,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "3:17",
+    "what_to_verify": "Duel by Stavros (aerial, won)",
+    "where_on_pitch": "middle third, left",
+    "source": "event log row 486",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 162,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "44:12",
+    "what_to_verify": "Duel by Kofi G (aerial, won)",
+    "where_on_pitch": "middle third, left",
+    "source": "event log row 260",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 163,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "2nd half",
+    "time": "89:21",
+    "what_to_verify": "Duel by Oscar K (grounded, won)",
+    "where_on_pitch": "middle third, left",
+    "source": "event log row 36",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 164,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "47:59",
+    "what_to_verify": "Duel by Ruaridh (aerial, won)",
+    "where_on_pitch": "own third, centre",
+    "source": "event log row 237",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 165,
+    "stratum": "Sample: duels (20 of 55)",
+    "half": "1st half",
+    "time": "34:20",
+    "what_to_verify": "Duel by Stavros (aerial, lost)",
+    "where_on_pitch": "attacking third, right",
+    "source": "event log row 327",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 166,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "3:23",
+    "what_to_verify": "Ball out of play for 62 s (3:23-4:25): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 167,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "18:57",
+    "what_to_verify": "Ball out of play for 60 s (18:57-19:57): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 168,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "22:57",
+    "what_to_verify": "Ball out of play for 64 s (22:57-24:01): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 169,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "24:10",
+    "what_to_verify": "Ball out of play for 183 s (24:10-27:13): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 170,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "29:41",
+    "what_to_verify": "Ball out of play for 83 s (29:41-31:04): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 171,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "1st half",
+    "time": "48:09",
+    "what_to_verify": "Ball out of play for 70 s (48:09-49:19): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 172,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "2nd half",
+    "time": "56:06",
+    "what_to_verify": "Ball out of play for 60 s (56:06-57:06): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 173,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "2nd half",
+    "time": "62:06",
+    "what_to_verify": "Ball out of play for 74 s (62:06-63:20): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 174,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "2nd half",
+    "time": "64:48",
+    "what_to_verify": "Ball out of play for 75 s (64:48-66:03): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 175,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "2nd half",
+    "time": "80:31",
+    "what_to_verify": "Ball out of play for 83 s (80:31-81:54): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 176,
+    "stratum": "Census: out-of-play spells of 60 s or more",
+    "half": "2nd half",
+    "time": "81:57",
+    "what_to_verify": "Ball out of play for 63 s (81:57-83:00): was play really stopped, and why?",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 177,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "1st half",
+    "time": "50:04",
+    "what_to_verify": "Ball out of play for 0 s (50:04-50:04)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 178,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "2nd half",
+    "time": "90:30",
+    "what_to_verify": "Ball out of play for 53 s (90:30-91:23)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 179,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "2nd half",
+    "time": "69:37",
+    "what_to_verify": "Ball out of play for 20 s (69:37-69:57)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 180,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "1st half",
+    "time": "42:55",
+    "what_to_verify": "Ball out of play for 27 s (42:55-43:22)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 181,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "1st half",
+    "time": "10:55",
+    "what_to_verify": "Ball out of play for 25 s (10:55-11:20)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 182,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "2nd half",
+    "time": "95:07",
+    "what_to_verify": "Ball out of play for 13 s (95:07-95:20)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 183,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "2nd half",
+    "time": "77:40",
+    "what_to_verify": "Ball out of play for 13 s (77:40-77:53)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 184,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "1st half",
+    "time": "29:28",
+    "what_to_verify": "Ball out of play for 6 s (29:28-29:34)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 185,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "2nd half",
+    "time": "55:26",
+    "what_to_verify": "Ball out of play for 6 s (55:26-55:32)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 186,
+    "stratum": "Sample: other out-of-play spells (10)",
+    "half": "1st half",
+    "time": "45:11",
+    "what_to_verify": "Ball out of play for 6 s (45:11-45:17)",
+    "where_on_pitch": "",
+    "source": "possession log",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 187,
+    "stratum": "Priority: exception from test X1",
+    "half": "1st half",
+    "time": "20:36",
+    "what_to_verify": "chain 27 (20:36, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 188,
+    "stratum": "Priority: exception from test X1",
+    "half": "1st half",
+    "time": "45:24",
+    "what_to_verify": "chain 51 (45:24, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 189,
+    "stratum": "Priority: exception from test X1",
+    "half": "2nd half",
+    "time": "77:58",
+    "what_to_verify": "chain 79 (77:58, Missed pass): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 190,
+    "stratum": "Priority: exception from test X1",
+    "half": "2nd half",
+    "time": "85:52",
+    "what_to_verify": "chain 86 (85:52, Them): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 191,
+    "stratum": "Priority: exception from test X1",
+    "half": "2nd half",
+    "time": "94:59",
+    "what_to_verify": "chain 98 (94:59, Them): possession log shows no Hammersmith possession in the 8 s before the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 192,
+    "stratum": "Priority: exception from test X2",
+    "half": "1st half",
+    "time": "12:56",
+    "what_to_verify": "chain 17 (12:56, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 193,
+    "stratum": "Priority: exception from test X2",
+    "half": "1st half",
+    "time": "13:03",
+    "what_to_verify": "chain 18 (13:03, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 194,
+    "stratum": "Priority: exception from test X2",
+    "half": "1st half",
+    "time": "22:01",
+    "what_to_verify": "chain 30 (22:01, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 195,
+    "stratum": "Priority: exception from test X2",
+    "half": "2nd half",
+    "time": "61:00",
+    "what_to_verify": "chain 64 (61:00, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 196,
+    "stratum": "Priority: exception from test X2",
+    "half": "2nd half",
+    "time": "61:51",
+    "what_to_verify": "chain 66 (61:51, Missed pass/intercepted): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 197,
+    "stratum": "Priority: exception from test X2",
+    "half": "2nd half",
+    "time": "64:15",
+    "what_to_verify": "chain 69 (64:15, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 198,
+    "stratum": "Priority: exception from test X2",
+    "half": "2nd half",
+    "time": "92:47",
+    "what_to_verify": "chain 95 (92:47, Them): possession log still shows Hammersmith for 10 s after the chain end",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 199,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "91:26",
+    "what_to_verify": "2nd half 91:26 James: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 200,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "87:08",
+    "what_to_verify": "2nd half 87:08 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 201,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "80:04",
+    "what_to_verify": "2nd half 80:04 Charles: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 202,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "78:33",
+    "what_to_verify": "2nd half 78:33 Charlie: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 203,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "77:56",
+    "what_to_verify": "2nd half 77:56 James: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 204,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "76:58",
+    "what_to_verify": "2nd half 76:58 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 205,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "76:45",
+    "what_to_verify": "2nd half 76:45 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 206,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "71:32",
+    "what_to_verify": "2nd half 71:32 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 207,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "71:15",
+    "what_to_verify": "2nd half 71:15 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 208,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "70:59",
+    "what_to_verify": "2nd half 70:59 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 209,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "68:16",
+    "what_to_verify": "2nd half 68:16 Kofi G: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 210,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "67:36",
+    "what_to_verify": "2nd half 67:36 Tom: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 211,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "51:20",
+    "what_to_verify": "2nd half 51:20 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 212,
+    "stratum": "Priority: exception from test X4",
+    "half": "2nd half",
+    "time": "51:13",
+    "what_to_verify": "2nd half 51:13 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 213,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "40:57",
+    "what_to_verify": "1st half 40:57 Isiah: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 214,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "37:12",
+    "what_to_verify": "1st half 37:12 Charles: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 215,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "28:24",
+    "what_to_verify": "1st half 28:24 Ruaridh: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 216,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "20:31",
+    "what_to_verify": "1st half 20:31 Charlie: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 217,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "15:26",
+    "what_to_verify": "1st half 15:26 Oscar K: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 218,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "14:02",
+    "what_to_verify": "1st half 14:02 Nick: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 219,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "4:36",
+    "what_to_verify": "1st half 4:36 Ruaridh: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 220,
+    "stratum": "Priority: exception from test X4",
+    "half": "1st half",
+    "time": "4:27",
+    "what_to_verify": "1st half 4:27 James: possession log never shows Hammersmith in the 10 s after the interception",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 221,
+    "stratum": "Priority: exception from test X9",
+    "half": "1st half",
+    "time": "46:40",
+    "what_to_verify": "1st half 46:40 Azer (off_target): shot recorded 58 m from goal (attack_x 0.45)",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 222,
+    "stratum": "Priority: exception from test X9",
+    "half": "1st half",
+    "time": "29:02",
+    "what_to_verify": "1st half 29:02 Ruaridh (off_target): shot recorded 64 m from goal (attack_x 0.39)",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 223,
+    "stratum": "Priority: exception from test X12",
+    "half": "1st half",
+    "time": "43:32",
+    "what_to_verify": "chain 49 (43:32): 'out' but the end point is 9+ m inside the pitch",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 224,
+    "stratum": "Priority: exception from test X12",
+    "half": "1st half",
+    "time": "20:36",
+    "what_to_verify": "chain 27 (20:36): 'out' but the end point is 13+ m inside the pitch",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 225,
+    "stratum": "Priority: exception from test X12",
+    "half": "1st half",
+    "time": "0:08",
+    "what_to_verify": "chain 1 (0:08): 'out' but the end point is 11+ m inside the pitch",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 226,
+    "stratum": "Priority: exception from test X16",
+    "half": "1st half",
+    "time": "40:21",
+    "what_to_verify": "1st half 40:21-40:31 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 227,
+    "stratum": "Priority: exception from test X16",
+    "half": "2nd half",
+    "time": "67:19",
+    "what_to_verify": "2nd half 67:19-67:29 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 228,
+    "stratum": "Priority: exception from test X16",
+    "half": "2nd half",
+    "time": "69:24",
+    "what_to_verify": "2nd half 69:24-69:37 (13 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 229,
+    "stratum": "Priority: exception from test X16",
+    "half": "2nd half",
+    "time": "72:56",
+    "what_to_verify": "2nd half 72:56-73:07 (11 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 230,
+    "stratum": "Priority: exception from test X16",
+    "half": "2nd half",
+    "time": "78:49",
+    "what_to_verify": "2nd half 78:49-78:59 (10 s): Hammersmith possession of 10 s or more with no chain in the passing log",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 231,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "14:36",
+    "what_to_verify": "1st half 14:36: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 232,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "28:21",
+    "what_to_verify": "1st half 28:21: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 233,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "34:10",
+    "what_to_verify": "1st half 34:10: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 234,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "34:23",
+    "what_to_verify": "1st half 34:23: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 235,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "42:19",
+    "what_to_verify": "1st half 42:19: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 236,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "42:28",
+    "what_to_verify": "1st half 42:28: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 237,
+    "stratum": "Priority: exception from test X17",
+    "half": "1st half",
+    "time": "42:45",
+    "what_to_verify": "1st half 42:45: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 238,
+    "stratum": "Priority: exception from test X17",
+    "half": "2nd half",
+    "time": "67:29",
+    "what_to_verify": "2nd half 67:29: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 239,
+    "stratum": "Priority: exception from test X17",
+    "half": "2nd half",
+    "time": "75:00",
+    "what_to_verify": "2nd half 75:00: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   },
+   {
+    "id": 240,
+    "stratum": "Priority: exception from test X17",
+    "half": "2nd half",
+    "time": "95:39",
+    "what_to_verify": "2nd half 95:39: possession passed to Enfield Old with no 'Them' / 'Missed pass' chain within 12 s",
+    "where_on_pitch": "",
+    "source": "audit exception",
+    "video_says": "",
+    "correct (Y/N)": "",
+    "note": ""
+   }
+  ],
+  "accept": [
+   {
+    "n": 20,
+    "c": 0,
+    "upper": 0.13910834066826522
+   },
+   {
+    "n": 20,
+    "c": 1,
+    "upper": 0.2161061642068473
+   },
+   {
+    "n": 20,
+    "c": 2,
+    "upper": 0.2826185248858609
+   },
+   {
+    "n": 30,
+    "c": 0,
+    "upper": 0.09503385285530414
+   },
+   {
+    "n": 30,
+    "c": 1,
+    "upper": 0.14859606865911307
+   },
+   {
+    "n": 30,
+    "c": 2,
+    "upper": 0.19532604365492595
+   },
+   {
+    "n": 40,
+    "c": 0,
+    "upper": 0.07215752450551455
+   },
+   {
+    "n": 40,
+    "c": 1,
+    "upper": 0.11318836094473755
+   },
+   {
+    "n": 40,
+    "c": 2,
+    "upper": 0.149151961273213
+   },
+   {
+    "n": 60,
+    "c": 0,
+    "upper": 0.04870291331009752
+   },
+   {
+    "n": 60,
+    "c": 1,
+    "upper": 0.07663999493450441
+   },
+   {
+    "n": 60,
+    "c": 2,
+    "upper": 0.10123589492416157
+   },
+   {
+    "n": 100,
+    "c": 0,
+    "upper": 0.029513049607039876
+   },
+   {
+    "n": 100,
+    "c": 1,
+    "upper": 0.04655981145353899
+   },
+   {
+    "n": 100,
+    "c": 2,
+    "upper": 0.061619200396040685
+   }
+  ]
+ }
+}

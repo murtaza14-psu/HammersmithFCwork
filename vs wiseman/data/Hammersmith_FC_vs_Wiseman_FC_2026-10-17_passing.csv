@@ -1,0 +1,339 @@
+match_minute,match_second,period,event_type,team_name,player_name,jersey_number,pitch_x,pitch_y,chain_number,pass_in_chain,chain_length,chain_outcome,receiver_name,receiver_jersey
+45,28,1st half,Them,Hammersmith FC,,,,,69,,4,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.6134361233480177,0.26182432432432434,69,4,4,Them,,
+,,1st half,Pass,Hammersmith FC,Charles,12,0.7169603524229075,0.1875,69,3,4,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.7433920704845814,0.3733108108108108,69,2,4,Them,Charles,12
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.6784140969162996,0.7972972972972973,69,1,4,Them,Oli B,8
+44,57,1st half,Them,Hammersmith FC,,,,,68,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6773127753303965,0.5777027027027027,68,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.4724669603524229,0.5101351351351351,68,2,3,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.43942731277533037,0.6976351351351351,68,1,3,Them,Rory,11
+43,40,1st half,Them,Hammersmith FC,,,,,67,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.6740088105726872,0.7837837837837838,67,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.46365638766519823,0.7364864864864865,67,1,2,Them,Azer,9
+43,18,1st half,Shot,Hammersmith FC,,,0.7874449339207048,0.5016891891891891,66,,10,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.7301762114537445,0.5591216216216216,66,10,10,Shot,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6850220264317181,0.47128378378378377,66,9,10,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6354625550660793,0.49324324324324326,66,8,10,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6288546255506607,0.6266891891891891,66,7,10,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.46806167400881055,0.5929054054054054,66,6,10,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Dan,10,0.526431718061674,0.2922297297297297,66,5,10,Shot,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Rory,11,0.538546255506608,0.26013513513513514,66,4,10,Shot,Dan,10
+,,1st half,Pass,Hammersmith FC,Charles,12,0.6288546255506607,0.16047297297297297,66,3,10,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5473568281938326,0.36824324324324326,66,2,10,Shot,Charles,12
+,,1st half,Pass,Hammersmith FC,Rory,11,0.4922907488986784,0.23479729729729729,66,1,10,Shot,Dan,10
+42,49,1st half,Shot,Hammersmith FC,,,0.736784140969163,0.4189189189189189,65,,1,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.7037444933920705,0.5827702702702703,65,1,1,Shot,,
+42,18,1st half,Them,Hammersmith FC,,,,,64,,7,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.6541850220264317,0.6266891891891891,64,7,7,Them,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.5837004405286343,0.3091216216216216,64,6,7,Them,Dan,10
+,,1st half,Pass,Hammersmith FC,Rory,11,0.41519823788546256,0.27533783783783783,64,5,7,Them,Joycey,7
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.2290748898678414,0.5996621621621622,64,4,7,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.2488986784140969,0.6925675675675675,64,3,7,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Sean,1,0.1817180616740088,0.46452702702702703,64,2,7,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Rory,11,0.38876651982378857,0.36993243243243246,64,1,7,Them,Sean,1
+41,20,1st half,Shot,Hammersmith FC,,,0.6773127753303965,0.4358108108108108,63,,1,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.698237885462555,0.606418918918919,63,1,1,Shot,,
+41,12,1st half,Stoppage,Hammersmith FC,,,,,62,,5,Stoppage,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.5330396475770925,0.6976351351351351,62,5,5,Stoppage,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5,0.30574324324324326,62,4,5,Stoppage,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5704845814977973,0.33783783783783783,62,3,5,Stoppage,Rory,11
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5198237885462555,0.3885135135135135,62,2,5,Stoppage,Dan,10
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.5693832599118943,0.36655405405405406,62,1,5,Stoppage,Oli B,8
+40,30,1st half,Out of play,Hammersmith FC,,,,,61,,2,Out of play,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.22466960352422907,0.22297297297297297,61,2,2,Out of play,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.18502202643171806,0.3108108108108108,61,1,2,Out of play,Dan,10
+39,50,1st half,Them,Hammersmith FC,,,,,60,,5,Them,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.6156387665198237,0.527027027027027,60,5,5,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3744493392070485,0.6418918918918919,60,4,5,Them,Joycey,7
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.41629955947136565,0.6858108108108109,60,3,5,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.44383259911894274,0.8091216216216216,60,2,5,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.3314977973568282,0.6959459459459459,60,1,5,Them,Izzy,15
+39,32,1st half,Them,Hammersmith FC,,,,,59,,8,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3700440528634361,0.23310810810810811,59,8,8,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3634361233480176,0.3310810810810811,59,7,8,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.40748898678414097,0.2972972972972973,59,6,8,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.2698237885462555,0.34628378378378377,59,5,8,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.2533039647577093,0.6283783783783784,59,4,8,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.31938325991189426,0.6554054054054054,59,3,8,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.24669603524229075,0.6165540540540541,59,2,8,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Dan,10,0.3656387665198238,0.6283783783783784,59,1,8,Them,Kofi G,13
+39,4,1st half,Them,Hammersmith FC,,,,,58,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.21475770925110133,0.768581081081081,58,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Sean,1,0.1486784140969163,0.3547297297297297,58,2,3,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3700440528634361,0.22804054054054054,58,1,3,Them,Sean,1
+38,38,1st half,Shot,Hammersmith FC,,,0.8325991189427313,0.46621621621621623,57,,6,Shot,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5903083700440529,0.2905405405405405,57,6,6,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6178414096916299,0.43074324324324326,57,5,6,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5451541850220264,0.597972972972973,57,4,6,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.4658590308370044,0.706081081081081,57,3,6,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.44823788546255505,0.5202702702702703,57,2,6,Shot,Izzy,15
+,,1st half,Pass,Hammersmith FC,Rory,11,0.4592511013215859,0.23141891891891891,57,1,6,Shot,Kofi G,13
+37,8,1st half,Them,Hammersmith FC,,,,,56,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.45594713656387664,0.32263513513513514,56,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.4460352422907489,0.5793918918918919,56,2,3,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Sean,1,0.19383259911894274,0.3564189189189189,56,1,3,Them,Oli B,8
+36,44,1st half,Them,Hammersmith FC,,,,,55,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.6244493392070485,0.30236486486486486,55,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.551762114537445,0.6638513513513513,55,1,2,Them,Rory,11
+36,16,1st half,Shot,Hammersmith FC,,,0.8138766519823789,0.5489864864864865,54,,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Charles,12,0.829295154185022,0.2905405405405405,54,2,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.7566079295154186,0.24662162162162163,54,1,2,Shot,Charles,12
+36,7,1st half,Them,Hammersmith FC,,,,,53,,9,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.45484581497797355,0.5793918918918919,53,9,9,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.525330396475771,0.3125,53,8,9,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.46806167400881055,0.23479729729729729,53,7,9,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3502202643171806,0.30743243243243246,53,6,9,Them,Joycey,7
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.44273127753303965,0.3125,53,5,9,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.39537444933920707,0.3344594594594595,53,4,9,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.19823788546255505,0.5878378378378378,53,3,9,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Sean,1,0.16740088105726872,0.44763513513513514,53,2,9,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Charles,12,0.27973568281938327,0.2652027027027027,53,1,9,Them,Sean,1
+34,38,1st half,Goal,Hammersmith FC,,,0.8248898678414097,0.3783783783783784,52,,1,Goal,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6288546255506607,0.30743243243243246,52,1,1,Goal,,
+33,42,1st half,Shot,Hammersmith FC,,,0.8832599118942731,0.3885135135135135,51,,5,Shot,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.34801762114537443,0.714527027027027,51,5,5,Shot,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.27422907488986786,0.589527027027027,51,4,5,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.2433920704845815,0.3614864864864865,51,3,5,Shot,Izzy,15
+,,1st half,Pass,Hammersmith FC,Sean,1,0.17400881057268722,0.40878378378378377,51,2,5,Shot,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Rory,11,0.28634361233480177,0.5929054054054054,51,1,5,Shot,Sean,1
+32,21,1st half,Shot,Hammersmith FC,,,0.8094713656387665,0.43243243243243246,50,,1,Shot,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.6387665198237885,0.47128378378378377,50,1,1,Shot,,
+32,6,1st half,Shot,Hammersmith FC,,,0.8469162995594713,0.4341216216216216,49,,1,Shot,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.8061674008810573,0.7871621621621622,49,1,1,Shot,,
+31,58,1st half,Them,Hammersmith FC,,,,,48,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.6795154185022027,0.7736486486486487,48,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.183920704845815,0.7736486486486487,48,1,2,Them,Azer,9
+31,44,1st half,Them,Hammersmith FC,,,,,47,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.28083700440528636,0.5101351351351351,47,1,1,Them,,
+30,49,1st half,Out of play,Hammersmith FC,,,,,46,,4,Out of play,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.41519823788546256,0.6841216216216216,46,4,4,Out of play,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.5925110132158591,0.7753378378378378,46,3,4,Out of play,Oli B,8
+,,1st half,Pass,Hammersmith FC,Rory,11,0.43612334801762115,0.27533783783783783,46,2,4,Out of play,Izzy,15
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.35462555066079293,0.4847972972972973,46,1,4,Out of play,Rory,11
+30,24,1st half,Them,Hammersmith FC,,,,,45,,15,Them,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6519823788546255,0.3530405405405405,45,15,15,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.45044052863436124,0.31925675675675674,45,14,15,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.368942731277533,0.4560810810810811,45,13,15,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3370044052863436,0.3091216216216216,45,12,15,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Charles,12,0.3788546255506608,0.20270270270270271,45,11,15,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3832599118942731,0.34797297297297297,45,10,15,Them,Charles,12
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3744493392070485,0.48817567567567566,45,9,15,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Dan,10,0.46806167400881055,0.3902027027027027,45,8,15,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Rory,11,0.289647577092511,0.5101351351351351,45,7,15,Them,Dan,10
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.29515418502202645,0.7246621621621622,45,6,15,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.7092511013215859,0.581081081081081,45,5,15,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6310572687224669,0.5253378378378378,45,4,15,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.4834801762114537,0.6114864864864865,45,3,15,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Rory,11,0.44383259911894274,0.41385135135135137,45,2,15,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Sean,1,0.1817180616740088,0.6131756756756757,45,1,15,Them,Rory,11
+29,12,1st half,Them,Hammersmith FC,,,,,44,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.7852422907488987,0.75,44,1,1,Them,,
+28,56,1st half,Them,Hammersmith FC,,,,,43,,8,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6762114537444934,0.4966216216216216,43,8,8,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5991189427312775,0.4864864864864865,43,7,8,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5539647577092511,0.32094594594594594,43,6,8,Them,Dan,10
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.6343612334801763,0.3125,43,5,8,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6068281938325991,0.41047297297297297,43,4,8,Them,Joycey,7
+,,1st half,Pass,Hammersmith FC,Rory,11,0.48237885462555063,0.41216216216216217,43,3,8,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5275330396475771,0.7027027027027027,43,2,8,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.45484581497797355,0.7179054054054054,43,1,8,Them,Dan,10
+27,59,1st half,Them,Hammersmith FC,,,,,42,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Charles,12,0.31828193832599116,0.32263513513513514,42,1,1,Them,,
+27,23,1st half,Them,Hammersmith FC,,,,,41,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.32709251101321585,0.5641891891891891,41,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.31057268722466963,0.6570945945945946,41,2,3,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.34691629955947134,0.6942567567567568,41,1,3,Them,Oli B,8
+26,7,1st half,Them,Hammersmith FC,,,,,40,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.7433920704845814,0.30743243243243246,40,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.7125550660792952,0.38006756756756754,40,1,2,Them,Joycey,7
+25,22,1st half,Shot,Hammersmith FC,,,0.7202643171806168,0.3733108108108108,39,,5,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.7466960352422908,0.5540540540540541,39,5,5,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6905286343612335,0.5506756756756757,39,4,5,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6927312775330396,0.5033783783783784,39,3,5,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.579295154185022,0.5101351351351351,39,2,5,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.5594713656387665,0.5084459459459459,39,1,5,Shot,Jamo,6
+24,46,1st half,Shot,Hammersmith FC,,,0.8259911894273128,0.40202702702702703,38,,3,Shot,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.7918502202643172,0.7905405405405406,38,3,3,Shot,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6321585903083701,0.5658783783783784,38,2,3,Shot,Azer,9
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.45044052863436124,0.722972972972973,38,1,3,Shot,Winsbury,14
+23,47,1st half,Shot,Hammersmith FC,,,0.7268722466960352,0.4814189189189189,37,,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.7995594713656388,0.6554054054054054,37,2,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Charles,12,0.8325991189427313,0.23648648648648649,37,1,2,Shot,Azer,9
+23,30,1st half,Out of play,Hammersmith FC,,,,,36,,3,Out of play,,
+,,1st half,Pass,Hammersmith FC,Sean,1,0.17731277533039647,0.3716216216216216,36,3,3,Out of play,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.33480176211453744,0.3935810810810811,36,2,3,Out of play,Sean,1
+,,1st half,Pass,Hammersmith FC,Dan,10,0.4779735682819383,0.2922297297297297,36,1,3,Out of play,Kofi G,13
+22,29,1st half,Goal,Hammersmith FC,,,0.8425110132158591,0.40540540540540543,35,,1,Goal,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.8843612334801763,0.856418918918919,35,1,1,Goal,,
+22,5,1st half,Them,Hammersmith FC,,,,,34,,17,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5925110132158591,0.6486486486486487,34,17,17,Them,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6574889867841409,0.5253378378378378,34,16,17,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.5616740088105727,0.5540540540540541,34,15,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6299559471365639,0.6858108108108109,34,14,17,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6354625550660793,0.5168918918918919,34,13,17,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5936123348017621,0.28209459459459457,34,12,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Charles,12,0.6090308370044053,0.1891891891891892,34,11,17,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5495594713656388,0.3260135135135135,34,10,17,Them,Charles,12
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.43061674008810574,0.6976351351351351,34,9,17,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.47687224669603523,0.731418918918919,34,8,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.3524229074889868,0.6570945945945946,34,7,17,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.3491189427312775,0.6486486486486487,34,6,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.39537444933920707,0.6638513513513513,34,5,17,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6784140969162996,0.5152027027027027,34,4,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.525330396475771,0.527027027027027,34,3,17,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.42290748898678415,0.5388513513513513,34,2,17,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.1905286343612335,0.8378378378378378,34,1,17,Them,Oli B,8
+20,51,1st half,Shot,Hammersmith FC,,,0.6585903083700441,0.42905405405405406,33,,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6431718061674009,0.668918918918919,33,2,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.7147577092511013,0.706081081081081,33,1,2,Shot,Oli B,8
+20,37,1st half,Them,Hammersmith FC,,,,,32,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.6101321585903083,0.4206081081081081,32,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6751101321585903,0.6773648648648649,32,1,2,Them,Rory,11
+20,14,1st half,Out of play,Hammersmith FC,,,,,31,,1,Out of play,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.7323788546255506,0.7432432432432432,31,1,1,Out of play,,
+19,21,1st half,Them,Hammersmith FC,,,,,30,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.6795154185022027,0.7972972972972973,30,1,1,Them,,
+19,7,1st half,Them,Hammersmith FC,,,,,29,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.3623348017621145,0.6858108108108109,29,1,1,Them,,
+18,34,1st half,Shot,Hammersmith FC,,,0.8645374449339207,0.40878378378378377,28,,1,Shot,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.9008810572687225,0.8597972972972973,28,1,1,Shot,,
+17,39,1st half,Out of play,Hammersmith FC,,,,,27,,1,Out of play,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.44713656387665196,0.3091216216216216,27,1,1,Out of play,,
+16,50,1st half,Shot,Hammersmith FC,,,0.6585903083700441,0.32263513513513514,26,,11,Shot,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6806167400881057,0.48986486486486486,26,11,11,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6189427312775331,0.5760135135135135,26,10,11,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.5781938325991189,0.7077702702702703,26,9,11,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.7015418502202643,0.6875,26,8,11,Shot,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.8314977973568282,0.8023648648648649,26,7,11,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.5539647577092511,0.6537162162162162,26,6,11,Shot,Izzy,15
+,,1st half,Pass,Hammersmith FC,Rory,11,0.44162995594713655,0.41385135135135137,26,5,11,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.38215859030837,0.5912162162162162,26,4,11,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.4812775330396476,0.6942567567567568,26,3,11,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.4185022026431718,0.6469594594594594,26,2,11,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.3623348017621145,0.6587837837837838,26,1,11,Shot,Oli B,8
+16,3,1st half,Them,Hammersmith FC,,,,,25,,12,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.3314977973568282,0.6351351351351351,25,12,12,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.3623348017621145,0.643581081081081,25,11,12,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.31607929515418504,0.5591216216216216,25,10,12,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Sean,1,0.1828193832599119,0.46790540540540543,25,9,12,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3964757709251101,0.38344594594594594,25,8,12,Them,Sean,1
+,,1st half,Pass,Hammersmith FC,Charles,12,0.6024229074889867,0.15202702702702703,25,7,12,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5506607929515418,0.5709459459459459,25,6,12,Them,Charles,12
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.6387665198237885,0.7483108108108109,25,5,12,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6530837004405287,0.5101351351351351,25,4,12,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Dan,10,0.6167400881057269,0.28885135135135137,25,3,12,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.551762114537445,0.34628378378378377,25,2,12,Them,Dan,10
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5594713656387665,0.19932432432432431,25,1,12,Them,Oli B,8
+15,8,1st half,Them,Hammersmith FC,,,,,24,,9,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.35462555066079293,0.7432432432432432,24,9,9,Them,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.5308370044052864,0.8209459459459459,24,8,9,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6497797356828194,0.6368243243243243,24,7,9,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.5495594713656388,0.7550675675675675,24,6,9,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Azer,9,0.7081497797356828,0.7432432432432432,24,5,9,Them,Izzy,15
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.4658590308370044,0.30405405405405406,24,4,9,Them,Azer,9
+,,1st half,Pass,Hammersmith FC,Rory,11,0.381057268722467,0.32094594594594594,24,3,9,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.27973568281938327,0.5591216216216216,24,2,9,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Sean,1,0.2544052863436123,0.32432432432432434,24,1,9,Them,Izzy,15
+14,24,1st half,Them,Hammersmith FC,,,,,23,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.8909691629955947,0.8682432432432432,23,1,1,Them,,
+13,0,1st half,Stoppage,Hammersmith FC,,,,,22,,1,Stoppage,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.75,0.6351351351351351,22,1,1,Stoppage,,
+12,18,1st half,Them,Hammersmith FC,,,,,21,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6894273127753304,0.7331081081081081,21,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.6145374449339207,0.7280405405405406,21,2,3,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Azer,9,0.7422907488986784,0.7364864864864865,21,1,3,Them,Kofi G,13
+11,54,1st half,Them,Hammersmith FC,,,,,20,,1,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.4107929515418502,0.23817567567567569,20,1,1,Them,,
+10,45,1st half,Shot,Hammersmith FC,,,0.8502202643171806,0.40371621621621623,19,,4,Shot,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.6651982378854625,0.16216216216216217,19,4,4,Shot,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.7048458149779736,0.2972972972972973,19,3,4,Shot,Joycey,7
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5693832599118943,0.2939189189189189,19,2,4,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Charles,12,0.6145374449339207,0.1891891891891892,19,1,4,Shot,Rory,11
+10,20,1st half,Them,Hammersmith FC,,,,,18,,3,Them,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.6607929515418502,0.40540540540540543,18,3,3,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5748898678414097,0.3564189189189189,18,2,3,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.46255506607929514,0.30236486486486486,18,1,3,Them,Dan,10
+10,11,1st half,Them,Hammersmith FC,,,,,17,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Sean,1,0.17731277533039647,0.527027027027027,17,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.34030837004405284,0.4966216216216216,17,1,2,Them,Sean,1
+9,31,1st half,Shot,Hammersmith FC,,,0.8557268722466961,0.6233108108108109,16,,6,Shot,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.6861233480176211,0.6047297297297297,16,6,6,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5848017621145375,0.5557432432432432,16,5,6,Shot,Dan,10
+,,1st half,Pass,Hammersmith FC,Rory,11,0.5341409691629956,0.3277027027027027,16,4,6,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.6233480176211453,0.6300675675675675,16,3,6,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6751101321585903,0.7652027027027027,16,2,6,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.579295154185022,0.6554054054054054,16,1,6,Shot,Jamo,6
+9,8,1st half,Them,Hammersmith FC,,,,,15,,5,Them,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.6894273127753304,0.6402027027027027,15,5,5,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.3436123348017621,0.5574324324324325,15,4,5,Them,Azer,9
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.28634361233480177,0.5489864864864865,15,3,5,Them,Jamo,6
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.2907488986784141,0.33952702702702703,15,2,5,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Sean,1,0.17731277533039647,0.4510135135135135,15,1,5,Them,Oli B,8
+7,52,1st half,Shot,Hammersmith FC,,,0.8116740088105727,0.6013513513513513,14,,4,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6464757709251101,0.46621621621621623,14,4,4,Shot,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.5781938325991189,0.33614864864864863,14,3,4,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3854625550660793,0.3091216216216216,14,2,4,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Sean,1,0.14427312775330398,0.5641891891891891,14,1,4,Shot,Rory,11
+7,23,1st half,Out of play,Hammersmith FC,,,,,13,,11,Out of play,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.6134361233480177,0.3547297297297297,13,11,11,Out of play,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.6376651982378855,0.5777027027027027,13,10,11,Out of play,Dan,10
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.355726872246696,0.33614864864864863,13,9,11,Out of play,Azer,9
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.4129955947136564,0.16216216216216217,13,8,11,Out of play,Oli B,8
+,,1st half,Pass,Hammersmith FC,Dan,10,0.4008810572687225,0.2483108108108108,13,7,11,Out of play,Joycey,7
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.34140969162995594,0.40371621621621623,13,6,11,Out of play,Dan,10
+,,1st half,Pass,Hammersmith FC,Dan,10,0.3667400881057269,0.31925675675675674,13,5,11,Out of play,Oli B,8
+,,1st half,Pass,Hammersmith FC,Charles,12,0.40748898678414097,0.2719594594594595,13,4,11,Out of play,Dan,10
+,,1st half,Pass,Hammersmith FC,Rory,11,0.31167400881057267,0.3091216216216216,13,3,11,Out of play,Charles,12
+,,1st half,Pass,Hammersmith FC,Charles,12,0.27422907488986786,0.22972972972972974,13,2,11,Out of play,Rory,11
+,,1st half,Pass,Hammersmith FC,Sean,1,0.21035242290748898,0.27871621621621623,13,1,11,Out of play,Charles,12
+6,44,1st half,Shot,Hammersmith FC,,,0.7444933920704846,0.6672297297297297,12,,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Azer,9,0.6651982378854625,0.6570945945945946,12,2,2,Shot,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.45154185022026433,0.5827702702702703,12,1,2,Shot,Azer,9
+6,2,1st half,Out of play,Hammersmith FC,,,,,11,,1,Out of play,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.9085903083700441,0.1554054054054054,11,1,1,Out of play,,
+5,26,1st half,Shot,Hammersmith FC,,,0.6464757709251101,0.35135135135135137,10,,13,Shot,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.6233480176211453,0.4831081081081081,10,13,13,Shot,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.43832599118942733,0.6756756756756757,10,12,13,Shot,Dan,10
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.43061674008810574,0.6587837837837838,10,11,13,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.6233480176211453,0.5675675675675675,10,10,13,Shot,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5473568281938326,0.6638513513513513,10,9,13,Shot,Jamo,6
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.5980176211453745,0.6385135135135135,10,8,13,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.5308370044052864,0.543918918918919,10,7,13,Shot,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Rory,11,0.45154185022026433,0.2939189189189189,10,6,13,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Dan,10,0.5693832599118943,0.3141891891891892,10,5,13,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.46365638766519823,0.30067567567567566,10,4,13,Shot,Dan,10
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.4900881057268722,0.3530405405405405,10,3,13,Shot,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.43171806167400884,0.3158783783783784,10,2,13,Shot,Oli B,8
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.42290748898678415,0.5101351351351351,10,1,13,Shot,Rory,11
+4,47,1st half,Them,Hammersmith FC,,,,,9,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.3039647577092511,0.5,9,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Sean,1,0.15969162995594713,0.5067567567567568,9,1,2,Them,Dan,10
+4,2,1st half,Them,Hammersmith FC,,,,,8,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Rory,11,0.3986784140969163,0.4983108108108108,8,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3590308370044053,0.7010135135135135,8,1,2,Them,Rory,11
+3,43,1st half,Them,Hammersmith FC,,,,,7,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.5187224669603524,0.8462837837837838,7,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Izzy,15,0.5892070484581498,0.8074324324324325,7,1,2,Them,Kofi G,13
+3,31,1st half,Out of play,Hammersmith FC,,,,,6,,1,Out of play,,
+,,1st half,Pass,Hammersmith FC,Joycey,7,0.7929515418502202,0.7567567567567568,6,1,1,Out of play,,
+3,20,1st half,Them,Hammersmith FC,,,,,5,,6,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.368942731277533,0.5692567567567568,5,6,6,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.2422907488986784,0.5760135135135135,5,5,6,Them,Dan,10
+,,1st half,Pass,Hammersmith FC,Rory,11,0.2698237885462555,0.24493243243243243,5,4,6,Them,Kofi G,13
+,,1st half,Pass,Hammersmith FC,Charles,12,0.29625550660792954,0.14358108108108109,5,3,6,Them,Rory,11
+,,1st half,Pass,Hammersmith FC,Rory,11,0.2522026431718062,0.2516891891891892,5,2,6,Them,Charles,12
+,,1st half,Pass,Hammersmith FC,Sean,1,0.13656387665198239,0.40878378378378377,5,1,6,Them,Rory,11
+2,4,1st half,Them,Hammersmith FC,,,,,4,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Dan,10,0.35462555066079293,0.589527027027027,4,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.33590308370044053,0.7043918918918919,4,1,2,Them,Dan,10
+1,53,1st half,Them,Hammersmith FC,,,,,3,,2,Them,,
+,,1st half,Pass,Hammersmith FC,Jamo,6,0.4647577092511013,0.7212837837837838,3,2,2,Them,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.34801762114537443,0.7111486486486487,3,1,2,Them,Jamo,6
+1,16,1st half,Out of play,Hammersmith FC,,,,,2,,1,Out of play,,
+,,1st half,Pass,Hammersmith FC,Kofi G,13,0.14317180616740088,0.7804054054054054,2,1,1,Out of play,,
+0,49,1st half,Them,Hammersmith FC,,,,,1,,4,Them,,
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.3513215859030837,0.5287162162162162,1,4,4,Them,,
+,,1st half,Pass,Hammersmith FC,Winsbury,14,0.5671806167400881,0.3327702702702703,1,3,4,Them,Oli B,8
+,,1st half,Pass,Hammersmith FC,Dan,10,0.473568281938326,0.28209459459459457,1,2,4,Them,Winsbury,14
+,,1st half,Pass,Hammersmith FC,Oli B,8,0.42070484581497797,0.25506756756756754,1,1,4,Them,Dan,10

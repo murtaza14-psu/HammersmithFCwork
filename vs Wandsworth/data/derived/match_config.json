@@ -1,0 +1,100 @@
+{
+ "team": "Hammersmith FC",
+ "opponent": "Wandsworth",
+ "date": "2026-11-07",
+ "goals_against": {
+  "1st half": 0,
+  "2nd half": 1
+ },
+ "opposition_goals": [
+  {
+   "minute": 93,
+   "second": 28,
+   "period": "2nd half",
+   "shirt": 7
+  }
+ ],
+ "first_half_direction": "right-to-left",
+ "short": {
+  "Angus Lintern": "Angus",
+  "Charles Frimpong": "Charles",
+  "Charlie Joyce": "Charlie",
+  "Dan Taylor": "Dan",
+  "Isiah Fraser": "Isiah",
+  "James Tullet": "James",
+  "Nick Wharton": "Nick",
+  "Oscar Kofi": "Oscar K",
+  "Sam Pilkington": "Sam",
+  "Sami Omaar": "Sami",
+  "Sean Foster": "Sean",
+  "Stavros Akriviadis": "Stavros",
+  "Tom McGivern": "Tom"
+ },
+ "jersey": {
+  "Angus": 4,
+  "Charles": 2,
+  "Charlie": 7,
+  "Dan": 14,
+  "Isiah": 5,
+  "James": 6,
+  "Nick": 11,
+  "Oscar K": 12,
+  "Sam": 9,
+  "Sami": 15,
+  "Sean": 1,
+  "Stavros": 8,
+  "Tom": 3
+ },
+ "jersey_labels": {
+  "Angus": "4",
+  "Charles": "2",
+  "Charlie": "7",
+  "Dan": "14",
+  "Isiah": "5",
+  "James": "6",
+  "Nick": "11",
+  "Oscar K": "12",
+  "Sam": "9",
+  "Sami": "15",
+  "Sean": "1",
+  "Stavros": "8",
+  "Tom": "3"
+ },
+ "starters": [
+  "Angus",
+  "Charles",
+  "Charlie",
+  "Isiah",
+  "James",
+  "Nick",
+  "Oscar K",
+  "Sam",
+  "Sami",
+  "Sean",
+  "Tom"
+ ],
+ "goalkeeper": "Sean",
+ "periods": [
+  "1-15",
+  "16-30",
+  "31-45+",
+  "45-60",
+  "61-75",
+  "76-95+"
+ ],
+ "clashes": [],
+ "acknowledgement": null,
+ "notes": [
+  "Hammersmith attacked right to left in the first half and left to right in the second; the maps, thirds and zones in this report follow that direction.",
+  "Wandsworth's only goal (93:28, second half, their jersey #7) is not part of the event log; it was added by the analyst, so the final score is 2-1. Sami Omaar's shirt number was corrected from #13 to #15 in both logs."
+ ],
+ "files": {
+  "events": "Hammersmith_Fc_vs_Wandsworth_2026-11-07.csv",
+  "passing": "Hammersmith_vs_Wandsworth_2026-11-07_passing.csv"
+ },
+ "half_bounds": {
+  "ht_end": 2741,
+  "second_start": 2741,
+  "end": 5733
+ }
+}

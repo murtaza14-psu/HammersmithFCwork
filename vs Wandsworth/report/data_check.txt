@@ -1,0 +1,17 @@
+Data check - Hammersmith FC vs Wandsworth (2026-11-07)
+
+Event log   : Hammersmith_Fc_vs_Wandsworth_2026-11-07.csv  (573 rows)
+Passing log : Hammersmith_vs_Wandsworth_2026-11-07_passing.csv  (570 rows)
+Opponent    : Wandsworth
+Goals conceded: {'1st half': 0, '2nd half': 1}
+Goalkeeper  : Sean
+Starters    : Angus, Charles, Charlie, Isiah, James, Nick, Oscar K, Sam, Sami, Sean, Tom
+
+Names corrected automatically
+  (none)
+
+Warnings - worth a look
+  (none)
+
+Notes
+  - Hammersmith attacked right-to-left in the 1st half and left-to-right in the 2nd; the tagged positions are used as they are and all captions, thirds and zones follow that direction.

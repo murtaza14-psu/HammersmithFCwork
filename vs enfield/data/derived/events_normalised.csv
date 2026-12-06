@@ -1,0 +1,518 @@
+match_minute,match_second,period,event_type,team_name,player_name,jersey_number,assist_name,sub_in_name,goal_type,outcome,duel_type,card_color,pitch_x,pitch_y,end_pitch_x,end_pitch_y,possession
+96,3,2nd half,Goal,Hammersmith FC,Stavros,9,Nick,,open_play,,,,0.1656441717791411,0.5458823529411765,,,
+95,49,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+95,49,2nd half,Interception,Hammersmith FC,James,6,,,,,,,0.6088957055214724,0.5270588235294118,,,
+95,46,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.7131901840490797,0.3458823529411765,,,
+95,39,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+95,30,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+95,30,2nd half,Clearance,Hammersmith FC,Isiah,15,,,,,,,0.8573619631901841,0.20705882352941177,,,
+95,20,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+95,7,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+95,7,2nd half,Clearance,Hammersmith FC,Aaron,1,,,,,,,0.8496932515337423,0.2211764705882353,,,
+94,41,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+94,21,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+94,21,2nd half,Interception,Hammersmith FC,Charles,12,,,,,,,0.598159509202454,0.23529411764705882,,,
+93,58,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+93,14,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+93,14,2nd half,Goal,Hammersmith FC,Oscar Q,14,Stavros,,open_play,,,,0.19171779141104295,0.5905882352941176,,,
+92,39,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+92,30,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+92,26,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+91,56,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+91,26,2nd half,Interception,Hammersmith FC,James,6,,,,,,,0.647239263803681,0.3623529411764706,,,
+91,23,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+90,46,2nd half,Substitution,Hammersmith FC,Azer,13,,Nick,,,,,,,,,
+90,46,2nd half,Foul,Hammersmith FC,Azer,13,,,,,,,0.2361963190184049,0.13647058823529412,,,
+90,30,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+90,20,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+90,20,2nd half,Duel,Hammersmith FC,Charlie,7,,,,won,grounded,,0.44631901840490795,0.3411764705882353,,,
+90,17,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+89,54,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+89,41,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+89,35,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+89,32,2nd half,Interception,Hammersmith FC,James,6,,,,,,,0.294478527607362,0.7788235294117647,,,
+89,32,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+89,22,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+89,21,2nd half,Duel,Hammersmith FC,Oscar K,14,,,,won,grounded,,0.4110429447852761,0.7811764705882352,,,
+89,18,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+89,14,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+89,4,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+88,44,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+88,24,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+88,4,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.5460122699386503,0.43529411764705883,,,
+88,1,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+87,31,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+87,31,2nd half,Shot,Hammersmith FC,Oscar Q,14,,,,off_target,,,0.2254601226993865,0.5505882352941176,,,
+87,21,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+87,8,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.6503067484662577,0.31058823529411766,,,
+87,2,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+86,28,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+86,28,2nd half,Shot,Hammersmith FC,Charlie,7,,,,off_target,,,0.27607361963190186,0.48705882352941177,,,
+86,15,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+86,15,2nd half,Interception,Hammersmith FC,Charles,12,,,,,,,0.647239263803681,0.2564705882352941,,,
+85,35,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.6625766871165644,0.35764705882352943,,,
+85,35,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+85,1,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+85,1,2nd half,Offside,Hammersmith FC,Azer,13,,,,,,,0.16257668711656442,0.32,,,
+84,55,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+84,48,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+84,32,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+84,29,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.5475460122699386,0.4470588235294118,,,
+84,26,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+84,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+83,57,2nd half,Interception,Hammersmith FC,James,6,,,,,,,0.8588957055214724,0.4541176470588235,,,
+83,47,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+83,37,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+83,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+83,0,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+81,57,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+81,57,2nd half,Block,Hammersmith FC,Tom,12,,,,,,,0.8466257668711656,0.5858823529411765,,,
+81,54,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+80,31,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+80,31,2nd half,Foul,Hammersmith FC,Oscar Q,14,,,,,,,0.8174846625766872,0.8047058823529412,,,
+80,20,2nd half,Duel,Hammersmith FC,Oscar Q,14,,,,lost,grounded,,0.7914110429447853,0.8282352941176471,,,
+80,4,2nd half,Interception,Hammersmith FC,Charles,12,,,,,,,0.5843558282208589,0.1811764705882353,,,
+79,48,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+79,42,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+79,29,2nd half,Substitution,Hammersmith FC,Nick,11,,Oscar Q,,,,,,,,,
+78,59,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+78,49,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+78,39,2nd half,Clearance,Hammersmith FC,Isiah,15,,,,,,,0.8144171779141104,0.49411764705882355,,,
+78,33,2nd half,Interception,Hammersmith FC,Charlie,7,,,,,,,0.7898773006134969,0.52,,,
+78,19,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+78,9,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+78,9,2nd half,Duel,Hammersmith FC,Tom,12,,,,won,grounded,,0.843558282208589,0.5882352941176471,,,
+78,6,2nd half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.8159509202453987,0.5341176470588235,,,
+77,56,2nd half,Interception,Hammersmith FC,James,6,,,,,,,0.8374233128834356,0.40705882352941175,,,
+77,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+77,40,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+77,37,2nd half,Duel,Hammersmith FC,Charles,12,,,,won,aerial,,0.7484662576687117,0.3176470588235294,,,
+77,28,2nd half,Clearance,Hammersmith FC,Tom,12,,,,,,,0.8297546012269938,0.6564705882352941,,,
+77,28,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+76,58,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+76,58,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.8573619631901841,0.6494117647058824,,,
+76,45,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.7469325153374233,0.6423529411764706,,,
+76,35,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+76,35,2nd half,Duel,Hammersmith FC,Charles,12,,,,lost,aerial,,0.3266871165644172,0.3458823529411765,,,
+76,29,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+76,2,2nd half,Corner,Hammersmith FC,Stavros,9,,,,,,,,,,,
+76,2,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+75,59,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+75,20,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+75,7,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+75,7,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.6733128834355828,0.6517647058823529,,,
+75,0,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+75,0,2nd half,Shot,Hammersmith FC,Azer,13,,,,blocked,,,0.31441717791411045,0.3270588235294118,,,
+74,47,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+74,47,2nd half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.6226993865030674,0.4023529411764706,,,
+74,34,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+74,21,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+73,24,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+73,7,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+73,0,2nd half,Duel,Hammersmith FC,James,6,,,,won,aerial,,0.6012269938650306,0.34823529411764703,,,
+73,0,2nd half,Interception,Hammersmith FC,Nick,11,,,,,,,0.6058282208588958,0.36941176470588233,,,
+72,56,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+72,40,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+72,1,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+71,45,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+71,32,2nd half,Interception,Hammersmith FC,Tom,12,,,,,,,0.7055214723926381,0.6776470588235294,,,
+71,15,2nd half,Interception,Hammersmith FC,Tom,12,,,,,,,0.7085889570552147,0.691764705882353,,,
+70,59,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.5736196319018405,0.31529411764705884,,,
+70,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+70,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+69,57,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+69,37,2nd half,Corner,Hammersmith FC,Stavros,9,,,,,,,,,,,
+69,37,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+69,24,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+68,58,2nd half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+68,58,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+68,45,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+68,36,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+68,19,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+68,16,2nd half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.656441717791411,0.6752941176470588,,,
+68,16,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+68,9,2nd half,Duel,Hammersmith FC,Stavros,9,,,,,aerial,,0.34662576687116564,0.6941176470588235,,,
+68,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+67,46,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+67,43,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,lost,grounded,,0.7638036809815951,0.8211764705882353,,,
+67,36,2nd half,Interception,Hammersmith FC,Tom,12,,,,,,,0.6365030674846626,0.7952941176470588,,,
+67,29,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+67,19,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+67,19,2nd half,Duel,Hammersmith FC,Charles,12,,,,won,grounded,,0.8113496932515337,0.18588235294117647,,,
+67,6,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,lost,aerial,,0.7039877300613497,0.48470588235294115,,,
+67,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+66,23,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+66,23,2nd half,Offside,Hammersmith FC,Oscar K,14,,,,,,,0.12423312883435583,0.6541176470588236,,,
+66,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+66,0,2nd half,Substitution,Hammersmith FC,Ruaridh,4,,Charles,,,,,,,,,
+64,48,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+64,52,2nd half,Clearance,Hammersmith FC,Kofi G,5,,,,,,,0.6871165644171779,0.6305882352941177,,,
+64,39,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+64,22,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,grounded,,0.6058282208588958,0.32235294117647056,,,
+63,52,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+63,52,2nd half,Interception,Hammersmith FC,Nick,11,,,,,,,0.4432515337423313,0.6447058823529411,,,
+63,46,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+63,40,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+63,27,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+63,20,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+62,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+62,6,2nd half,Substitution,Hammersmith FC,Charles,12,,Tom,,,,,,,,,
+61,49,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+61,16,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+60,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+60,53,2nd half,Duel,Hammersmith FC,James,6,,,,won,aerial,,0.6165644171779141,0.7388235294117647,,,
+60,49,2nd half,Duel,Hammersmith FC,Ruaridh,4,,,,lost,aerial,,0.651840490797546,0.5764705882352941,,,
+60,39,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+60,12,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+60,2,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+59,12,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+59,9,2nd half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.3159509202453988,0.5411764705882353,,,
+59,9,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+58,52,2nd half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+58,52,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+58,49,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+58,32,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+58,32,2nd half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+58,23,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+58,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+58,1,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+57,58,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+57,58,2nd half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.6687116564417178,0.36941176470588233,,,
+57,52,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+57,46,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+57,46,2nd half,Interception,Hammersmith FC,Nick,11,,,,,,,0.7944785276073619,0.31058823529411766,,,
+57,46,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+57,26,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+57,26,2nd half,Foul,Hammersmith FC,Charlie,7,,,,,,,0.3220858895705521,0.15529411764705883,,,
+57,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+56,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+56,6,2nd half,Goal,Hammersmith FC,Azer,13,James,,open_play,,,,0.28680981595092025,0.32941176470588235,,,
+55,49,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+55,49,2nd half,Interception,Hammersmith FC,Charles,12,,,,,,,0.8144171779141104,0.5905882352941176,,,
+55,32,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+55,26,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+55,23,2nd half,Clearance,Hammersmith FC,Kofi G,5,,,,,,,0.838957055214724,0.4188235294117647,,,
+55,16,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.8312883435582822,0.4258823529411765,,,
+55,13,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+54,56,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+54,56,2nd half,Clearance,Hammersmith FC,Ruaridh,4,,,,,,,0.8328220858895705,0.3905882352941176,,,
+54,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+54,13,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+54,13,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+54,13,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+54,6,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+54,6,2nd half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.6825153374233128,0.39294117647058824,,,
+53,59,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+53,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+53,46,2nd half,Duel,Hammersmith FC,Nick,11,,,,won,aerial,,0.6687116564417178,0.25176470588235295,,,
+53,43,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+53,37,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+53,20,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+52,53,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+52,30,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+52,30,2nd half,Duel,Hammersmith FC,Azer,13,,,,won,grounded,,0.36809815950920244,0.25882352941176473,,,
+52,17,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+51,51,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+51,48,2nd half,Shot,Hammersmith FC,Azer,13,,,,off_target,,,0.28067484662576686,0.44,,,
+51,38,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+51,38,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.8220858895705522,0.4117647058823529,,,
+51,23,2nd half,Duel,Hammersmith FC,James,6,,,,lost,aerial,,0.44631901840490795,0.32941176470588235,,,
+51,20,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.5966257668711656,0.24235294117647058,,,
+51,13,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.6717791411042945,0.22823529411764706,,,
+51,3,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+50,46,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+50,30,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+50,30,2nd half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.6349693251533742,0.3388235294117647,,,
+50,20,2nd half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.6349693251533742,0.5411764705882353,,,
+50,13,2nd half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+50,4,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+50,4,1st half,Goal,Hammersmith FC,Stavros,9,Azer,,open_play,,,,0.8711656441717791,0.47294117647058825,,,
+49,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+49,55,1st half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.2837423312883436,0.6164705882352941,,,
+49,39,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+49,26,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+49,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+48,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+48,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+47,59,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.3220858895705521,0.3411764705882353,,,
+47,52,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+47,29,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+47,29,1st half,Offside,Hammersmith FC,Charlie,7,,,,,,,0.8773006134969326,0.3835294117647059,,,
+47,13,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+47,13,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.3282208588957055,0.5247058823529411,,,
+47,10,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+46,37,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+46,40,1st half,Shot,Hammersmith FC,Azer,13,,,,off_target,,,0.44631901840490795,0.5858823529411765,,,
+46,37,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+46,34,1st half,Clearance,Hammersmith FC,Charlie,7,,,,,,,0.15950920245398773,0.36470588235294116,,,
+46,31,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+45,41,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+45,38,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+45,32,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+45,26,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+45,26,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.6365030674846626,0.2211764705882353,,,
+45,17,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+45,11,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+45,1,1st half,Duel,Hammersmith FC,James,6,,,,lost,aerial,,0.5782208588957055,0.3247058823529412,,,
+44,58,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+44,32,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+44,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+44,12,1st half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.3389570552147239,0.30117647058823527,,,
+44,2,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+43,59,1st half,Duel,Hammersmith FC,Nick,11,,,,won,grounded,,0.6134969325153374,0.3058823529411765,,,
+43,52,1st half,Foul,Hammersmith FC,Oscar K,14,,,,,,,0.8573619631901841,0.2988235294117647,,,
+43,39,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+43,32,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+43,22,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+42,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+42,48,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+42,45,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+42,42,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+42,42,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.38496932515337423,0.3388235294117647,,,
+42,28,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+42,25,1st half,Shot,Hammersmith FC,Azer,13,,,,on_target,,,0.5812883435582822,0.5058823529411764,,,
+42,22,1st half,Interception,Hammersmith FC,Azer,13,,,,,,,0.5153374233128835,0.5388235294117647,,,
+42,22,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+42,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+42,16,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+42,13,1st half,Block,Hammersmith FC,Charlie,7,,,,,,,0.33588957055214724,0.4164705882352941,,,
+41,56,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+41,43,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+41,40,1st half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.24846625766871167,0.6611764705882353,,,
+41,30,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+41,27,1st half,Duel,Hammersmith FC,Stavros,9,,,,lost,aerial,,0.6993865030674846,0.611764705882353,,,
+41,24,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+41,4,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+40,57,1st half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.28680981595092025,0.6870588235294117,,,
+40,54,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+40,31,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+40,21,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+40,1,1st half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+40,1,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+40,1,1st half,Shot,Hammersmith FC,Stavros,9,,,,blocked,,,0.7960122699386503,0.6423529411764706,,,
+39,51,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+39,41,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+39,29,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+39,29,1st half,Duel,Hammersmith FC,Nick,11,,,,lost,aerial,,0.3726993865030675,0.6517647058823529,,,
+39,29,1st half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.24233128834355827,0.7741176470588236,,,
+39,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+38,49,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+38,23,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+37,57,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+37,44,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+37,38,1st half,Save,Hammersmith FC,,,,,,deflected,,,,,,,
+37,38,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+37,18,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+37,12,1st half,Interception,Hammersmith FC,Charles,12,,,,,,,0.17484662576687116,0.39294117647058824,,,
+37,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+36,36,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+36,32,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+36,27,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+36,27,1st half,Interception,Hammersmith FC,Oscar K,14,,,,,,,0.7469325153374233,0.2447058823529412,,,
+36,21,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+36,18,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+36,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+36,6,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+35,43,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+35,37,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+35,31,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+35,21,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+35,15,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+35,12,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+35,9,1st half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.4263803680981595,0.7105882352941176,,,
+35,3,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+34,56,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+34,53,1st half,Interception,Hammersmith FC,Charles,12,,,,,,,0.2085889570552147,0.48,,,
+34,23,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+34,20,1st half,Duel,Hammersmith FC,Stavros,9,,,,lost,aerial,,0.7239263803680982,0.7976470588235294,,,
+34,20,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+34,13,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+34,10,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+34,7,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+34,7,1st half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.2223926380368098,0.7741176470588236,,,
+34,4,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+33,7,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+33,7,1st half,Shot,Hammersmith FC,Azer,13,,,,off_target,,,0.799079754601227,0.76,,,
+32,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+32,51,1st half,Shot,Hammersmith FC,Oscar K,14,,,,blocked,,,0.8098159509202454,0.4588235294117647,,,
+32,48,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+32,38,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+32,20,1st half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+32,20,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+31,54,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+31,54,1st half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.40644171779141103,0.8,,,
+31,51,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+31,24,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+31,4,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+29,41,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+29,34,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+29,28,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+29,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+29,2,1st half,Shot,Hammersmith FC,Ruaridh,4,,,,off_target,,,0.39263803680981596,0.3952941176470588,,,
+29,2,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+29,2,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+28,53,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+28,53,1st half,Interception,Hammersmith FC,Charlie,7,,,,,,,0.3834355828220859,0.46352941176470586,,,
+28,53,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+28,44,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+28,44,1st half,Interception,Hammersmith FC,Oscar K,14,,,,,,,0.24539877300613497,0.1976470588235294,,,
+28,44,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+28,37,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+28,37,1st half,Block,Hammersmith FC,Ruaridh,4,,,,,,,0.22392638036809817,0.35294117647058826,,,
+28,34,1st half,Duel,Hammersmith FC,Isiah,15,,,,won,aerial,,0.24539877300613497,0.6,,,
+28,24,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.2791411042944785,0.35764705882352943,,,
+28,21,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+28,15,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+28,2,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+27,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+27,42,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+27,35,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+27,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+27,16,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.15644171779141106,0.4258823529411765,,,
+27,13,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+24,10,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+24,10,1st half,Foul,Hammersmith FC,Azer,13,,,,,,yellow,0.450920245398773,0.5905882352941176,,,
+24,4,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+24,4,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.19171779141104295,0.29411764705882354,,,
+24,1,1st half,Duel,Hammersmith FC,Oscar K,14,,,,lost,aerial,,0.26993865030674846,0.2164705882352941,,,
+24,1,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+22,57,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+22,42,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,lost,aerial,,0.28680981595092025,0.36470588235294116,,,
+22,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+21,46,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+21,46,1st half,Duel,Hammersmith FC,Kofi G,5,,,,won,grounded,,0.4662576687116564,0.3388235294117647,,,
+21,40,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+21,10,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+21,10,1st half,Save,Hammersmith FC,,,,,,held,,,,,,,
+21,7,1st half,Interception,Hammersmith FC,Stavros,9,,,,,,,0.3496932515337423,0.6235294117647059,,,
+21,7,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+21,1,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+20,54,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+20,48,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+20,41,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+20,31,1st half,Interception,Hammersmith FC,Charlie,7,,,,,,,0.1794478527607362,0.5905882352941176,,,
+20,24,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+20,1,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+20,0,1st half,Duel,Hammersmith FC,Charles,12,,,,won,aerial,,0.1441717791411043,0.5105882352941177,,,
+19,57,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+18,57,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+18,57,1st half,Foul,Hammersmith FC,Ruaridh,4,,,,,,,0.16717791411042945,0.2235294117647059,,,
+18,51,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+18,45,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+18,42,1st half,Duel,Hammersmith FC,Kofi G,5,,,,won,aerial,,0.28680981595092025,0.4047058823529412,,,
+18,35,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+18,18,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+18,12,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+18,5,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+17,18,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+17,18,1st half,Goal,Hammersmith FC,Oscar K,14,Kofi G,,open_play,,,,0.7883435582822086,0.47058823529411764,,,
+16,35,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+16,35,1st half,Duel,Hammersmith FC,Kofi G,5,,,,won,grounded,,0.19171779141104295,0.7929411764705883,,,
+16,29,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+16,22,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+16,12,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+16,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+16,6,1st half,Duel,Hammersmith FC,James,6,,,,lost,aerial,,0.38496932515337423,0.8211764705882353,,,
+16,3,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+15,53,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+15,26,1st half,Interception,Hammersmith FC,Oscar K,14,,,,,,,0.5628834355828221,0.2211764705882353,,,
+15,26,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+15,17,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+15,17,1st half,Duel,Hammersmith FC,Oscar K,14,,,,won,aerial,,0.5368098159509203,0.15764705882352942,,,
+15,15,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+15,2,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+14,36,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+14,35,1st half,Shot,Hammersmith FC,Azer,13,,,,blocked,,,0.8144171779141104,0.571764705882353,,,
+14,15,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+14,2,1st half,Interception,Hammersmith FC,Nick,11,,,,,,,0.40337423312883436,0.6964705882352941,,,
+14,2,1st half,Duel,Hammersmith FC,James,6,,,,lost,aerial,,0.5352760736196319,0.7129411764705882,,,
+14,1,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+14,1,1st half,Duel,Hammersmith FC,Azer,13,,,,lost,aerial,,0.6134969325153374,0.8070588235294117,,,
+13,54,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+13,54,1st half,Interception,Hammersmith FC,Kofi G,5,,,,,,,0.23466257668711657,0.43529411764705883,,,
+13,39,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+12,56,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+12,56,1st half,Interception,Hammersmith FC,James,6,,,,,,,0.5122699386503068,0.3388235294117647,,,
+12,56,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+12,44,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+12,44,1st half,Interception,Hammersmith FC,Isiah,15,,,,,,,0.25153374233128833,0.6611764705882353,,,
+12,40,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+12,37,1st half,Clearance,Hammersmith FC,Charles,12,,,,,,,0.17638036809815952,0.4164705882352941,,,
+12,36,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+12,36,1st half,Block,Hammersmith FC,James,6,,,,,,,0.26533742331288346,0.571764705882353,,,
+12,35,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.12116564417177914,0.5223529411764706,,,
+12,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+12,5,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+12,5,1st half,Clearance,Hammersmith FC,Kofi G,5,,,,,,,0.19478527607361965,0.7694117647058824,,,
+11,58,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+11,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+11,25,1st half,Shot,Hammersmith FC,Kofi G,5,,,,off_target,,,0.8757668711656442,0.3905882352941176,,,
+11,20,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+10,55,1st half,Corner,Hammersmith FC,Azer,13,,,,,,,,,,,
+10,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+10,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+10,25,1st half,Block,Hammersmith FC,Charles,12,,,,,,,0.16104294478527606,0.3458823529411765,,,
+10,24,1st half,Block,Hammersmith FC,Charlie,7,,,,,,,0.21319018404907975,0.44941176470588234,,,
+10,5,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+9,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+9,32,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+8,59,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+8,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+8,8,1st half,Save,Hammersmith FC,,,,,,held,,,,,,,
+8,7,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+7,24,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+7,24,1st half,Foul,Hammersmith FC,Stavros,9,,,,,,,0.3696319018404908,0.6823529411764706,,,
+7,24,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+7,12,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+6,59,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+6,53,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+6,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+6,25,1st half,Offside,Hammersmith FC,Oscar K,14,,,,,,,0.6042944785276073,0.43058823529411766,,,
+6,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+6,19,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.2822085889570552,0.4117647058823529,,,
+6,16,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+5,47,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+5,47,1st half,Interception,Hammersmith FC,Aaron,1,,,,,,,0.13496932515337423,0.691764705882353,,,
+5,30,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+5,19,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+5,19,1st half,Save,Hammersmith FC,,,,,,held,,,,,,,
+4,39,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+4,39,1st half,Foul,Hammersmith FC,Nick,11,,,,,,,0.26533742331288346,0.5929411764705882,,,
+4,36,1st half,Interception,Hammersmith FC,Ruaridh,4,,,,,,,0.19171779141104295,0.5552941176470588,,,
+4,27,1st half,Interception,Hammersmith FC,James,6,,,,,,,0.20245398773006135,0.5623529411764706,,,
+4,25,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+3,23,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+3,23,1st half,Foul,Hammersmith FC,James,6,,,,,,,0.4647239263803681,0.4023529411764706,,,
+3,17,1st half,Duel,Hammersmith FC,Stavros,9,,,,won,aerial,,0.5828220858895705,0.32941176470588235,,,
+3,14,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+3,11,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+2,51,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+2,45,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+2,37,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+2,34,1st half,Duel,Hammersmith FC,Nick,11,,,,won,grounded,,0.35736196319018404,0.23294117647058823,,,
+2,32,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.30368098159509205,0.3411764705882353,,,
+2,26,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+2,23,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+2,23,1st half,Duel,Hammersmith FC,Nick,11,,,,won,aerial,,0.38190184049079756,0.2964705882352941,,,
+2,20,1st half,Duel,Hammersmith FC,Ruaridh,4,,,,won,aerial,,0.401840490797546,0.21411764705882352,,,
+2,20,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+2,14,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+2,13,1st half,Duel,Hammersmith FC,Charles,12,,,,won,aerial,,0.5751533742331288,0.13411764705882354,,,
+2,12,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+1,55,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+1,47,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+1,42,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+1,42,1st half,Duel,Hammersmith FC,Azer,13,,,,lost,aerial,,0.6487730061349694,0.7388235294117647,,,
+1,39,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+1,15,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+1,12,1st half,Duel,Hammersmith FC,Charles,12,,,,lost,aerial,,0.24079754601226994,0.2541176470588235,,,
+1,3,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+0,59,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC
+0,59,1st half,Duel,Hammersmith FC,Nick,11,,,,won,aerial,,0.3128834355828221,0.35058823529411764,,,
+0,55,1st half,Interception,Hammersmith FC,Charles,12,,,,,,,0.31901840490797545,0.2447058823529412,,,
+0,52,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+0,42,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+0,41,1st half,Duel,Hammersmith FC,Oscar K,14,,,,won,aerial,,0.4171779141104294,0.1952941176470588,,,
+0,38,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Enfield Old
+0,9,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Out of play
+0,0,1st half,Possession,Hammersmith FC,,,,,,,,,,,,,Hammersmith FC

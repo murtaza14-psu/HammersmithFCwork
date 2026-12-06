@@ -1,0 +1,63 @@
+HOW TO MAKE A MATCH REPORT  (works without Claude)
+===================================================
+
+For every new match
+-------------------
+1. In this folder (the one with make_report.bat) make a new folder named after the match,
+   for example:   vs Mice Men
+2. Put the two CSV files for that match into it:
+       - the event file   (shots, duels, possession ...)
+       - the passing file (passing chains)
+   Their file names do not matter - the program tells them apart by their columns.
+3. Double-click  make_report.bat  (it asks which match), or drag the match folder onto it,
+   or type:      python make_report.py "vs Mice Men"
+4. The first time for a match it asks two questions: goals conceded in the 1st half and in the
+   2nd half (the logs do not record the opposition's goals). Press Enter for 0.
+5. Wait 3-6 minutes. The Word report opens when it is finished. Check it, edit it, send it.
+
+What you get inside the match folder
+------------------------------------
+   report\       the Word report (.docx), a PDF copy, report\charts\ (all charts), data_check.txt
+   passing\      every passing map and table (SVG + PNG)
+   visualizations\   shot, duel, interception, foul / offside maps and the shot heat map (SVG + PNG)
+   data\         your two files (the untouched originals are kept in data\original\)
+   match.json    opponent, date, goals conceded, goalkeeper - edit a value and run again to change it
+
+What to check before you send it
+--------------------------------
+   * The messages printed at the end ("Please check before sending") - they are also saved in
+     report\data_check.txt. They point at things such as a substitution that does not fit the events,
+     a player who is not in the squad list, or a name that could not be matched.
+   * The acknowledgement page. Its wording comes from  acknowledgement.txt  (in this folder) - edit that
+     file once and every future report uses it. {score}, {opponent}, {date} and the shirt-number and
+     substitution sentences are filled in automatically. Add match-specific remarks as
+     "notes": ["first remark", "second remark"]  in the match's match.json.
+   * Goals conceded and the final score on the cover (from your answers / match.json).
+
+If the program stops
+--------------------
+   It says what is wrong with the data (for example "chain 14 in the 1st half says 4 passes but ...").
+   Fix that line in  data\<your file>.csv  (Excel is fine; keep it as CSV) and run again - the program
+   re-uses the files already in data\.  To use a replacement file, drop it into the match folder: it
+   replaces the old one (the old one is kept in data\original\).
+   If the message says the report is open in Word, close the report and run again.
+
+Names
+-----
+   Spelling slips and short names in the passing file (Quaye, Charless Frimpong, Tom ...) are matched to
+   the full names in the event file automatically (listed as "fixed" when it runs). Each player's short
+   name used on the maps (Kofi G, Oscar K ...) is remembered in  engine\roster.json ; new players are added
+   there automatically (first name, plus an initial if two players share it). Edit that file to change one.
+   Two players with the same shirt number are shown as 12a / 12b (the one who started is "a").
+
+Needs
+-----
+   Python with:  pip install -r requirements.txt   (pandas, numpy, matplotlib, pillow)
+   Google Chrome or Microsoft Edge (turns the maps into pictures).
+   Microsoft Word is optional: it is used to number the contents page and to make the PDF copy. Without
+   Word the report is still complete - open it and press Ctrl+A then F9 to refresh the contents page.
+
+Folders
+-------
+   engine\            the program (leave it alone)
+   vs enfield, vs wiseman    the first two matches, made earlier with their own scripts (not touched)

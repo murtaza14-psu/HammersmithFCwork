@@ -1,0 +1,1520 @@
+{
+ "total": {
+  "passes": 504,
+  "chains": 128,
+  "chains_by_outcome": {
+   "Shot": 33,
+   "Goal": 4,
+   "Them": 71,
+   "Out of play": 15,
+   "Stoppage": 5
+  },
+  "chains_to_shot": 37,
+  "chains_to_shot_pct": 29,
+  "avg_chain_length": 3.9,
+  "avg_chain_length_to_shot": 3.8,
+  "longest_chain": 19,
+  "longest_chain_time": "79:23",
+  "chains_3plus": 60,
+  "chains_5plus": 39,
+  "chains_10plus": 12,
+  "key_passes": 37,
+  "assists": 4,
+  "opp_half_passes": 246,
+  "own_half_passes": 258,
+  "thirds": {
+   "Own third": 100,
+   "Middle third": 318,
+   "Attacking third": 86
+  }
+ },
+ "by_half": {
+  "1st half": {
+   "passes": 269,
+   "chains": 69,
+   "chains_by_outcome": {
+    "Shot": 19,
+    "Goal": 2,
+    "Them": 37,
+    "Out of play": 9,
+    "Stoppage": 2
+   },
+   "chains_to_shot": 21,
+   "chains_to_shot_pct": 30,
+   "avg_chain_length": 3.9,
+   "avg_chain_length_to_shot": 3.9,
+   "longest_chain": 17,
+   "longest_chain_time": "22:05",
+   "chains_3plus": 33,
+   "chains_5plus": 20,
+   "chains_10plus": 7,
+   "key_passes": 21,
+   "assists": 2,
+   "opp_half_passes": 127,
+   "own_half_passes": 142,
+   "thirds": {
+    "Own third": 51,
+    "Middle third": 173,
+    "Attacking third": 45
+   }
+  },
+  "2nd half": {
+   "passes": 235,
+   "chains": 59,
+   "chains_by_outcome": {
+    "Shot": 14,
+    "Goal": 2,
+    "Them": 34,
+    "Out of play": 6,
+    "Stoppage": 3
+   },
+   "chains_to_shot": 16,
+   "chains_to_shot_pct": 27,
+   "avg_chain_length": 4.0,
+   "avg_chain_length_to_shot": 3.6,
+   "longest_chain": 19,
+   "longest_chain_time": "79:23",
+   "chains_3plus": 27,
+   "chains_5plus": 19,
+   "chains_10plus": 5,
+   "key_passes": 16,
+   "assists": 2,
+   "opp_half_passes": 119,
+   "own_half_passes": 116,
+   "thirds": {
+    "Own third": 49,
+    "Middle third": 145,
+    "Attacking third": 41
+   }
+  }
+ },
+ "by_period": {
+  "1-15": {
+   "passes": 79,
+   "chains": 23,
+   "chains_by_outcome": {
+    "Shot": 5,
+    "Goal": 0,
+    "Them": 13,
+    "Out of play": 4,
+    "Stoppage": 1
+   },
+   "chains_to_shot": 5,
+   "chains_to_shot_pct": 22,
+   "avg_chain_length": 3.4,
+   "avg_chain_length_to_shot": 5.8,
+   "longest_chain": 13,
+   "longest_chain_time": "5:26",
+   "chains_3plus": 10,
+   "chains_5plus": 5,
+   "chains_10plus": 2,
+   "key_passes": 5,
+   "assists": 0,
+   "opp_half_passes": 34,
+   "own_half_passes": 45,
+   "thirds": {
+    "Own third": 16,
+    "Middle third": 53,
+    "Attacking third": 10
+   }
+  },
+  "16-30": {
+   "passes": 87,
+   "chains": 21,
+   "chains_by_outcome": {
+    "Shot": 6,
+    "Goal": 1,
+    "Them": 11,
+    "Out of play": 3,
+    "Stoppage": 0
+   },
+   "chains_to_shot": 7,
+   "chains_to_shot_pct": 33,
+   "avg_chain_length": 4.1,
+   "avg_chain_length_to_shot": 3.6,
+   "longest_chain": 17,
+   "longest_chain_time": "22:05",
+   "chains_3plus": 9,
+   "chains_5plus": 6,
+   "chains_10plus": 3,
+   "key_passes": 7,
+   "assists": 1,
+   "opp_half_passes": 53,
+   "own_half_passes": 34,
+   "thirds": {
+    "Own third": 10,
+    "Middle third": 56,
+    "Attacking third": 21
+   }
+  },
+  "31-45+": {
+   "passes": 103,
+   "chains": 25,
+   "chains_by_outcome": {
+    "Shot": 8,
+    "Goal": 1,
+    "Them": 13,
+    "Out of play": 2,
+    "Stoppage": 1
+   },
+   "chains_to_shot": 9,
+   "chains_to_shot_pct": 36,
+   "avg_chain_length": 4.1,
+   "avg_chain_length_to_shot": 3.1,
+   "longest_chain": 15,
+   "longest_chain_time": "30:24",
+   "chains_3plus": 14,
+   "chains_5plus": 9,
+   "chains_10plus": 2,
+   "key_passes": 9,
+   "assists": 1,
+   "opp_half_passes": 40,
+   "own_half_passes": 63,
+   "thirds": {
+    "Own third": 25,
+    "Middle third": 64,
+    "Attacking third": 14
+   }
+  },
+  "46-60": {
+   "passes": 95,
+   "chains": 21,
+   "chains_by_outcome": {
+    "Shot": 9,
+    "Goal": 0,
+    "Them": 10,
+    "Out of play": 2,
+    "Stoppage": 0
+   },
+   "chains_to_shot": 9,
+   "chains_to_shot_pct": 43,
+   "avg_chain_length": 4.5,
+   "avg_chain_length_to_shot": 5.1,
+   "longest_chain": 14,
+   "longest_chain_time": "46:13",
+   "chains_3plus": 11,
+   "chains_5plus": 9,
+   "chains_10plus": 3,
+   "key_passes": 9,
+   "assists": 0,
+   "opp_half_passes": 51,
+   "own_half_passes": 44,
+   "thirds": {
+    "Own third": 14,
+    "Middle third": 61,
+    "Attacking third": 20
+   }
+  },
+  "61-75": {
+   "passes": 89,
+   "chains": 23,
+   "chains_by_outcome": {
+    "Shot": 2,
+    "Goal": 0,
+    "Them": 19,
+    "Out of play": 1,
+    "Stoppage": 1
+   },
+   "chains_to_shot": 2,
+   "chains_to_shot_pct": 9,
+   "avg_chain_length": 3.9,
+   "avg_chain_length_to_shot": 2.0,
+   "longest_chain": 10,
+   "longest_chain_time": "67:14",
+   "chains_3plus": 13,
+   "chains_5plus": 7,
+   "chains_10plus": 1,
+   "key_passes": 2,
+   "assists": 0,
+   "opp_half_passes": 51,
+   "own_half_passes": 38,
+   "thirds": {
+    "Own third": 12,
+    "Middle third": 63,
+    "Attacking third": 14
+   }
+  },
+  "76-90+": {
+   "passes": 51,
+   "chains": 15,
+   "chains_by_outcome": {
+    "Shot": 3,
+    "Goal": 2,
+    "Them": 5,
+    "Out of play": 3,
+    "Stoppage": 2
+   },
+   "chains_to_shot": 5,
+   "chains_to_shot_pct": 33,
+   "avg_chain_length": 3.4,
+   "avg_chain_length_to_shot": 1.6,
+   "longest_chain": 19,
+   "longest_chain_time": "79:23",
+   "chains_3plus": 3,
+   "chains_5plus": 3,
+   "chains_10plus": 1,
+   "key_passes": 5,
+   "assists": 2,
+   "opp_half_passes": 17,
+   "own_half_passes": 34,
+   "thirds": {
+    "Own third": 23,
+    "Middle third": 21,
+    "Attacking third": 7
+   }
+  }
+ },
+ "shot_chain_matching": {
+  "shot_chains": 37,
+  "matched_to_event_log": 34,
+  "unmatched": [
+   "1st half 38:38",
+   "1st half 5:26",
+   "2nd half 46:30"
+  ],
+  "event_log_shots": 48
+ },
+ "length_buckets": [
+  {
+   "bucket": "1",
+   "chains": 31,
+   "Shot": 6,
+   "Goal": 4,
+   "Them": 12,
+   "Out of play": 7,
+   "Stoppage": 2,
+   "to_shot": 10,
+   "to_shot_pct": 32,
+   "1st half": 20,
+   "2nd half": 11
+  },
+  {
+   "bucket": "2",
+   "chains": 37,
+   "Shot": 11,
+   "Goal": 0,
+   "Them": 20,
+   "Out of play": 5,
+   "Stoppage": 1,
+   "to_shot": 11,
+   "to_shot_pct": 30,
+   "1st half": 16,
+   "2nd half": 21
+  },
+  {
+   "bucket": "3-4",
+   "chains": 21,
+   "Shot": 4,
+   "Goal": 0,
+   "Them": 14,
+   "Out of play": 2,
+   "Stoppage": 1,
+   "to_shot": 4,
+   "to_shot_pct": 19,
+   "1st half": 13,
+   "2nd half": 8
+  },
+  {
+   "bucket": "5-6",
+   "chains": 15,
+   "Shot": 5,
+   "Goal": 0,
+   "Them": 9,
+   "Out of play": 0,
+   "Stoppage": 1,
+   "to_shot": 5,
+   "to_shot_pct": 33,
+   "1st half": 8,
+   "2nd half": 7
+  },
+  {
+   "bucket": "7-9",
+   "chains": 12,
+   "Shot": 3,
+   "Goal": 0,
+   "Them": 9,
+   "Out of play": 0,
+   "Stoppage": 0,
+   "to_shot": 3,
+   "to_shot_pct": 25,
+   "1st half": 5,
+   "2nd half": 7
+  },
+  {
+   "bucket": "10+",
+   "chains": 12,
+   "Shot": 4,
+   "Goal": 0,
+   "Them": 7,
+   "Out of play": 1,
+   "Stoppage": 0,
+   "to_shot": 4,
+   "to_shot_pct": 33,
+   "1st half": 7,
+   "2nd half": 5
+  }
+ ],
+ "longest_chains": [
+  {
+   "half": "2nd half",
+   "chain": 48,
+   "time": "79:23",
+   "passes": 19,
+   "outcome": "Them",
+   "sequence": "13 > 1 > 4 > 1 > 3 > 6 > 13 > 8 > 13 > 6 > 3 > 6 > 13 > 8 > 13 > 14 > 3 > 13 > 6"
+  },
+  {
+   "half": "1st half",
+   "chain": 34,
+   "time": "22:05",
+   "passes": 17,
+   "outcome": "Them",
+   "sequence": "15 > 8 > 14 > 6 > 14 > 13 > 14 > 8 > 14 > 11 > 12 > 11 > 14 > 8 > 13 > 14 > 8"
+  },
+  {
+   "half": "1st half",
+   "chain": 45,
+   "time": "30:24",
+   "passes": 15,
+   "outcome": "Them",
+   "sequence": "1 > 11 > 8 > 14 > 6 > 15 > 11 > 10 > 8 > 11 > 12 > 11 > 8 > 11 > 14"
+  },
+  {
+   "half": "2nd half",
+   "chain": 1,
+   "time": "46:13",
+   "passes": 14,
+   "outcome": "Them",
+   "sequence": "14 > 6 > 8 > 11 > 14 > 8 > 11 > 7 > 11 > 13 > 4 > 13 > 4 > 6"
+  },
+  {
+   "half": "1st half",
+   "chain": 10,
+   "time": "5:26",
+   "passes": 13,
+   "outcome": "Shot",
+   "sequence": "15 > 11 > 8 > 11 > 10 > 11 > 8 > 14 > 8 > 6 > 13 > 8 > 10"
+  },
+  {
+   "half": "1st half",
+   "chain": 25,
+   "time": "16:03",
+   "passes": 12,
+   "outcome": "Them",
+   "sequence": "11 > 8 > 10 > 6 > 15 > 8 > 12 > 8 > 1 > 13 > 6 > 13"
+  },
+  {
+   "half": "1st half",
+   "chain": 13,
+   "time": "7:23",
+   "passes": 11,
+   "outcome": "Out of play",
+   "sequence": "1 > 12 > 11 > 12 > 10 > 8 > 10 > 7 > 8 > 9 > 10"
+  },
+  {
+   "half": "1st half",
+   "chain": 26,
+   "time": "16:50",
+   "passes": 11,
+   "outcome": "Shot",
+   "sequence": "13 > 8 > 6 > 8 > 11 > 6 > 15 > 6 > 13 > 8 > 14"
+  }
+ ],
+ "players": [
+  {
+   "jersey": 1,
+   "name": "Sean",
+   "passes": 32,
+   "halves": {
+    "1st half": 15,
+    "2nd half": 17
+   },
+   "received": 17,
+   "received_by_half": {
+    "1st half": 7,
+    "2nd half": 10
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_passes": 0,
+   "chains_involved": 28,
+   "chains_started": 15,
+   "top_target": "Kofi G (8)"
+  },
+  {
+   "jersey": 3,
+   "name": "Tom",
+   "passes": 15,
+   "halves": {
+    "1st half": 0,
+    "2nd half": 15
+   },
+   "received": 10,
+   "received_by_half": {
+    "1st half": 0,
+    "2nd half": 10
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_passes": 9,
+   "chains_involved": 12,
+   "chains_started": 5,
+   "top_target": "Oli B (4)"
+  },
+  {
+   "jersey": 4,
+   "name": "Angus",
+   "passes": 25,
+   "halves": {
+    "1st half": 0,
+    "2nd half": 25
+   },
+   "received": 21,
+   "received_by_half": {
+    "1st half": 0,
+    "2nd half": 21
+   },
+   "key_passes": 2,
+   "assists": 0,
+   "opp_half_passes": 11,
+   "chains_involved": 22,
+   "chains_started": 5,
+   "top_target": "Azer (6)"
+  },
+  {
+   "jersey": 6,
+   "name": "Jamo",
+   "passes": 53,
+   "halves": {
+    "1st half": 29,
+    "2nd half": 24
+   },
+   "received": 41,
+   "received_by_half": {
+    "1st half": 23,
+    "2nd half": 18
+   },
+   "key_passes": 6,
+   "assists": 1,
+   "opp_half_passes": 38,
+   "chains_involved": 40,
+   "chains_started": 14,
+   "top_target": "Oli B (11)"
+  },
+  {
+   "jersey": 7,
+   "name": "Joycey",
+   "passes": 24,
+   "halves": {
+    "1st half": 10,
+    "2nd half": 14
+   },
+   "received": 20,
+   "received_by_half": {
+    "1st half": 9,
+    "2nd half": 11
+   },
+   "key_passes": 7,
+   "assists": 2,
+   "opp_half_passes": 20,
+   "chains_involved": 24,
+   "chains_started": 8,
+   "top_target": "Winsbury (4)"
+  },
+  {
+   "jersey": 8,
+   "name": "Oli B",
+   "passes": 87,
+   "halves": {
+    "1st half": 49,
+    "2nd half": 38
+   },
+   "received": 75,
+   "received_by_half": {
+    "1st half": 42,
+    "2nd half": 33
+   },
+   "key_passes": 2,
+   "assists": 0,
+   "opp_half_passes": 38,
+   "chains_involved": 58,
+   "chains_started": 14,
+   "top_target": "Rory (20)"
+  },
+  {
+   "jersey": 9,
+   "name": "Azer",
+   "passes": 29,
+   "halves": {
+    "1st half": 12,
+    "2nd half": 17
+   },
+   "received": 25,
+   "received_by_half": {
+    "1st half": 10,
+    "2nd half": 15
+   },
+   "key_passes": 8,
+   "assists": 1,
+   "opp_half_passes": 27,
+   "chains_involved": 29,
+   "chains_started": 11,
+   "top_target": "Dan (6)"
+  },
+  {
+   "jersey": 10,
+   "name": "Dan",
+   "passes": 43,
+   "halves": {
+    "1st half": 24,
+    "2nd half": 19
+   },
+   "received": 40,
+   "received_by_half": {
+    "1st half": 20,
+    "2nd half": 20
+   },
+   "key_passes": 3,
+   "assists": 0,
+   "opp_half_passes": 30,
+   "chains_involved": 35,
+   "chains_started": 6,
+   "top_target": "Jamo (5)"
+  },
+  {
+   "jersey": 11,
+   "name": "Rory",
+   "passes": 64,
+   "halves": {
+    "1st half": 45,
+    "2nd half": 19
+   },
+   "received": 54,
+   "received_by_half": {
+    "1st half": 39,
+    "2nd half": 15
+   },
+   "key_passes": 2,
+   "assists": 0,
+   "opp_half_passes": 17,
+   "chains_involved": 44,
+   "chains_started": 13,
+   "top_target": "Oli B (13)"
+  },
+  {
+   "jersey": 12,
+   "name": "Charles",
+   "passes": 13,
+   "halves": {
+    "1st half": 13,
+    "2nd half": 0
+   },
+   "received": 9,
+   "received_by_half": {
+    "1st half": 9,
+    "2nd half": 0
+   },
+   "key_passes": 1,
+   "assists": 0,
+   "opp_half_passes": 7,
+   "chains_involved": 12,
+   "chains_started": 4,
+   "top_target": "Rory (7)"
+  },
+  {
+   "jersey": 13,
+   "name": "Kofi G",
+   "passes": 65,
+   "halves": {
+    "1st half": 32,
+    "2nd half": 33
+   },
+   "received": 45,
+   "received_by_half": {
+    "1st half": 23,
+    "2nd half": 22
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_passes": 10,
+   "chains_involved": 51,
+   "chains_started": 21,
+   "top_target": "Oli B (12)"
+  },
+  {
+   "jersey": 14,
+   "name": "Winsbury",
+   "passes": 34,
+   "halves": {
+    "1st half": 20,
+    "2nd half": 14
+   },
+   "received": 40,
+   "received_by_half": {
+    "1st half": 24,
+    "2nd half": 16
+   },
+   "key_passes": 6,
+   "assists": 0,
+   "opp_half_passes": 30,
+   "chains_involved": 26,
+   "chains_started": 4,
+   "top_target": "Oli B (9)"
+  },
+  {
+   "jersey": 15,
+   "name": "Izzy",
+   "passes": 20,
+   "halves": {
+    "1st half": 20,
+    "2nd half": 0
+   },
+   "received": 12,
+   "received_by_half": {
+    "1st half": 12,
+    "2nd half": 0
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_passes": 9,
+   "chains_involved": 18,
+   "chains_started": 8,
+   "top_target": "Oli B (6)"
+  }
+ ],
+ "combinations": [
+  {
+   "from": "Oli B",
+   "to": "Rory",
+   "total": 20,
+   "1st half": 13,
+   "2nd half": 7
+  },
+  {
+   "from": "Rory",
+   "to": "Oli B",
+   "total": 13,
+   "1st half": 11,
+   "2nd half": 2
+  },
+  {
+   "from": "Kofi G",
+   "to": "Oli B",
+   "total": 12,
+   "1st half": 3,
+   "2nd half": 9
+  },
+  {
+   "from": "Kofi G",
+   "to": "Jamo",
+   "total": 11,
+   "1st half": 7,
+   "2nd half": 4
+  },
+  {
+   "from": "Jamo",
+   "to": "Oli B",
+   "total": 11,
+   "1st half": 5,
+   "2nd half": 6
+  },
+  {
+   "from": "Oli B",
+   "to": "Dan",
+   "total": 10,
+   "1st half": 7,
+   "2nd half": 3
+  },
+  {
+   "from": "Oli B",
+   "to": "Kofi G",
+   "total": 9,
+   "1st half": 4,
+   "2nd half": 5
+  },
+  {
+   "from": "Winsbury",
+   "to": "Oli B",
+   "total": 9,
+   "1st half": 8,
+   "2nd half": 1
+  },
+  {
+   "from": "Rory",
+   "to": "Dan",
+   "total": 9,
+   "1st half": 6,
+   "2nd half": 3
+  },
+  {
+   "from": "Jamo",
+   "to": "Winsbury",
+   "total": 8,
+   "1st half": 6,
+   "2nd half": 2
+  },
+  {
+   "from": "Sean",
+   "to": "Kofi G",
+   "total": 8,
+   "1st half": 3,
+   "2nd half": 5
+  },
+  {
+   "from": "Charles",
+   "to": "Rory",
+   "total": 7,
+   "1st half": 7,
+   "2nd half": 0
+  },
+  {
+   "from": "Oli B",
+   "to": "Joycey",
+   "total": 7,
+   "1st half": 4,
+   "2nd half": 3
+  },
+  {
+   "from": "Oli B",
+   "to": "Winsbury",
+   "total": 7,
+   "1st half": 6,
+   "2nd half": 1
+  },
+  {
+   "from": "Jamo",
+   "to": "Kofi G",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Winsbury",
+   "to": "Jamo",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Oli B",
+   "to": "Jamo",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Sean",
+   "to": "Rory",
+   "total": 6,
+   "1st half": 3,
+   "2nd half": 3
+  },
+  {
+   "from": "Kofi G",
+   "to": "Angus",
+   "total": 6,
+   "1st half": 0,
+   "2nd half": 6
+  },
+  {
+   "from": "Jamo",
+   "to": "Azer",
+   "total": 6,
+   "1st half": 3,
+   "2nd half": 3
+  },
+  {
+   "from": "Angus",
+   "to": "Azer",
+   "total": 6,
+   "1st half": 0,
+   "2nd half": 6
+  },
+  {
+   "from": "Azer",
+   "to": "Dan",
+   "total": 6,
+   "1st half": 1,
+   "2nd half": 5
+  },
+  {
+   "from": "Izzy",
+   "to": "Oli B",
+   "total": 6,
+   "1st half": 6,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "Rory",
+   "total": 5,
+   "1st half": 4,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Winsbury",
+   "total": 5,
+   "1st half": 3,
+   "2nd half": 2
+  },
+  {
+   "from": "Rory",
+   "to": "Sean",
+   "total": 5,
+   "1st half": 3,
+   "2nd half": 2
+  },
+  {
+   "from": "Kofi G",
+   "to": "Dan",
+   "total": 5,
+   "1st half": 1,
+   "2nd half": 4
+  },
+  {
+   "from": "Rory",
+   "to": "Joycey",
+   "total": 5,
+   "1st half": 3,
+   "2nd half": 2
+  },
+  {
+   "from": "Rory",
+   "to": "Winsbury",
+   "total": 5,
+   "1st half": 4,
+   "2nd half": 1
+  },
+  {
+   "from": "Rory",
+   "to": "Kofi G",
+   "total": 5,
+   "1st half": 3,
+   "2nd half": 2
+  },
+  {
+   "from": "Angus",
+   "to": "Oli B",
+   "total": 5,
+   "1st half": 0,
+   "2nd half": 5
+  },
+  {
+   "from": "Dan",
+   "to": "Jamo",
+   "total": 5,
+   "1st half": 2,
+   "2nd half": 3
+  },
+  {
+   "from": "Kofi G",
+   "to": "Sean",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Dan",
+   "to": "Kofi G",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Winsbury",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Rory",
+   "to": "Charles",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Joycey",
+   "to": "Winsbury",
+   "total": 4,
+   "1st half": 1,
+   "2nd half": 3
+  },
+  {
+   "from": "Kofi G",
+   "to": "Winsbury",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Sean",
+   "to": "Oli B",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Tom",
+   "to": "Oli B",
+   "total": 4,
+   "1st half": 0,
+   "2nd half": 4
+  },
+  {
+   "from": "Izzy",
+   "to": "Rory",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Dan",
+   "to": "Oli B",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Jamo",
+   "to": "Izzy",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Izzy",
+   "to": "Jamo",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Angus",
+   "to": "Dan",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Angus",
+   "to": "Sean",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Tom",
+   "to": "Kofi G",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Kofi G",
+   "to": "Izzy",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Oli B",
+   "to": "Tom",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Sean",
+   "to": "Izzy",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Winsbury",
+   "to": "Rory",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Winsbury",
+   "to": "Joycey",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Jamo",
+   "to": "Rory",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Angus",
+   "to": "Kofi G",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Azer",
+   "to": "Oli B",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Angus",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Izzy",
+   "to": "Kofi G",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Joycey",
+   "to": "Jamo",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Rory",
+   "to": "Angus",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Joycey",
+   "to": "Oli B",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli B",
+   "to": "Angus",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Oli B",
+   "to": "Azer",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Rory",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Jamo",
+   "to": "Dan",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Angus",
+   "to": "Jamo",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Kofi G",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Azer",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Jamo",
+   "to": "Angus",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Winsbury",
+   "to": "Azer",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Kofi G",
+   "to": "Joycey",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Joycey",
+   "to": "Rory",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Jamo",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Sean",
+   "to": "Tom",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Sean",
+   "to": "Winsbury",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Oli B",
+   "to": "Sean",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli B",
+   "to": "Charles",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Dan",
+   "to": "Joycey",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Joycey",
+   "to": "Azer",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Rory",
+   "to": "Jamo",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Sean",
+   "to": "Angus",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Kofi G",
+   "to": "Azer",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Izzy",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Azer",
+   "to": "Rory",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Sean",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Izzy",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Oli B",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Dan",
+   "to": "Angus",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Jamo",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Izzy",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Angus",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Angus",
+   "to": "Winsbury",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Dan",
+   "to": "Sean",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Jamo",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Joycey",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Joycey",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Joycey",
+   "to": "Kofi G",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Joycey",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Rory",
+   "to": "Izzy",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Sean",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Rory",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Sean",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Sean",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Joycey",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Sean",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Winsbury",
+   "to": "Angus",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Winsbury",
+   "to": "Kofi G",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Winsbury",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  }
+ ],
+ "receivers_known": 409,
+ "self_passes": [
+  {
+   "half": "1st half",
+   "chain": 39,
+   "time": "25:22",
+   "player": "Jamo"
+  }
+ ],
+ "zones": {
+  "1st half": {
+   "Own third|Left": 11,
+   "Own third|Centre": 33,
+   "Own third|Right": 7,
+   "Middle third|Left": 55,
+   "Middle third|Centre": 86,
+   "Middle third|Right": 32,
+   "Attacking third|Left": 7,
+   "Attacking third|Centre": 18,
+   "Attacking third|Right": 20
+  },
+  "2nd half": {
+   "Own third|Left": 9,
+   "Own third|Centre": 33,
+   "Own third|Right": 7,
+   "Middle third|Left": 45,
+   "Middle third|Centre": 58,
+   "Middle third|Right": 42,
+   "Attacking third|Left": 10,
+   "Attacking third|Centre": 14,
+   "Attacking third|Right": 17
+  }
+ },
+ "chain_starts": {
+  "1st half": {
+   "Own third": {
+    "chains": 17,
+    "to_shot": 2
+   },
+   "Middle third": {
+    "chains": 33,
+    "to_shot": 11
+   },
+   "Attacking third": {
+    "chains": 19,
+    "to_shot": 8
+   }
+  },
+  "2nd half": {
+   "Own third": {
+    "chains": 13,
+    "to_shot": 2
+   },
+   "Middle third": {
+    "chains": 38,
+    "to_shot": 9
+   },
+   "Attacking third": {
+    "chains": 8,
+    "to_shot": 5
+   }
+  }
+ }
+}

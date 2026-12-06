@@ -1,0 +1,574 @@
+match_minute,match_second,period,event_type,team_name,player_name,jersey_number,assist_name,sub_in_name,goal_type,outcome,duel_type,card_color,pitch_x,pitch_y,end_pitch_x,end_pitch_y,possession
+95,33,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+95,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+94,50,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+94,44,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+94,8,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+93,52,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+93,29,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+93,17,2nd half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,won,aerial,,0.3328220858895706,0.6329411764705882,,,
+93,14,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+92,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+92,48,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+92,28,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.5736196319018405,0.4964705882352941,,,
+92,25,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+92,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+92,8,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+92,2,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+91,58,2nd half,Corner,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,,,,,
+91,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+91,48,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+91,45,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+91,29,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+90,59,2nd half,Corner,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,,,,,
+90,59,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+90,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+89,59,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+89,49,2nd half,Interception,Hammersmith Fc,Dan Taylor,14,,,,,,,0.5521472392638037,0.33176470588235296,,,
+89,36,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+89,33,2nd half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+89,29,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+89,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+89,16,2nd half,Clearance,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.18098159509202455,0.56,,,
+89,6,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+88,39,2nd half,Foul,Hammersmith Fc,Charlie Joyce,7,,,,,,yellow,0.75,0.19294117647058823,,,
+88,6,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+88,6,2nd half,Offside,Hammersmith Fc,Charlie Joyce,7,,,,,,,0.700920245398773,0.2847058823529412,,,
+88,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+87,37,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+87,21,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+87,11,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+86,51,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+86,51,2nd half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,won,aerial,,0.3312883435582822,0.5247058823529411,,,
+86,29,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+86,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+85,29,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+85,29,2nd half,Foul,Hammersmith Fc,Stavros Akriviadis,8,,,,,,yellow,0.5996932515337423,0.49411764705882355,,,
+85,13,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+85,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+84,49,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+84,46,2nd half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+84,43,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+83,56,2nd half,Foul,Hammersmith Fc,Angus Lintern,4,,,,,,,0.3220858895705521,0.5058823529411764,,,
+83,56,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+83,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+83,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+83,13,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+83,0,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+82,57,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+82,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+82,24,2nd half,Interception,Hammersmith Fc,Sami Omaar,15,,,,,,,0.5736196319018405,0.7247058823529412,,,
+82,21,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+81,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+81,58,2nd half,Shot,Hammersmith Fc,Stavros Akriviadis,8,,,,off_target,,,0.7837423312883436,0.5317647058823529,,,
+81,42,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+81,42,2nd half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,won,aerial,,0.4217791411042945,0.6847058823529412,,,
+81,39,2nd half,Duel,Hammersmith Fc,Stavros Akriviadis,8,,,,won,aerial,,0.4601226993865031,0.6988235294117647,,,
+81,39,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+81,19,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+81,16,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+81,0,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+80,39,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+80,39,2nd half,Shot,Hammersmith Fc,Dan Taylor,14,,,,blocked,,,0.754601226993865,0.508235294117647,,,
+80,39,2nd half,Shot,Hammersmith Fc,Stavros Akriviadis,8,,,,blocked,,,0.7745398773006135,0.32,,,
+79,36,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+79,9,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+79,9,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.2607361963190184,0.3788235294117647,,,
+78,53,2nd half,Clearance,Hammersmith Fc,Angus Lintern,4,,,,,,,0.34049079754601225,0.36470588235294116,,,
+78,43,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+78,33,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+78,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+78,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+78,3,2nd half,Block,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,0.17024539877300612,0.6470588235294118,,,
+77,43,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+77,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+77,14,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+77,14,2nd half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+77,11,2nd half,Interception,Hammersmith Fc,Dan Taylor,14,,,,,,,0.15950920245398773,0.3176470588235294,,,
+76,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+76,5,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+75,42,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+75,39,2nd half,Duel,Hammersmith Fc,Charles Frimpong,2,,,,won,grounded,,0.3512269938650307,0.8305882352941176,,,
+75,36,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+75,33,2nd half,Shot,Hammersmith Fc,Charlie Joyce,7,,,,blocked,,,0.7070552147239264,0.4211764705882353,,,
+75,30,2nd half,Duel,Hammersmith Fc,Stavros Akriviadis,8,,,,won,aerial,,0.6073619631901841,0.31058823529411766,,,
+75,27,2nd half,Duel,Hammersmith Fc,Oscar Kofi,12,,,,lost,aerial,,0.6656441717791411,0.2447058823529412,,,
+75,7,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+74,57,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+74,41,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+74,18,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+74,15,2nd half,Duel,Hammersmith Fc,Nick Wharton,11,,,,won,aerial,,0.4156441717791411,0.6517647058823529,,,
+74,12,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+73,52,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+73,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+73,43,2nd half,Shot,Hammersmith Fc,Charlie Joyce,7,,,,blocked,,,0.8604294478527608,0.3976470588235294,,,
+73,43,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+73,19,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+73,6,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+73,6,2nd half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,grounded,,0.3389570552147239,0.22588235294117648,,,
+72,56,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.3205521472392638,0.6023529411764705,,,
+72,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+72,46,2nd half,Shot,Hammersmith Fc,Oscar Kofi,12,,,,on_target,,,0.8190184049079755,0.4258823529411765,,,
+72,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+71,56,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+71,23,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+71,13,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+71,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+71,3,2nd half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,grounded,,0.16411042944785276,0.23529411764705882,,,
+70,54,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+70,48,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+70,21,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+70,1,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+69,52,2nd half,Duel,Hammersmith Fc,Sami Omaar,15,,,,won,aerial,,0.45858895705521474,0.7952941176470588,,,
+69,52,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+69,49,2nd half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,won,aerial,,0.21625766871165644,0.6564705882352941,,,
+69,36,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+69,36,2nd half,Shot,Hammersmith Fc,Charlie Joyce,7,,,,on_target,,,0.7699386503067485,0.4,,,
+69,10,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+68,57,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+68,50,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+68,50,2nd half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.3343558282208589,0.6658823529411765,,,
+68,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+68,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+68,20,2nd half,Shot,Hammersmith Fc,Nick Wharton,11,,,,off_target,,,0.700920245398773,0.5670588235294117,,,
+68,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+68,3,2nd half,Interception,Hammersmith Fc,Dan Taylor,14,,,,,,,0.2745398773006135,0.21411764705882352,,,
+67,43,2nd half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.3067484662576687,0.5835294117647059,,,
+67,40,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+67,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+67,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+67,10,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+66,56,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+66,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+66,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+65,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+65,53,2nd half,Save,Hammersmith Fc,,,,,,deflected,,,,,,,
+65,50,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.16717791411042945,0.34823529411764703,,,
+65,50,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+65,30,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+65,27,2nd half,Interception,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,0.4601226993865031,0.46588235294117647,,,
+65,27,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+65,17,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+64,54,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+64,47,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+64,31,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+64,31,2nd half,Shot,Hammersmith Fc,Oscar Kofi,12,,,,off_target,,,0.8496932515337423,0.32,,,
+64,21,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+64,21,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.37576687116564417,0.4,,,
+64,11,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+64,11,2nd half,Shot,Hammersmith Fc,Sami Omaar,15,,,,blocked,,,0.7914110429447853,0.7105882352941176,,,
+63,41,2nd half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.3052147239263804,0.6870588235294117,,,
+63,24,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+63,24,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.4049079754601227,0.6188235294117647,,,
+60,55,2nd half,Substitution,Hammersmith Fc,James Tullet,6,,Dan Taylor,,,,,,,,,
+63,22,2nd half,Substitution,Hammersmith Fc,Sam Pilkington,9,,Charlie Joyce,,,,,,,,,
+63,22,2nd half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,won,aerial,,0.48619631901840493,0.7176470588235294,,,
+63,19,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+63,16,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+63,16,2nd half,Duel,Hammersmith Fc,Charles Frimpong,2,,,,won,aerial,,0.6104294478527608,0.8658823529411764,,,
+63,13,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+62,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+62,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+62,26,2nd half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,grounded,,0.45858895705521474,0.28,,,
+62,23,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+62,13,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+61,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+61,47,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+61,44,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+61,37,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+61,34,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+61,34,2nd half,Interception,Hammersmith Fc,Oscar Kofi,12,,,,,,,0.3941717791411043,0.2447058823529412,,,
+61,27,2nd half,Duel,Hammersmith Fc,Angus Lintern,4,,,,won,aerial,,0.2147239263803681,0.2847058823529412,,,
+61,27,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+61,17,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+60,54,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+60,54,2nd half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.1901840490797546,0.48705882352941177,,,
+60,51,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+60,1,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+60,4,2nd half,Foul,Hammersmith Fc,Oscar Kofi,12,,,,,,,0.5843558282208589,0.14823529411764705,,,
+59,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+59,58,2nd half,Interception,Hammersmith Fc,Tom McGivern,3,,,,,,,0.3389570552147239,0.30823529411764705,,,
+59,45,2nd half,Clearance,Hammersmith Fc,Tom McGivern,3,,,,,,,0.18711656441717792,0.4,,,
+59,45,2nd half,Block,Hammersmith Fc,Angus Lintern,4,,,,,,,0.2147239263803681,0.6094117647058823,,,
+59,32,2nd half,Foul,Hammersmith Fc,Angus Lintern,4,,,,,,,0.4938650306748466,0.6376470588235295,,,
+59,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+59,9,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+59,9,2nd half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+58,59,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+58,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+58,53,2nd half,Duel,Hammersmith Fc,Nick Wharton,11,,,,won,grounded,,0.21012269938650308,0.6047058823529412,,,
+58,47,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+58,37,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+58,34,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+58,31,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+58,8,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+57,51,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+57,44,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+57,35,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+57,32,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+57,25,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+57,19,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+57,16,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+56,40,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+56,40,2nd half,Corner,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,,,,,
+56,37,2nd half,Shot,Hammersmith Fc,Stavros Akriviadis,8,,,,blocked,,,0.75920245398773,0.26588235294117646,,,
+56,37,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+55,34,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+55,27,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+55,27,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.4156441717791411,0.3411764705882353,,,
+55,21,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+55,11,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+55,1,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+54,51,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+54,35,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+54,25,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+54,15,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.4570552147239264,0.24705882352941178,,,
+54,9,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+53,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+53,50,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+53,27,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+53,27,2nd half,Foul,Hammersmith Fc,Angus Lintern,4,,,,,,,0.3880368098159509,0.15529411764705883,,,
+53,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+53,17,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+52,54,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+52,47,2nd half,Clearance,Hammersmith Fc,Nick Wharton,11,,,,,,,0.2361963190184049,0.30117647058823527,,,
+52,44,2nd half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.24233128834355827,0.2988235294117647,,,
+52,44,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+52,38,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+52,15,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+52,8,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+51,58,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+51,58,2nd half,Clearance,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.19325153374233128,0.5811764705882353,,,
+51,48,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+51,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+51,19,2nd half,Block,Hammersmith Fc,Tom McGivern,3,,,,,,,0.12269938650306748,0.5741176470588235,,,
+51,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+51,0,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+50,44,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+50,31,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+50,31,2nd half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.4754601226993865,0.4752941176470588,,,
+50,25,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+50,9,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+50,6,2nd half,Duel,Hammersmith Fc,Angus Lintern,4,,,,won,aerial,,0.12269938650306748,0.4023529411764706,,,
+50,3,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+49,33,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+49,33,2nd half,Clearance,Hammersmith Fc,Angus Lintern,4,,,,,,,0.13650306748466257,0.25882352941176473,,,
+49,33,2nd half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.17791411042944785,0.25882352941176473,,,
+49,33,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+49,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+49,25,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+48,56,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+48,56,2nd half,Corner,Hammersmith Fc,Stavros Akriviadis,8,,,,,,,,,,,
+48,56,2nd half,Shot,Hammersmith Fc,Oscar Kofi,12,,,,blocked,,,0.8282208588957055,0.4117647058823529,,,
+48,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+48,19,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+48,19,2nd half,Corner,Hammersmith Fc,Tom McGivern,3,,,,,,,,,,,
+48,19,2nd half,Shot,Hammersmith Fc,Oscar Kofi,12,,,,on_target,,,0.8251533742331288,0.3905882352941176,,,
+48,9,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+47,56,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+47,53,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+47,46,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+47,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+47,15,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+47,15,2nd half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.17791411042944785,0.6588235294117647,,,
+47,12,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+46,55,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+46,55,2nd half,Clearance,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.13190184049079753,0.7976470588235294,,,
+46,42,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+46,39,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+46,26,2nd half,Foul,Hammersmith Fc,Sam Pilkington,9,,,,,,,0.5950920245398773,0.1952941176470588,,,
+46,26,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+46,20,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+46,6,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+45,57,2nd half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,aerial,,0.348159509202454,0.36470588235294116,,,
+45,54,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+45,41,2nd half,Substitution,Hammersmith Fc,Charlie Joyce,7,,Stavros Akriviadis,,,,,,,,,
+45,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+45,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+45,41,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,lost,aerial,,0.32975460122699385,0.35294117647058826,,,
+45,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+45,8,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+44,58,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+44,51,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+44,51,1st half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.48466257668711654,0.2988235294117647,,,
+44,48,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+44,45,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+44,36,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+44,36,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,lost,aerial,,0.3803680981595092,0.24705882352941178,,,
+44,33,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+44,30,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+44,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+44,24,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+44,11,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+44,4,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+43,31,1st half,Goal,Hammersmith Fc,Sam Pilkington,9,,,penalty,,,,0.16257668711656442,0.52,,,
+42,47,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+42,37,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+42,37,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,won,aerial,,0.691717791411043,0.6352941176470588,,,
+42,31,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+42,11,1st half,Foul,Hammersmith Fc,Nick Wharton,11,,,,,,,0.37116564417177916,0.18588235294117647,,,
+42,11,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+42,1,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+41,48,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+41,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+41,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+41,16,1st half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,lost,aerial,,0.588957055214724,0.31058823529411766,,,
+40,53,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+40,47,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+40,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+40,28,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,lost,aerial,,0.40644171779141103,0.6964705882352941,,,
+40,22,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+40,22,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,won,grounded,,0.8680981595092024,0.7952941176470588,,,
+40,15,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+39,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+39,43,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+39,30,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+39,30,1st half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.7684049079754601,0.7741176470588236,,,
+39,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+39,17,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+39,17,1st half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.6395705521472392,0.6988235294117647,,,
+39,11,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+39,11,1st half,Duel,Hammersmith Fc,Oscar Kofi,12,,,,lost,aerial,,0.3266871165644172,0.7435294117647059,,,
+39,8,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+38,45,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+38,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+38,35,1st half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+38,32,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+37,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+37,26,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+36,53,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+36,40,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+36,14,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+36,7,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+35,37,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+35,37,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.7392638036809815,0.15294117647058825,,,
+35,30,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+35,20,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+35,20,1st half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.40337423312883436,0.6658823529411765,,,
+35,14,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+34,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+34,54,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.593558282208589,0.27058823529411763,,,
+34,44,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+34,44,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+34,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+34,24,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+34,24,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.852760736196319,0.7811764705882352,,,
+34,18,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+34,11,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+33,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+33,34,1st half,Shot,Hammersmith Fc,Tom McGivern,3,,,,blocked,,,0.26380368098159507,0.32,,,
+33,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+32,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+32,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+32,24,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+31,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+31,44,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+31,44,1st half,Interception,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.4171779141104294,0.1623529411764706,,,
+31,38,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+31,32,1st half,Interception,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.6042944785276073,0.1623529411764706,,,
+31,32,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+31,26,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,lost,grounded,,0.6763803680981595,0.23294117647058823,,,
+31,16,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+31,10,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+31,10,1st half,Interception,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.6487730061349694,0.3388235294117647,,,
+30,57,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+30,47,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+30,47,1st half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+30,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+30,31,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+30,31,1st half,Duel,Hammersmith Fc,Charles Frimpong,2,,,,won,aerial,,0.7960122699386503,0.4235294117647059,,,
+30,25,1st half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.8282208588957055,0.6541176470588236,,,
+30,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+30,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+30,5,1st half,Clearance,Hammersmith Fc,Angus Lintern,4,,,,,,,0.8236196319018405,0.8141176470588235,,,
+29,58,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+29,58,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,lost,aerial,,0.6855828220858896,0.6211764705882353,,,
+29,56,1st half,Duel,Hammersmith Fc,Angus Lintern,4,,,,won,aerial,,0.6978527607361963,0.6658823529411765,,,
+29,50,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+29,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+29,27,1st half,Offside,Hammersmith Fc,Tom McGivern,3,,,,,,,0.20552147239263804,0.8235294117647058,,,
+29,4,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+28,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+28,41,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.8466257668711656,0.2188235294117647,,,
+28,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+28,28,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+28,31,1st half,Duel,Hammersmith Fc,Nick Wharton,11,,,,lost,grounded,,0.3374233128834356,0.3835294117647059,,,
+28,28,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+28,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+28,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+27,55,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+27,32,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+27,29,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+27,22,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+27,19,1st half,Shot,Hammersmith Fc,Sam Pilkington,9,,,,blocked,,,0.2392638036809816,0.4235294117647059,,,
+27,6,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+27,6,1st half,Interception,Hammersmith Fc,Angus Lintern,4,,,,,,,0.8634969325153374,0.6235294117647059,,,
+26,56,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+26,36,1st half,Shot,Hammersmith Fc,Sam Pilkington,9,,,,blocked,,,0.1441717791411043,0.6094117647058823,,,
+26,30,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+26,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+26,14,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+26,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+26,11,1st half,Clearance,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.6748466257668712,0.32235294117647056,,,
+26,5,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,lost,aerial,,0.34202453987730064,0.5552941176470588,,,
+26,2,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+25,39,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+25,39,1st half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,lost,aerial,,0.8588957055214724,0.5105882352941177,,,
+25,36,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+24,57,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+24,57,1st half,Interception,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.8067484662576687,0.30117647058823527,,,
+24,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+24,31,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+24,31,1st half,Foul,Hammersmith Fc,Sam Pilkington,9,,,,,,,0.34202453987730064,0.611764705882353,,,
+24,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+24,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+24,1,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+23,14,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+23,14,1st half,Foul,Hammersmith Fc,Charlie Joyce,7,,,,,,,0.6671779141104295,0.32,,,
+23,8,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+22,59,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+22,42,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+22,42,1st half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,grounded,,0.7254601226993865,0.8635294117647059,,,
+22,39,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+22,29,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+22,12,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+22,12,1st half,Save,Hammersmith Fc,,,,,,held,,,,,,,
+22,2,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+21,42,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+21,29,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+21,29,1st half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,aerial,,0.6257668711656442,0.6894117647058824,,,
+21,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+21,16,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+20,56,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+20,53,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+20,46,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+20,43,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+20,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+20,18,1st half,Interception,Hammersmith Fc,Tom McGivern,3,,,,,,,0.75920245398773,0.7952941176470588,,,
+20,11,1st half,Duel,Hammersmith Fc,Oscar Kofi,12,,,,lost,grounded,,0.5858895705521472,0.8494117647058823,,,
+19,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+19,54,1st half,Shot,Hammersmith Fc,Sam Pilkington,9,,,,on_target,,,0.20705521472392638,0.48,,,
+19,51,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+19,48,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+19,18,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+19,18,1st half,Shot,Hammersmith Fc,Sami Omaar,15,,,,off_target,,,0.2776073619631902,0.35294117647058826,,,
+19,8,1st half,Duel,Hammersmith Fc,Oscar Kofi,12,,,,won,aerial,,0.6411042944785276,0.8188235294117647,,,
+19,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+18,55,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+18,52,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+18,49,1st half,Interception,Hammersmith Fc,James Tullet,6,,,,,,,0.8067484662576687,0.5952941176470589,,,
+18,46,1st half,Duel,Hammersmith Fc,Sami Omaar,15,,,,lost,aerial,,0.7960122699386503,0.3247058823529412,,,
+18,43,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+18,6,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+18,6,1st half,Foul,Hammersmith Fc,Angus Lintern,4,,,,,,,0.6134969325153374,0.7152941176470589,,,
+18,0,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+17,58,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,won,aerial,,0.36349693251533743,0.6235294117647059,,,
+17,58,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,won,aerial,,0.3282208588957055,0.5317647058823529,,,
+17,52,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+17,22,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+17,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+16,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+16,59,1st half,Foul,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.5950920245398773,0.3176470588235294,,,
+16,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+16,46,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+16,46,1st half,Duel,Hammersmith Fc,Tom McGivern,3,,,,won,aerial,,0.6150306748466258,0.6023529411764705,,,
+16,46,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+16,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+16,19,1st half,Shot,Hammersmith Fc,Sam Pilkington,9,,,,off_target,,,0.40797546012269936,0.6635294117647059,,,
+15,52,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.5552147239263804,0.36705882352941177,,,
+15,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+15,46,1st half,Duel,Hammersmith Fc,Sami Omaar,15,,,,lost,aerial,,0.31901840490797545,0.30823529411764705,,,
+15,46,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+15,43,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+15,33,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+15,33,1st half,Interception,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.5644171779141104,0.2211764705882353,,,
+15,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+14,37,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+14,37,1st half,Offside,Hammersmith Fc,Sami Omaar,15,,,,,,,0.12116564417177914,0.52,,,
+14,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+14,1,1st half,Corner,Hammersmith Fc,Nick Wharton,11,,,,,,,,,,,
+14,1,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+13,58,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+13,28,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+13,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+13,5,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+12,55,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+12,55,1st half,Duel,Hammersmith Fc,Charles Frimpong,2,,,,won,grounded,,0.8006134969325154,0.18588235294117647,,,
+12,48,1st half,Duel,Hammersmith Fc,Isiah Fraser,5,,,,lost,aerial,,0.6763803680981595,0.3176470588235294,,,
+12,42,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+12,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+12,35,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.8205521472392638,0.4988235294117647,,,
+12,26,1st half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.7193251533742331,0.7294117647058823,,,
+12,23,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+12,9,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+11,56,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+11,29,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+11,29,1st half,Foul,Hammersmith Fc,Sam Pilkington,9,,,,,,,0.6411042944785276,0.35764705882352943,,,
+11,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+11,15,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+11,2,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+10,59,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+10,32,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+10,32,1st half,Foul,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.6441717791411042,0.2611764705882353,,,
+10,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+9,58,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+9,58,1st half,Shot,Hammersmith Fc,Sam Pilkington,9,,,,off_target,,,0.28680981595092025,0.6305882352941177,,,
+9,48,1st half,Duel,Hammersmith Fc,James Tullet,6,,,,won,aerial,,0.647239263803681,0.36941176470588233,,,
+9,34,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+9,21,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+9,15,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+9,9,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+8,39,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+8,39,1st half,Offside,Hammersmith Fc,Tom McGivern,3,,,,,,,0.3220858895705521,0.7576470588235295,,,
+7,59,1st half,Duel,Hammersmith Fc,Charlie Joyce,7,,,,won,grounded,,0.6119631901840491,0.25176470588235295,,,
+7,59,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+7,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+7,49,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+7,49,1st half,Interception,Hammersmith Fc,Charlie Joyce,7,,,,,,,0.656441717791411,0.4964705882352941,,,
+7,39,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+7,29,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+7,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+6,50,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+6,13,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+6,13,1st half,Corner,Hammersmith Fc,Tom McGivern,3,,,,,,,,,,,
+5,56,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+5,40,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+5,24,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+5,21,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+5,14,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+4,41,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+4,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+4,22,1st half,Interception,Hammersmith Fc,Isiah Fraser,5,,,,,,,0.8343558282208589,0.6211764705882353,,,
+4,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+3,46,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+3,46,1st half,Foul,Hammersmith Fc,Charles Frimpong,2,,,,,,,0.7162576687116564,0.13647058823529412,,,
+3,36,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+2,59,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+2,59,1st half,Goal,Hammersmith Fc,James Tullet,6,Sami Omaar,,open_play,,,,0.1687116564417178,0.5223529411764706,,,
+2,42,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+2,42,1st half,Interception,Hammersmith Fc,Charlie Joyce,7,,,,,,,0.6334355828220859,0.2988235294117647,,,
+2,39,1st half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.7822085889570553,0.5294117647058824,,,
+2,33,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+2,27,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+2,17,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+2,17,1st half,Interception,Hammersmith Fc,Nick Wharton,11,,,,,,,0.48773006134969327,0.2917647058823529,,,
+2,4,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+1,51,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+1,48,1st half,Shot,Hammersmith Fc,Tom McGivern,3,,,,off_target,,,0.27300613496932513,0.6211764705882353,,,
+1,35,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+1,25,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+1,22,1st half,Interception,Hammersmith Fc,Sam Pilkington,9,,,,,,,0.5368098159509203,0.7129411764705882,,,
+1,19,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+1,10,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+1,7,1st half,Duel,Hammersmith Fc,Angus Lintern,4,,,,won,grounded,,0.6365030674846626,0.6941176470588235,,,
+1,0,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+0,54,1st half,Duel,Hammersmith Fc,Angus Lintern,4,,,,won,aerial,,0.6226993865030674,0.6988235294117647,,,
+0,54,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+0,54,1st half,Interception,Hammersmith Fc,Charlie Joyce,7,,,,,,,0.34049079754601225,0.6282352941176471,,,
+0,44,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+0,41,1st half,Duel,Hammersmith Fc,Sam Pilkington,9,,,,won,aerial,,0.3374233128834356,0.5341176470588235,,,
+0,18,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
+0,15,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
+0,9,1st half,Duel,Hammersmith Fc,Sami Omaar,15,,,,won,aerial,,0.4125766871165644,0.21411764705882352,,,
+0,9,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Wandsworth
+0,1,1st half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc

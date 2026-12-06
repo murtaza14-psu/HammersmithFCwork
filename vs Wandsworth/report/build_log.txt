@@ -1,0 +1,108 @@
+
+===== Passing analysis (passing_analysis.py) =====
+attempted 429, completed 339 (79%), missed 90, chains 141, to shot 13, receivers known 326
+by half {'1st half': (228, 177, 78), '2nd half': (201, 162, 81)}
+by period {'1-15': (83, 66, 80, 24), '16-30': (68, 56, 82, 24), '31-45+': (77, 55, 71, 27), '45-60': (46, 32, 70, 20), '61-75': (74, 62, 84, 21), '76-95+': (81, 68, 84, 25)}
+buckets [('0', 27), ('1', 36), ('2', 30), ('3-4', 26), ('5-6', 6), ('7-9', 14), ('10+', 2)]
+longest [(12, '1st half', '8:37', 'Missed pass'), (10, '2nd half', '83:00', 'Missed pass'), (9, '1st half', '5:15', 'Missed pass'), (8, '1st half', '22:08', 'Them')]
+enders [('Sean', 18), ('Sam', 15), ('Oscar K', 14), ('Sami', 13), ('Tom', 11), ('Charlie', 10)] no ender 13
+self passes []
+unmatched event shots {'shot_chains': 13, 'matched_to_event_log': 13, 'chain_shots_not_in_event_log': [], 'event_log_shots': 23, 'event_shots_without_chain': ['2nd half 80:39 Dan (blocked)', '2nd half 80:39 Stavros (blocked)', '2nd half 73:43 Charlie (blocked)', '2nd half 68:20 Nick (off_target)', '2nd half 56:37 Stavros (blocked)', '2nd half 48:56 Oscar K (blocked)', '1st half 43:31 Sam (Goal)', '1st half 33:34 Tom (blocked)', '1st half 19:54 Sam (on_target)', '1st half 1:48 Tom (off_target)']}
+
+
+
+===== Shot, duel, interception, foul and offside maps (event_maps.py) =====
+--- cell 15
+Hammersmith FC interceptions by pitch zone
+period  1st half  2nd half  Overall
+zone                               
+Low           13        11       24
+Mid           14        12       26
+High           0         0        0
+1st half: 27 points plotted, 27 labelled; saved ../visualizations/interceptions_1st_half.svg
+2nd half: 23 points plotted, 23 labelled; saved ../visualizations/interceptions_2nd_half.svg
+--- cell 16
+1st half: 27 points, all labelled; saved ../visualizations/interceptions_1st_half_word.svg
+2nd half: 23 points, all labelled; saved ../visualizations/interceptions_2nd_half_word.svg
+--- cell 21
+1st half: 31 duels plotted and labelled; saved ../visualizations/duels_1st_half.svg
+2nd half: 19 duels plotted and labelled; saved ../visualizations/duels_2nd_half.svg
+--- cell 23
+1st half: 10 shots plotted and labelled; saved ../visualizations/shots_1st_half.svg
+2nd half: 13 shots plotted and labelled; saved ../visualizations/shots_2nd_half.svg
+--- cell 24
+23 shots; heat map saved to shots_heatmap.svg
+--- cell 25
+1st half: 11 events plotted and labelled (3 offsides, 8 fouls); saved ../visualizations/offsides_fouls_1st_half.svg
+2nd half: 8 events plotted and labelled (1 offsides, 7 fouls); saved ../visualizations/offsides_fouls_2nd_half.svg
+Total plotted: 19 (should equal 2 offsides + 4 fouls = 6)
+
+
+
+===== Numbered interception and duel maps (numbered_event_maps.py) =====
+('C:\\Users\\murta\\Downloads\\visualizations\\vs Wandsworth\\visualizations\\interceptions_1st_half_numbered.svg', 27) ('C:\\Users\\murta\\Downloads\\visualizations\\vs Wandsworth\\visualizations\\duels_1st_half_numbered.svg', 31)
+('C:\\Users\\murta\\Downloads\\visualizations\\vs Wandsworth\\visualizations\\interceptions_2nd_half_numbered.svg', 23) ('C:\\Users\\murta\\Downloads\\visualizations\\vs Wandsworth\\visualizations\\duels_2nd_half_numbered.svg', 19)
+
+
+
+===== Passing maps (passing_pitch_maps.py) =====
+1st half network {'pairs_shown': 32, 'passes_in_network': 171}
+2nd half network {'pairs_shown': 32, 'passes_in_network': 155}
+1st half longest 15 12 longest to shot 18 2
+2nd half longest 127 10 longest to shot 111 8
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_network_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_zones_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_accuracy_zones_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_heatmap_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\key_passes_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\chain_starts_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\missed_passes_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_network_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_zones_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_accuracy_zones_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\pass_heatmap_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\key_passes_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\chain_starts_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\missed_passes_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\longest_chain_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\longest_shot_move_1st.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\longest_chain_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\longest_shot_move_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\passing\player_pass_maps.svg
+
+
+
+===== Turning the maps into pictures (svg_to_png.py) =====
+34 pictures written (browser: chrome.exe)
+
+
+
+===== Charts (charts.py) =====
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_possession.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_shots.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_chances.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_duels_won.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_interceptions.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_shot_accumulation.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_chains_per_period.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_completion_per_period.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_passes_per_period.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_missed_reasons_per_period.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_chain_timeline.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_chain_length_outcomes.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_player_passes.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_chain_enders.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_completion_by_third.png
+C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\charts\chart_pass_matrix.png
+
+
+
+===== Word report (build_report.py) =====
+written C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\Hammersmith_FC_vs_Wandsworth_Match_Report.docx entries 38
+
+
+
+===== Word report (page numbers) (build_report.py) =====
+written C:\Users\murta\Downloads\visualizations\vs Wandsworth\report\Hammersmith_FC_vs_Wandsworth_Match_Report.docx entries 38
+
+

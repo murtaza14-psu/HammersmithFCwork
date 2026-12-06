@@ -1,0 +1,17 @@
+# Acknowledgement by the Author
+
+This report looks back at Hammersmith FC's {score} {result} {opponent} on {date}. There are a few declarations that are inferred from the match footage to provide more context.
+
+{clash_paragraph}
+
+{subs_paragraph}
+
+{notes}
+
+The passing log also records whether each pass was completed, why a missed pass was lost, and which player was responsible for ending each chain of passes, so the report adds pass accuracy and chain-ending analysis for better informed decisions.
+
+{clock_paragraph}
+
+The data was checked against the video as far as possible, and the substitutions were confirmed against the provided lineups. The Author guarantees a 90% to 95% accuracy with 5%-10% human error margin as some events can be misclassified based on different interpretations. Every reported number in the document is backed by an actual timestamp in the video and can be independently verified. The Author welcomes any criticism that can help and improve the output the next time.
+
+Regards.
