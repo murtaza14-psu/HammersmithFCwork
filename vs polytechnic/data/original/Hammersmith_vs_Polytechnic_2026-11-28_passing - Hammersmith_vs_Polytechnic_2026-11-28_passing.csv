@@ -1,0 +1,539 @@
+match_minute,match_second,period,event_type,team_name,player_name,jersey_number,pitch_x,pitch_y,chain_number,pass_in_chain,chain_length,chain_outcome,pass_completed,miss_reason,receiver_name,receiver_jersey
+92,42,2nd half,Stoppage,Hammersmith,,,,,107,,4,Stoppage,,,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6530837004,0.3834459459,107,4,4,Stoppage,yes,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.6244493392,0.2584459459,107,3,4,Stoppage,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7621145374,0.1756756757,107,2,4,Stoppage,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.8381057269,0.4037162162,107,1,4,Stoppage,yes,,Oscar Quaye,15
+92,23,2nd half,Them,Hammersmith,Kyle Clark,1,,,106,,1,Them,,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.718061674,0.6064189189,106,1,1,Them,yes,,,
+92,5,2nd half,Missed pass,Hammersmith,,,0.1178414097,0.8327702703,105,,1,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.8447136564,0.8040540541,105,1,1,Missed pass,no,,,
+90,49,2nd half,Shot,Hammersmith,Charle Joyce,7,0.2103524229,0.4577702703,104,,9,Shot,,,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.2753303965,0.5591216216,104,9,9,Shot,yes,,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.3601321586,0.3040540541,104,8,9,Shot,yes,,Sam Piklington,9
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.5704845815,0.2415540541,104,7,9,Shot,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6751101322,0.2347972973,104,6,9,Shot,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.7026431718,0.3412162162,104,5,9,Shot,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7389867841,0.1638513514,104,4,9,Shot,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.7081497797,0.2280405405,104,3,9,Shot,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7984581498,0.1672297297,104,2,9,Shot,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8480176211,0.5033783784,104,1,9,Shot,yes,,Oscar Quaye,15
+90,5,2nd half,Them,Hammersmith,Azer Sedrak,11,,,103,,8,Them,,,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.4625550661,0.2736486486,103,8,8,Them,yes,,,
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6431718062,0.3445945946,103,7,8,Them,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7169603524,0.3243243243,103,6,8,Them,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.59030837,0.1689189189,103,5,8,Them,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6618942731,0.2753378378,103,4,8,Them,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.6718061674,0.2128378378,103,3,8,Them,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.5605726872,0.4138513514,103,2,8,Them,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6156387665,0.6131756757,103,1,8,Them,yes,,Charle Joyce,7
+89,17,2nd half,Missed pass,Hammersmith,,,0.4460352423,0.7094594595,102,,9,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.5418502203,0.8614864865,102,9,9,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.6585903084,0.8125,102,8,9,Missed pass,yes,,Tom McGivern,3
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6299559471,0.5574324324,102,7,9,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.7279735683,0.5574324324,102,6,9,Missed pass,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7081497797,0.1317567568,102,5,9,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7191629956,0.1486486486,102,4,9,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6475770925,0.2060810811,102,3,9,Missed pass,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.6971365639,0.1418918919,102,2,9,Missed pass,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6894273128,0.1942567568,102,1,9,Missed pass,yes,,Oscar Quaye,15
+85,30,2nd half,Missed pass,Hammersmith,,,0.5517621145,0.660472973,101,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.513215859,0.3648648649,101,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.8678414097,0.1959459459,101,1,2,Missed pass,yes,,Sam Winsbury,14
+83,51,2nd half,Goal,Hammersmith,Sam Piklington,9,0.3744493392,0.5067567568,100,,2,Goal,,,,
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.7246696035,0.3023648649,100,2,2,Goal,yes,,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.7433920705,0.3868243243,100,1,2,Goal,yes,,Oli Burke,13
+81,51,2nd half,Goal,Hammersmith,Sam Winsbury,14,0.154185022,0.4391891892,99,,9,Goal,,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.8072687225,0.1908783784,99,9,9,Goal,yes,,,
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.736784141,0.1300675676,99,8,9,Goal,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.8105726872,0.2685810811,99,7,9,Goal,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7533039648,0.1739864865,99,6,9,Goal,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6332599119,0.2432432432,99,5,9,Goal,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.6167400881,0.1773648649,99,4,9,Goal,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7037444934,0.2736486486,99,3,9,Goal,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6354625551,0.3175675676,99,2,9,Goal,yes,,Oscar Quaye,15
+,,2nd half,Pass,Hammersmith,Oscar Quaye,15,0.7081497797,0.2550675676,99,1,9,Goal,yes,,James Tullet,6
+80,37,2nd half,Missed pass,Hammersmith,,,0.1068281938,0.7111486486,98,,2,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.5837004405,0.6554054054,98,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8711453744,0.3310810811,98,1,2,Missed pass,yes,,Ruaridh Kay,4
+80,0,2nd half,Missed pass,Hammersmith,,,0.6839207048,0.2111486486,97,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.7488986784,0.2077702703,97,1,1,Missed pass,no,,,
+79,57,2nd half,Them,Hammersmith,Sam Piklington,9,,,96,,2,Them,,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.6850220264,0.2060810811,96,2,2,Them,yes,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.8127753304,0.1570945946,96,1,2,Them,yes,,Charle Joyce,7
+79,11,2nd half,Missed pass,Hammersmith,,,0.40969163,0.1993243243,95,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6475770925,0.2601351351,95,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.6497797357,0.5219594595,95,1,2,Missed pass,yes,,James Tullet,6
+78,1,2nd half,Missed pass,Hammersmith,,,0.2257709251,0.6503378378,94,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.3700440529,0.3074324324,94,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.3524229075,0.2736486486,94,1,2,Missed pass,yes,,Charle Joyce,7
+77,5,2nd half,Missed pass,Hammersmith,,,0.3920704846,0.5050675676,93,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8601321586,0.4391891892,93,1,1,Missed pass,no,,,
+75,43,2nd half,Missed pass,Hammersmith,,,0.09140969163,0.2043918919,92,,4,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.4317180617,0.1875,92,4,4,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.4107929515,0.2652027027,92,3,4,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.5264317181,0.2989864865,92,2,4,Missed pass,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.5407488987,0.3108108108,92,1,4,Missed pass,yes,,Dan Taylor,8
+75,0,2nd half,Missed pass,Hammersmith,,,0.1696035242,0.8293918919,91,,1,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.7709251101,0.7820945946,91,1,1,Missed pass,no,,,
+74,41,2nd half,Missed pass,Hammersmith,,,0.372246696,0.5675675676,90,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.4647577093,0.6756756757,90,1,1,Missed pass,no,,,
+74,31,2nd half,Missed pass,Hammersmith,,,0.4372246696,0.410472973,89,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.5528634361,0.4780405405,89,1,1,Missed pass,no,,,
+74,1,2nd half,Missed pass,Hammersmith,,,0.3975770925,0.4695945946,88,,12,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.65969163,0.2179054054,88,12,12,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.5859030837,0.1807432432,88,11,12,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.6233480176,0.285472973,88,10,12,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.5682819383,0.5050675676,88,9,12,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.5671806167,0.6385135135,88,8,12,Missed pass,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.4240088106,0.7381756757,88,7,12,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6850220264,0.6486486486,88,6,12,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.8083700441,0.3547297297,88,5,12,Missed pass,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6486784141,0.1908783784,88,4,12,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.65969163,0.3445945946,88,3,12,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.7852422907,0.5016891892,88,2,12,Missed pass,yes,,Oli Burke,13
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8381057269,0.3868243243,88,1,12,Missed pass,yes,,Kofi Gay,5
+73,2,2nd half,Them,Hammersmith,Sam Piklington,9,,,87,,1,Them,,,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.8436123348,0.6030405405,87,1,1,Them,yes,,,
+72,32,2nd half,Missed pass,Hammersmith,,,0.3755506608,0.1503378378,86,,5,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.7345814978,0.214527027,86,5,5,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.6585903084,0.2905405405,86,4,5,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6894273128,0.222972973,86,3,5,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.7984581498,0.4966216216,86,2,5,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.6640969163,0.4949324324,86,1,5,Missed pass,yes,,Kyle Clark,1
+72,4,2nd half,Them,Hammersmith,Tom McGivern,3,,,85,,1,Them,,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.4339207048,0.6689189189,85,1,1,Them,yes,,,
+71,47,2nd half,Missed pass,Hammersmith,,,0.1784140969,0.3918918919,84,,3,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.1651982379,0.1486486486,84,3,3,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.4405286344,0.3293918919,84,2,3,Missed pass,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.7147577093,0.1722972973,84,1,3,Missed pass,yes,,Sam Piklington,9
+71,11,2nd half,Missed pass,Hammersmith,,,0.15969163,0.5135135135,83,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.1145374449,0.6300675676,83,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.654185022,0.6368243243,83,1,2,Missed pass,yes,,Charle Joyce,7
+71,4,2nd half,Them,Hammersmith,Dan Taylor,8,,,82,,2,Them,,,,
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.5297356828,0.75,82,2,2,Them,yes,,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.5231277533,0.5777027027,82,1,2,Them,yes,,Oli Burke,13
+70,36,2nd half,Stoppage,Hammersmith,,,,,81,,6,Stoppage,,,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6651982379,0.6638513514,81,6,6,Stoppage,yes,,,
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.627753304,0.472972973,81,5,6,Stoppage,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.7246696035,0.5912162162,81,4,6,Stoppage,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7290748899,0.3597972973,81,3,6,Stoppage,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6101321586,0.4712837838,81,2,6,Stoppage,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.5022026432,0.4611486486,81,1,6,Stoppage,yes,,Oli Burke,13
+67,44,2nd half,Missed pass,Hammersmith,,,0.1299559471,0.5304054054,80,,4,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.1839207048,0.839527027,80,4,4,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.3700440529,0.1469594595,80,3,4,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.6321585903,0.285472973,80,2,4,Missed pass,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7610132159,0.1790540541,80,1,4,Missed pass,yes,,Oli Burke,13
+67,16,2nd half,Missed pass,Hammersmith,,,0.6332599119,0.1418918919,79,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6971365639,0.1435810811,79,1,1,Missed pass,no,,,
+65,14,2nd half,Missed pass,Hammersmith,,,0.4834801762,0.5219594595,78,,7,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8436123348,0.3192567568,78,7,7,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.6960352423,0.1503378378,78,6,7,Missed pass,yes,,Kyle Clark,1
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.6145374449,0.1469594595,78,5,7,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7577092511,0.2584459459,78,4,7,Missed pass,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6883259912,0.1689189189,78,3,7,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.6310572687,0.5067567568,78,2,7,Missed pass,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.4922907489,0.4864864865,78,1,7,Missed pass,yes,,James Tullet,6
+64,12,2nd half,Missed pass,Hammersmith,,,0.4151982379,0.5067567568,77,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.813876652,0.8209459459,77,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Oli Burke,13,0.7015418502,0.722972973,77,1,2,Missed pass,yes,,Ruaridh Kay,4
+62,52,2nd half,Missed pass,Hammersmith,,,0.6762114537,0.3817567568,76,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.6828193833,0.7010135135,76,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.7995594714,0.7533783784,76,1,2,Missed pass,yes,,Sam Winsbury,14
+61,15,2nd half,Goal,Hammersmith,Sam Piklington,9,0.25,0.5,75,,2,Goal,,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.1949339207,0.464527027,75,2,2,Goal,yes,,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.3050660793,0.4206081081,75,1,2,Goal,yes,,Charle Joyce,7
+61,5,2nd half,Missed pass,Hammersmith,,,0.1519823789,0.3040540541,74,,1,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.436123348,0.7212837838,74,1,1,Missed pass,no,,,
+59,29,2nd half,Missed pass,Hammersmith,,,0.359030837,0.4476351351,73,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.7224669604,0.6621621622,73,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8491189427,0.3665540541,73,1,2,Missed pass,yes,,Ruaridh Kay,4
+59,17,2nd half,Missed pass,Hammersmith,,,0.300660793,0.5253378378,72,,3,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.4944933921,0.4881756757,72,3,3,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.5495594714,0.722972973,72,2,3,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6696035242,0.5,72,1,3,Missed pass,yes,,Ruaridh Kay,4
+57,34,2nd half,Missed pass,Hammersmith,,,0.1662995595,0.4780405405,71,,3,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.1145374449,0.2736486486,71,3,3,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.1123348018,0.339527027,71,2,3,Missed pass,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.1024229075,0.1199324324,71,1,3,Missed pass,yes,,Tom McGivern,3
+57,13,2nd half,Out of play,Hammersmith,,,,,70,,6,Out of play,,,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.1585903084,0.7094594595,70,6,6,Out of play,yes,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.1178414097,0.6706081081,70,5,6,Out of play,yes,,Sam Piklington,9
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.5528634361,0.8158783784,70,4,6,Out of play,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.7059471366,0.777027027,70,3,6,Out of play,yes,,Sam Piklington,9
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.7389867841,0.7043918919,70,2,6,Out of play,yes,,Tom McGivern,3
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8182819383,0.6013513514,70,1,6,Out of play,yes,,James Tullet,6
+55,30,2nd half,Missed pass,Hammersmith,,,0.5440528634,0.1283783784,69,,4,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.4074889868,0.4138513514,69,4,4,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.5925110132,0.3243243243,69,3,4,Missed pass,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.6013215859,0.7010135135,69,2,4,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6288546256,0.5591216216,69,1,4,Missed pass,yes,,Ruaridh Kay,4
+54,38,2nd half,Shot,Hammersmith,James Tullet,6,0.2213656388,0.3192567568,68,,1,Shot,,,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.2213656388,0.2787162162,68,1,1,Shot,yes,,,
+54,32,2nd half,Missed pass,Hammersmith,,,0.2136563877,0.2432432432,67,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.4273127753,0.1317567568,67,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.5914096916,0.3141891892,67,1,2,Missed pass,yes,,Azer Sedrak,11
+53,31,2nd half,Goal,Hammersmith,Sam Winsbury,14,0.1156387665,0.5016891892,66,,3,Goal,,,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.2610132159,0.3023648649,66,3,3,Goal,yes,,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.2610132159,0.3277027027,66,2,3,Goal,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.4592511013,0.2263513514,66,1,3,Goal,yes,,Sam Piklington,9
+53,24,2nd half,Them,Hammersmith,Azer Sedrak,11,,,65,,6,Them,,,,
+,,2nd half,Pass,Hammersmith,Charle Joyce,7,0.3942731278,0.1435810811,65,6,6,Them,yes,,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.3854625551,0.1418918919,65,5,6,Them,yes,,Charle Joyce,7
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.8039647577,0.2820945946,65,4,6,Them,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.7599118943,0.1435810811,65,3,6,Them,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.8314977974,0.3040540541,65,2,6,Them,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8843612335,0.5320945946,65,1,6,Them,yes,,Kofi Gay,5
+51,14,2nd half,Missed pass,Hammersmith,,,0.09911894273,0.2533783784,64,,1,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.654185022,0.3209459459,64,1,1,Missed pass,no,,,
+50,35,2nd half,Missed pass,Hammersmith,,,0.4052863436,0.2415540541,63,,5,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.6167400881,0.2804054054,63,5,5,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.5814977974,0.6131756757,63,4,5,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.6883259912,0.7280405405,63,3,5,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Tom McGivern,3,0.595814978,0.7280405405,63,2,5,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.8414096916,0.4189189189,63,1,5,Missed pass,yes,,Tom McGivern,3
+49,38,2nd half,Missed pass,Hammersmith,,,0.4394273128,0.1570945946,62,,2,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.5099118943,0.1587837838,62,2,2,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.3689427313,0.2449324324,62,1,2,Missed pass,yes,,Isaiah Fraser,2
+49,3,2nd half,Missed pass,Hammersmith,,,0.2246696035,0.6317567568,61,,3,Missed pass,,intercepted,,
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.4063876652,0.7398648649,61,3,3,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.6707048458,0.6706081081,61,2,3,Missed pass,yes,,Sam Piklington,9
+,,2nd half,Pass,Hammersmith,Kyle Clark,1,0.8105726872,0.4932432432,61,1,3,Missed pass,yes,,Ruaridh Kay,4
+48,4,2nd half,Missed pass,Hammersmith,,,0.09140969163,0.1756756757,60,,17,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.4295154185,0.777027027,60,17,17,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.3942731278,0.8057432432,60,16,17,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.3997797357,0.7162162162,60,15,17,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.3634361233,0.8209459459,60,14,17,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.3810572687,0.7010135135,60,13,17,Missed pass,yes,,Sam Winsbury,14
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.4339207048,0.652027027,60,12,17,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.595814978,0.7297297297,60,11,17,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.5341409692,0.7381756757,60,10,17,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.6398678414,0.6452702703,60,9,17,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.4735682819,0.722972973,60,8,17,Missed pass,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.5726872247,0.7162162162,60,7,17,Missed pass,yes,,James Tullet,6
+,,2nd half,Pass,Hammersmith,Kofi Gay,5,0.5748898678,0.5574324324,60,6,17,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.5528634361,0.3378378378,60,5,17,Missed pass,yes,,Kofi Gay,5
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.3083700441,0.4560810811,60,4,17,Missed pass,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.3480176211,0.4780405405,60,3,17,Missed pass,yes,,Dan Taylor,8
+,,2nd half,Pass,Hammersmith,Sam Winsbury,14,0.3160792952,0.8429054054,60,2,17,Missed pass,yes,,Sam Piklington,9
+,,2nd half,Pass,Hammersmith,Dan Taylor,8,0.3964757709,0.8648648649,60,1,17,Missed pass,yes,,Sam Winsbury,14
+46,58,2nd half,Missed pass,Hammersmith,,,0.2764317181,0.8969594595,59,,4,Missed pass,,out,,
+,,2nd half,Pass,Hammersmith,Ruaridh Kay,4,0.34030837,0.714527027,59,4,4,Missed pass,no,,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.3513215859,0.222972973,59,3,4,Missed pass,yes,,Ruaridh Kay,4
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.1674008811,0.1469594595,59,2,4,Missed pass,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.2224669604,0.1435810811,59,1,4,Missed pass,yes,,Isaiah Fraser,2
+46,14,2nd half,Them,Hammersmith,Charle Joyce,7,,,58,,4,Them,,,,
+,,2nd half,Pass,Hammersmith,Azer Sedrak,11,0.4691629956,0.1841216216,58,4,4,Them,yes,,,
+,,2nd half,Pass,Hammersmith,Isaiah Fraser,2,0.6751101322,0.2347972973,58,3,4,Them,yes,,Azer Sedrak,11
+,,2nd half,Pass,Hammersmith,James Tullet,6,0.5947136564,0.5,58,2,4,Them,yes,,Isaiah Fraser,2
+,,2nd half,Pass,Hammersmith,Sam Piklington,9,0.4845814978,0.5084459459,58,1,4,Them,yes,,James Tullet,6
+45,47,1st half,Shot,Hammersmith,Sam Piklington,9,0.8524229075,0.4527027027,57,,1,Shot,,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.7246696035,0.4375,57,1,1,Shot,yes,,,
+45,4,1st half,Stoppage,Hammersmith,,,,,56,,2,Stoppage,,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.627753304,0.2939189189,56,2,2,Stoppage,yes,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3292951542,0.2449324324,56,1,2,Stoppage,yes,,Sam Piklington,9
+44,49,1st half,Missed pass,Hammersmith,,,0.7654185022,0.3429054054,55,,5,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4691629956,0.5996621622,55,5,5,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3392070485,0.3040540541,55,4,5,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3281938326,0.2314189189,55,3,5,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1762114537,0.4712837838,55,2,5,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2477973568,0.5726351351,55,1,5,Missed pass,yes,,Kyle Clark,1
+44,7,1st half,Missed pass,Hammersmith,,,0.6784140969,0.1368243243,54,,8,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.5517621145,0.4087837838,54,8,8,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3887665198,0.6925675676,54,7,8,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,James Tullet,6,0.4008810573,0.8462837838,54,6,8,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4801762115,0.8412162162,54,5,8,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3678414097,0.7432432432,54,4,8,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2786343612,0.5118243243,54,3,8,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3348017621,0.2888513514,54,2,8,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1574889868,0.2077702703,54,1,8,Missed pass,yes,,Dan Taylor,8
+43,30,1st half,Them,Hammersmith,Ruaridh Kay,4,,,53,,8,Them,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.6134361233,0.3851351351,53,8,8,Them,yes,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.6497797357,0.2179054054,53,7,8,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5550660793,0.6925675676,53,6,8,Them,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.5914096916,0.7415540541,53,5,8,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3557268722,0.8260135135,53,4,8,Them,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3766519824,0.4476351351,53,3,8,Them,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.4724669604,0.4256756757,53,2,8,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.3579295154,0.3040540541,53,1,8,Them,yes,,Charle Joyce,7
+43,2,1st half,Missed pass,Hammersmith,,,0.4746696035,0.2567567568,52,,1,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2213656388,0.3581081081,52,1,1,Missed pass,no,,,
+41,53,1st half,Them,Hammersmith,Sam Piklington,9,,,51,,3,Them,,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3116740088,0.2652027027,51,3,3,Them,yes,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1354625551,0.6064189189,51,2,3,Them,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1123348018,0.6131756757,51,1,3,Them,yes,,Kofi Gay,5
+40,25,1st half,Missed pass,Hammersmith,,,0.8733480176,0.4983108108,50,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.7808370044,0.8293918919,50,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.4471365639,0.6689189189,50,2,3,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.5011013216,0.2989864865,50,1,3,Missed pass,yes,,James Tullet,6
+40,7,1st half,Missed pass,Hammersmith,,,,,49,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.5561674009,0.2314189189,49,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5870044053,0.3023648649,49,2,3,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.4107929515,0.2043918919,49,1,3,Missed pass,yes,,Dan Taylor,8
+39,50,1st half,Stoppage,Hammersmith,,,,,48,,9,Stoppage,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5495594714,0.3310810811,48,9,9,Stoppage,yes,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.6332599119,0.1587837838,48,8,9,Stoppage,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.4339207048,0.3141891892,48,7,9,Stoppage,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4273127753,0.7128378378,48,6,9,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.5407488987,0.6587837838,48,5,9,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4482378855,0.5574324324,48,4,9,Stoppage,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3259911894,0.722972973,48,3,9,Stoppage,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,James Tullet,6,0.4063876652,0.6351351351,48,2,9,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.4988986784,0.4898648649,48,1,9,Stoppage,yes,,James Tullet,6
+37,19,1st half,Them,Hammersmith,Azer Sedrak,11,,,47,,4,Them,,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.609030837,0.5591216216,47,4,4,Them,yes,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.622246696,0.2922297297,47,3,4,Them,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.4955947137,0.1790540541,47,2,4,Them,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.6563876652,0.125,47,1,4,Them,yes,,Charles Frimpong,12
+36,52,1st half,Missed pass,Hammersmith,,,0.6178414097,0.7094594595,46,,2,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.281938326,0.3226351351,46,2,2,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1057268722,0.4831081081,46,1,2,Missed pass,yes,,Ruaridh Kay,4
+34,59,1st half,Them,Hammersmith,,,,,45,,3,Them,,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.5022026432,0.4560810811,45,3,3,Them,yes,,,
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.140969163,0.5540540541,45,2,3,Them,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1905286344,0.4915540541,45,1,3,Them,yes,,Kyle Clark,1
+34,48,1st half,Missed pass,Hammersmith,,,0.40969163,0.2837837838,44,,1,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.3414096916,0.1807432432,44,1,1,Missed pass,no,,,
+33,56,1st half,Missed pass,Hammersmith,,,0.6894273128,0.4476351351,43,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3700440529,0.1334459459,43,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.4052863436,0.3293918919,43,2,3,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3953744493,0.2466216216,43,1,3,Missed pass,yes,,Charle Joyce,7
+33,31,1st half,Them,Hammersmith,Sam Winsbury,14,,,42,,1,Them,,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.4328193833,0.2280405405,42,1,1,Them,yes,,,
+31,14,1st half,Missed pass,Hammersmith,,,0.4030837004,0.7128378378,41,,5,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.2863436123,0.8597972973,41,5,5,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3050660793,0.6300675676,41,4,5,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,James Tullet,6,0.2885462555,0.75,41,3,5,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1640969163,0.7060810811,41,2,5,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1244493392,0.7128378378,41,1,5,Missed pass,yes,,Kofi Gay,5
+30,42,1st half,Missed pass,Hammersmith,,,0.8744493392,0.5152027027,40,,6,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.8942731278,0.7010135135,40,6,6,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.7588105727,0.8057432432,40,5,6,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.6013215859,0.7939189189,40,4,6,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.5352422907,0.5388513514,40,3,6,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5814977974,0.2837837838,40,2,6,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.6079295154,0.339527027,40,1,6,Missed pass,yes,,Dan Taylor,8
+30,7,1st half,Missed pass,Hammersmith,,,0.4658590308,0.3023648649,39,,6,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3502202643,0.2179054054,39,6,6,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2907488987,0.3868243243,39,5,6,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2544052863,0.2584459459,39,4,6,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1949339207,0.5152027027,39,3,6,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.1773127753,0.7314189189,39,2,6,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1420704846,0.6182432432,39,1,6,Missed pass,yes,,Isaiah Fraser,2
+29,10,1st half,Them,Hammersmith,Isaiah Fraser,2,,,38,,1,Them,,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3964757709,0.6097972973,38,1,1,Them,yes,,,
+29,2,1st half,Missed pass,Hammersmith,,,0.5572687225,0.3783783784,37,,4,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3634361233,0.3682432432,37,4,4,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3028634361,0.6841216216,37,3,4,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.127753304,0.7212837838,37,2,4,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1156387665,0.402027027,37,1,4,Missed pass,yes,,Kofi Gay,5
+27,56,1st half,Missed pass,Hammersmith,,,,,36,,3,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.7004405286,0.285472973,36,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.4801762115,0.4679054054,36,2,3,Missed pass,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.2918502203,0.6875,36,1,3,Missed pass,yes,,Sam Piklington,9
+27,6,1st half,Them,Hammersmith,Sam Piklington,9,,,35,,1,Them,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.6839207048,0.7956081081,35,1,1,Them,yes,,,
+27,0,1st half,Them,Hammersmith,Azer Sedrak,11,,,34,,1,Them,,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.4019823789,0.5202702703,34,1,1,Them,yes,,,
+26,41,1st half,Missed pass,Hammersmith,,,0.8292951542,0.5506756757,33,,5,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.7676211454,0.1908783784,33,5,5,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.449339207,0.6081081081,33,4,5,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4162995595,0.8293918919,33,3,5,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.3370044053,0.7111486486,33,2,5,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2466960352,0.4273648649,33,1,5,Missed pass,yes,,Azer Sedrak,11
+25,11,1st half,Out of play,Hammersmith,,,,,32,,3,Out of play,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.7092511013,0.7753378378,32,3,3,Out of play,yes,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.7830396476,0.8547297297,32,2,3,Out of play,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.6927312775,0.4932432432,32,1,3,Out of play,yes,,Azer Sedrak,11
+24,56,1st half,Missed pass,Hammersmith,,,,,31,,8,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.8017621145,0.1638513514,31,8,8,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.7665198238,0.347972973,31,7,8,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.8656387665,0.652027027,31,6,8,Missed pass,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2577092511,0.6554054054,31,5,8,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2896475771,0.7128378378,31,4,8,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.1971365639,0.7618243243,31,3,8,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1574889868,0.5456081081,31,2,8,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3182819383,0.3378378378,31,1,8,Missed pass,yes,,Kyle Clark,1
+24,9,1st half,Them,Hammersmith,Sam Winsbury,14,,,30,,4,Them,,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.6211453744,0.1925675676,30,4,4,Them,yes,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3447136564,0.2246621622,30,3,4,Them,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,James Tullet,6,0.5495594714,0.3192567568,30,2,4,Them,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4658590308,0.2804054054,30,1,4,Them,yes,,James Tullet,6
+23,15,1st half,Missed pass,Hammersmith,,,0.6420704846,0.1317567568,29,,9,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2731277533,0.6706081081,29,9,9,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2830396476,0.8868243243,29,8,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2588105727,0.722972973,29,7,9,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2125550661,0.6706081081,29,6,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.281938326,0.7263513514,29,5,9,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3083700441,0.6182432432,29,4,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.25,0.7060810811,29,3,9,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1585903084,0.6537162162,29,2,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1134361233,0.4206081081,29,1,9,Missed pass,yes,,Kofi Gay,5
+22,13,1st half,Missed pass,Hammersmith,,,0.6806167401,0.6402027027,28,,6,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3524229075,0.7685810811,28,6,6,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.3788546256,0.5016891892,28,5,6,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.377753304,0.2179054054,28,4,6,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.5693832599,0.1469594595,28,3,6,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,James Tullet,6,0.5991189427,0.2466216216,28,2,6,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.7070484581,0.1385135135,28,1,6,Missed pass,yes,,James Tullet,6
+21,52,1st half,Missed pass,Hammersmith,,,0.6387665198,0.2567567568,27,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3876651982,0.3125,27,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.5660792952,0.2280405405,27,2,3,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.3083700441,0.3581081081,27,1,3,Missed pass,yes,,Charles Frimpong,12
+20,35,1st half,Missed pass,Hammersmith,,,0.9118942731,0.3581081081,26,,3,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.7929515419,0.7195945946,26,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.6762114537,0.652027027,26,2,3,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5022026432,0.5337837838,26,1,3,Missed pass,yes,,Sam Piklington,9
+20,17,1st half,Missed pass,Hammersmith,,,0.627753304,0.6537162162,25,,8,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.486784141,0.8209459459,25,8,8,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.1618942731,0.8141891892,25,7,8,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1211453744,0.5777027027,25,6,8,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2808370044,0.6081081081,25,5,8,Missed pass,yes,,Kyle Clark,1
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.4669603524,0.2905405405,25,4,8,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3425110132,0.2888513514,25,3,8,Missed pass,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.3711453744,0.2516891892,25,2,8,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3193832599,0.2685810811,25,1,8,Missed pass,yes,,Sam Winsbury,14
+19,10,1st half,Them,Hammersmith,Sam Winsbury,14,,,24,,6,Them,,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.6398678414,0.4391891892,24,6,6,Them,yes,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.4559471366,0.2584459459,24,5,6,Them,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.4196035242,0.2820945946,24,4,6,Them,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2533039648,0.5574324324,24,3,6,Them,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.313876652,0.7652027027,24,2,6,Them,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2136563877,0.7905405405,24,1,6,Them,yes,,Isaiah Fraser,2
+18,32,1st half,Missed pass,Hammersmith,,,0.5176211454,0.2415540541,23,,2,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.3953744493,0.2787162162,23,2,2,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3337004405,0.3108108108,23,1,2,Missed pass,yes,,Sam Piklington,9
+17,47,1st half,Missed pass,Hammersmith,,,0.9140969163,0.2043918919,22,,5,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2466960352,0.2483108108,22,5,5,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.3931718062,0.222972973,22,4,5,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2995594714,0.3631756757,22,3,5,Missed pass,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.2257709251,0.3277027027,22,2,5,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2213656388,0.4797297297,22,1,5,Missed pass,yes,,Charles Frimpong,12
+15,56,1st half,Shot,Hammersmith,Ruaridh Kay,4,0.6707048458,0.2956081081,21,,3,Shot,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.6057268722,0.4273648649,21,3,3,Shot,yes,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.6883259912,0.5692567568,21,2,3,Shot,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5649779736,0.3040540541,21,1,3,Shot,yes,,Azer Sedrak,11
+15,34,1st half,Them,Hammersmith,Sam Winsbury,14,,,20,,4,Them,,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4438325991,0.2820945946,20,4,4,Them,yes,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.4162995595,0.25,20,3,4,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.4713656388,0.4476351351,20,2,4,Them,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,James Tullet,6,0.4052863436,0.6891891892,20,1,4,Them,yes,,Sam Winsbury,14
+14,12,1st half,Stoppage,Hammersmith,,,,,19,,7,Stoppage,,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3898678414,0.2787162162,19,7,7,Stoppage,yes,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2731277533,0.4949324324,19,6,7,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3535242291,0.6621621622,19,5,7,Stoppage,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,James Tullet,6,0.422907489,0.660472973,19,4,7,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4008810573,0.6097972973,19,3,7,Stoppage,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4691629956,0.3783783784,19,2,7,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.4008810573,0.3597972973,19,1,7,Stoppage,yes,,Dan Taylor,8
+13,31,1st half,Missed pass,Hammersmith,,,0.4900881057,0.2280405405,18,,1,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.09581497797,0.3885135135,18,1,1,Missed pass,no,,,
+12,45,1st half,Missed pass,Hammersmith,,,,,17,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.6431718062,0.3952702703,17,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3810572687,0.3226351351,17,2,3,Missed pass,yes,,Sam Piklington,9
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2698237885,0.5827702703,17,1,3,Missed pass,yes,,Ruaridh Kay,4
+12,22,1st half,Them,Hammersmith,Sam Winsbury,14,,,16,,1,Them,,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.6101321586,0.5760135135,16,1,1,Them,yes,,,
+12,11,1st half,Missed pass,Hammersmith,,,0.7224669604,0.6739864865,15,,2,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.7433920705,0.3209459459,15,2,2,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.6244493392,0.402027027,15,1,2,Missed pass,yes,,Sam Winsbury,14
+11,27,1st half,Them,Hammersmith,Azer Sedrak,11,,,14,,8,Them,,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.6629955947,0.7415540541,14,8,8,Them,yes,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.5616740088,0.8158783784,14,7,8,Them,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.627753304,0.7635135135,14,6,8,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4350220264,0.8074324324,14,5,8,Them,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.4647577093,0.6199324324,14,4,8,Them,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.5484581498,0.4746621622,14,3,8,Them,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3810572687,0.410472973,14,2,8,Them,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4140969163,0.8429054054,14,1,8,Them,yes,,Ruaridh Kay,4
+10,39,1st half,Stoppage,Hammersmith,,,,,13,,15,Stoppage,,,,
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.3711453744,0.7331081081,13,15,15,Stoppage,yes,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4405286344,0.8293918919,13,14,15,Stoppage,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.5605726872,0.8260135135,13,13,15,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.4074889868,0.8192567568,13,12,15,Stoppage,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2940528634,0.7719594595,13,11,15,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,James Tullet,6,0.3050660793,0.7871621622,13,10,15,Stoppage,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2709251101,0.8766891892,13,9,15,Stoppage,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2279735683,0.7415540541,13,8,15,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2808370044,0.8631756757,13,7,15,Stoppage,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.4295154185,0.8597972973,13,6,15,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.172907489,0.8648648649,13,5,15,Stoppage,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2015418502,0.7702702703,13,4,15,Stoppage,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3050660793,0.2432432432,13,3,15,Stoppage,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.1949339207,0.6503378378,13,2,15,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1266519824,0.4206081081,13,1,15,Stoppage,yes,,Kofi Gay,5
+9,19,1st half,Them,Hammersmith,Sam Winsbury,14,,,12,,3,Them,,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.4768722467,0.3108108108,12,3,3,Them,yes,,,
+,,1st half,Pass,Hammersmith,Sam Piklington,9,0.4515418502,0.5422297297,12,2,3,Them,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.3028634361,0.7297297297,12,1,3,Them,yes,,Sam Piklington,9
+9,5,1st half,Missed pass,Hammersmith,,,0.4008810573,0.7314189189,11,,2,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.1839207048,0.2871621622,11,2,2,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.2301762115,0.3429054054,11,1,2,Missed pass,yes,,Ruaridh Kay,4
+7,37,1st half,Stoppage,Hammersmith,,,,,10,,8,Stoppage,,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.6618942731,0.1368243243,10,8,8,Stoppage,yes,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.7511013216,0.1537162162,10,7,8,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.6453744493,0.2043918919,10,6,8,Stoppage,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.7081497797,0.1908783784,10,5,8,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.7698237885,0.3564189189,10,4,8,Stoppage,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.6519823789,0.3834459459,10,3,8,Stoppage,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.6707048458,0.6790540541,10,2,8,Stoppage,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.8028634361,0.8277027027,10,1,8,Stoppage,yes,,Dan Taylor,8
+6,34,1st half,Out of play,Hammersmith,,,,,9,,6,Out of play,,,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.8259911894,0.8243243243,9,6,6,Out of play,yes,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.7015418502,0.6773648649,9,5,6,Out of play,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3612334802,0.3074324324,9,4,6,Out of play,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3028634361,0.347972973,9,3,6,Out of play,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2323788546,0.3158783784,9,2,6,Out of play,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1354625551,0.5067567568,9,1,6,Out of play,yes,,Ruaridh Kay,4
+6,4,1st half,Missed pass,Hammersmith,,,0.3645374449,0.277027027,8,,4,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.3160792952,0.8378378378,8,4,4,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.1806167401,0.777027027,8,3,4,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.1552863436,0.8817567568,8,2,4,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.0859030837,0.7567567568,8,1,4,Missed pass,yes,,Isaiah Fraser,2
+5,41,1st half,Missed pass,Hammersmith,,,0.8821585903,0.6807432432,7,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.7665198238,0.8361486486,7,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.8039647577,0.847972973,7,2,3,Missed pass,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.8105726872,0.7432432432,7,1,3,Missed pass,yes,,Isaiah Fraser,2
+5,11,1st half,Missed pass,Hammersmith,,,0.7555066079,0.7297297297,6,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.563876652,0.8665540541,6,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2775330396,0.7601351351,6,2,3,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1662995595,0.4847972973,6,1,3,Missed pass,yes,,Isaiah Fraser,2
+3,18,1st half,Shot,Hammersmith,Ruaridh Kay,4,0.6299559471,0.347972973,5,,7,Shot,,,,
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.6607929515,0.4358108108,5,7,7,Shot,yes,,,
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.6883259912,0.6942567568,5,6,7,Shot,yes,,Charle Joyce,7
+,,1st half,Pass,Hammersmith,James Tullet,6,0.468061674,0.8158783784,5,5,7,Shot,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.5286343612,0.8766891892,5,4,7,Shot,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3920704846,0.8496621622,5,3,7,Shot,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2929515419,0.7331081081,5,2,7,Shot,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Charle Joyce,7,0.4284140969,0.6993243243,5,1,7,Shot,yes,,Kofi Gay,5
+2,23,1st half,Missed pass,Hammersmith,,,0.8975770925,0.6807432432,4,,9,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,James Tullet,6,0.531938326,0.7314189189,4,9,9,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.3843612335,0.8682432432,4,8,9,Missed pass,yes,,James Tullet,6
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.4504405286,0.5878378378,4,7,9,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.5220264317,0.2060810811,4,6,9,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.6376651982,0.1672297297,4,5,9,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3865638767,0.4459459459,4,4,9,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Azer Sedrak,11,0.3854625551,0.777027027,4,3,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,James Tullet,6,0.231277533,0.6722972973,4,2,9,Missed pass,yes,,Azer Sedrak,11
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.1453744493,0.5540540541,4,1,9,Missed pass,yes,,James Tullet,6
+1,24,1st half,Missed pass,Hammersmith,,,,,3,,5,Missed pass,,out,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.5936123348,0.2381756757,3,5,5,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.6839207048,0.3327702703,3,4,5,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.550660793,0.3766891892,3,3,5,Missed pass,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.622246696,0.7043918919,3,2,5,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,James Tullet,6,0.6784140969,0.6165540541,3,1,5,Missed pass,yes,,Isaiah Fraser,2
+1,6,1st half,Missed pass,Hammersmith,,,,,2,,9,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.8094713656,0.2162162162,2,9,9,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.6189427313,0.1689189189,2,8,9,Missed pass,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Sam Winsbury,14,0.6200440529,0.2516891892,2,7,9,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.3414096916,0.2415540541,2,6,9,Missed pass,yes,,Sam Winsbury,14
+,,1st half,Pass,Hammersmith,Dan Taylor,8,0.3083700441,0.4662162162,2,5,9,Missed pass,yes,,Ruaridh Kay,4
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.25,0.6064189189,2,4,9,Missed pass,yes,,Dan Taylor,8
+,,1st half,Pass,Hammersmith,Isaiah Fraser,2,0.2257709251,0.7246621622,2,3,9,Missed pass,yes,,Kofi Gay,5
+,,1st half,Pass,Hammersmith,Kofi Gay,5,0.2731277533,0.4425675676,2,2,9,Missed pass,yes,,Isaiah Fraser,2
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2764317181,0.2787162162,2,1,9,Missed pass,yes,,Kofi Gay,5
+0,38,1st half,Missed pass,Hammersmith,,,0.2566079295,0.2128378378,1,,3,Missed pass,,intercepted,,
+,,1st half,Pass,Hammersmith,Charles Frimpong,12,0.327092511,0.125,1,3,3,Missed pass,no,,,
+,,1st half,Pass,Hammersmith,Ruaridh Kay,4,0.2169603524,0.2246621622,1,2,3,Missed pass,yes,,Charles Frimpong,12
+,,1st half,Pass,Hammersmith,Kyle Clark,1,0.09581497797,0.5709459459,1,1,3,Missed pass,yes,,Ruaridh Kay,4

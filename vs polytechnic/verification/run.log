@@ -1,0 +1,106 @@
+events : Hammersmith_Fc_vs_Polytechnic_2026-11-28.csv
+passing: Hammersmith_vs_Polytechnic_2026-11-28_passing - Hammersmith_vs_Polytechnic_2026-11-28_passing.csv
+report : Hammersmith_FC_vs_Polytechnic_Match_Report.pdf
+534 event rows, 538 passing rows
+PDF pages: 25 | text lines: 1959
+teams in event log   : ['Hammersmith Fc'] | periods: ['1st half', '2nd half']
+event types          : {'Possession': 368, 'Duel': 76, 'Interception': 42, 'Clearance': 10, 'Foul': 9, 'Shot': 8, 'Goal': 5, 'Save': 4, 'Substitution': 4, 'Offside': 3, 'Block': 3, 'Corner': 2}
+     player_name jersey_number
+      Kyle Clark             1
+    Isiah Fraser             2
+    Tom McGivern             3
+     Ruaridh Kay             4
+        Kofi Gay             5
+    James Tullet             6
+   Charlie Joyce             7
+      Dan Taylor             8
+  Sam Pilkington             9
+     Azer Sedrak            11
+Charles Frimpong            12
+       Oli Burke            13
+    Sam Winsbury            14
+     Oscar Quaye            15
+OK: one jersey per player and none shared (names already mapped onto the event-log names by clean_data.py)
+mean x of Hammersmith shots  1st half 0.72 (right goal)  2nd half 0.21 (left goal)  -> consistent with 1st half left-to-right
+match_minute match_second   period    player_name   assist_name goal_type
+          15           56 1st half  Charlie Joyce               open_play
+          53           30 2nd half   Sam Winsbury               open_play
+          61           15 2nd half Sam Pilkington Charlie Joyce open_play
+          81           52 2nd half   Sam Winsbury  Isiah Fraser open_play
+          83           50 2nd half Sam Pilkington     Oli Burke open_play
+           n  on  goal  saved  wide  blocked
+Total     13   8     5      3     3        1
+1st half   7   4     1      3     3        0
+2nd half   6   4     4      0     0        1
+shots listed: 13
+zone      Low  Mid
+period            
+1st half   11    9
+2nd half   20    2
+                  appearance  minutes
+Kyle                 Started       94
+Isiah                Started       94
+Tom                Subbed on       48
+Ruaridh              Started       94
+Kofi G   Started, subbed off       82
+James                Started       94
+Charlie              Started       94
+Dan      Started, subbed off       82
+Sam                  Started       94
+Azer       Started, off & on       75
+Charles  Started, subbed off       46
+Oli                Subbed on       32
+Sam W                Started       94
+Oscar Q            Subbed on       12
+Hammersmith possession seconds / seconds in play: total (1798, 3075)  1st (1023, 1602)  2nd (775, 1473)
+431 passes, 107 chains; integrity checks passed (chain_length = pass rows, only the last pass can be missed, receiver = next passer)
+chain-ending shots matched to the event log: 9 of 9 | event shots without a passing chain: 4
+  DISCREPANCY [Key passes] Assist in the cover goal list matches the passing log: report=['Azer', 'Charlie', 'Isiah', 'Oli']  csv=['Charlie', 'Isiah', 'Oli']
+   sample map titles: ['Sam W 27:57 - off target - pitch_x 0.7285, pitch_y 0.3200', 'Ruaridh 3:17 - off target - pitch_x 0.6687, pitch_y 0.3294'] | expected: ['Sam 45:48 - on target - pitch_x 0.8267, pitch_y 0.4282', 'Sam W 27:57 - off target - pitch_x 0.7285, pitch_y 0.3200']
+   sample map titles: ['James 54:38 - result not recorded - pitch_x 0.2214, pitch_y 0.3193', 'Charlie 90:46 - blocked - pitch_x 0.2117, pitch_y 0.4094'] | expected: ['Charlie 90:46 - blocked - pitch_x 0.2117, pitch_y 0.4094', 'Sam 83:50 - goal - pitch_x 0.3543, pitch_y 0.4847']
+  DISCREPANCY [Maps: fouls and offsides] 2nd half foul / offside markers: only on map [] | only in CSV ['Sam W 86:26 - foul committed - pitch_x nan, pitch_y nan']
+  DISCREPANCY [Maps: fouls and offsides] 2nd half heading: report="('2', '5', '&#8592;')"  csv="('2', '6', '&#8592;')"
+captured 16 charts: chart_chain_enders.png, chart_chain_length_outcomes.png, chart_chain_timeline.png, chart_chains_per_period.png, chart_chances.png, chart_completion_by_third.png, chart_completion_per_period.png, chart_duels_won.png, chart_interceptions.png, chart_missed_reasons_per_period.png, chart_pass_matrix.png, chart_passes_per_period.png, chart_player_passes.png, chart_possession.png, chart_shot_accumulation.png, chart_shots.png
+31 contents entries read from page 2
+                                      checks  matched  discrepancies
+category                                                            
+Cover / goals                              7        7              0
+Shots & goals                             25       25              0
+Corners / offsides / fouls / cards        20       20              0
+Interceptions                              4        4              0
+Duels                                      4        4              0
+Clearances / blocks / saves               12       12              0
+Substitutions & minutes                    4        4              0
+Possession                                 5        5              0
+Passing: overview                         15       15              0
+Passing: chains                           10       10              0
+Passing: chain length table                8        8              0
+Passing: longest chains                    8        8              0
+Passing: where chains started              3        3              0
+Windows (15-minute periods)               23       23              0
+Player stats table                        16       16              0
+Passing by player table                   29       29              0
+Chain enders                              14       14              0
+Key passes                                28       27              1
+Passing combinations                       3        3              0
+Goalkeeper distribution                    5        5              0
+Maps: shots                                7        7              0
+Maps: interceptions                        6        6              0
+Maps: duels                                4        4              0
+Maps: fouls and offsides                   4        2              2
+Maps: passing zones                        4        4              0
+Maps: key passes                           2        2              0
+Maps: missed passes                        4        4              0
+Maps: chain starts                         4        4              0
+Maps: pass heat map and pass network       8        8              0
+Maps: longest chains                       4        4              0
+Maps: player pass maps                    15       15              0
+Charts                                    56       56              0
+Contents page                             31       31              0
+TOTAL                                    392      389              3
+392 comparisons, 389 identical, 3 discrepancies  (every check is listed in verification/verification_results.csv)
+                     category                                               item                               report                          csv     ok
+234                Key passes  Assist in the cover goal list matches the pass...  ['Azer', 'Charlie', 'Isiah', 'Oli']  ['Charlie', 'Isiah', 'Oli']  False
+262  Maps: fouls and offsides                    2nd half foul / offside markers                            7 markers                   8 expected  False
+263  Maps: fouls and offsides                                   2nd half heading                ('2', '5', '&#8592;')        ('2', '6', '&#8592;')  False
+RESULT: no discrepancies between the PDF report and the CSV files.

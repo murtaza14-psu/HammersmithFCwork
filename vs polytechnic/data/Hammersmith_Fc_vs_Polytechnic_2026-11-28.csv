@@ -169,8 +169,8 @@ match_minute,match_second,period,event_type,team_name,player_name,jersey_number,
 62,57,2nd half,Duel,Hammersmith Fc,Kofi Gay,5,,,,won,grounded,,0.8374233128834356,0.27294117647058824,,,
 62,54,2nd half,Interception,Hammersmith Fc,Isiah Fraser,2,,,,,,,0.8098159509202454,0.3458823529411765,,,
 62,45,2nd half,Interception,Hammersmith Fc,Tom McGivern,3,,,,,,,0.808282208588957,0.7270588235294118,,,
-62,42,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Polytechnic
 62,45,2nd half,Substitution,Hammersmith Fc,Azer Sedrak,11,,Oli Burke,,,,,,,,,
+62,42,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Polytechnic
 61,15,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
 61,15,2nd half,Goal,Hammersmith Fc,Sam Pilkington,9,Charlie Joyce,,open_play,,,,0.24846625766871167,0.5270588235294118,,,
 61,5,2nd half,Duel,Hammersmith Fc,Azer Sedrak,11,,,,won,grounded,,0.09662576687116564,0.2,,,
@@ -201,6 +201,7 @@ match_minute,match_second,period,event_type,team_name,player_name,jersey_number,
 54,51,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Out of play
 54,51,2nd half,Duel,Hammersmith Fc,Ruaridh Kay,4,,,,won,aerial,,0.6656441717791411,0.5905882352941176,,,
 54,41,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Polytechnic
+54,38,2nd half,Shot,Hammersmith Fc,James Tullet,6,,,,,,,0.2213656388,0.3192567568,,,
 54,35,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc
 54,32,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Polytechnic
 54,22,2nd half,Possession,Hammersmith Fc,,,,,,,,,,,,,Hammersmith Fc

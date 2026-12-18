@@ -1,0 +1,2347 @@
+{
+ "total": {
+  "attempted": 431,
+  "completed": 365,
+  "missed": 66,
+  "completion_pct": 85,
+  "missed_intercepted": 51,
+  "missed_out": 15,
+  "chains": 107,
+  "chains_by_outcome": {
+   "Shot": 5,
+   "Goal": 4,
+   "Them": 22,
+   "Missed pass": 66,
+   "Out of play": 3,
+   "Stoppage": 7
+  },
+  "chains_to_shot": 9,
+  "avg_completed_per_chain": 3.4,
+  "avg_completed_to_shot": 4.1,
+  "longest_chain": 16,
+  "longest_chain_time": "48:04",
+  "chains_3plus": 52,
+  "chains_5plus": 28,
+  "chains_10plus": 3,
+  "key_passes": 9,
+  "assists": 4,
+  "opp_half_completed": 106,
+  "own_half_completed": 259,
+  "opp_half_attempted": 135,
+  "opp_half_missed": 29,
+  "thirds": {
+   "Own third": {
+    "attempted": 160,
+    "completed": 141,
+    "missed": 19
+   },
+   "Middle third": {
+    "attempted": 221,
+    "completed": 187,
+    "missed": 34
+   },
+   "Attacking third": {
+    "attempted": 50,
+    "completed": 37,
+    "missed": 13
+   }
+  },
+  "chains_ended_by_missed": 66,
+  "first_pass_missed": 12,
+  "completed_chains_without_miss": 41,
+  "chains_with_3plus_completed": 52
+ },
+ "by_half": {
+  "1st half": {
+   "attempted": 252,
+   "completed": 219,
+   "missed": 33,
+   "completion_pct": 87,
+   "missed_intercepted": 26,
+   "missed_out": 7,
+   "chains": 57,
+   "chains_by_outcome": {
+    "Shot": 3,
+    "Goal": 0,
+    "Them": 14,
+    "Missed pass": 33,
+    "Out of play": 2,
+    "Stoppage": 5
+   },
+   "chains_to_shot": 3,
+   "avg_completed_per_chain": 3.8,
+   "avg_completed_to_shot": 3.7,
+   "longest_chain": 15,
+   "longest_chain_time": "10:39",
+   "chains_3plus": 33,
+   "chains_5plus": 18,
+   "chains_10plus": 1,
+   "key_passes": 3,
+   "assists": 0,
+   "opp_half_completed": 68,
+   "own_half_completed": 151,
+   "opp_half_attempted": 83,
+   "opp_half_missed": 15,
+   "thirds": {
+    "Own third": {
+     "attempted": 92,
+     "completed": 83,
+     "missed": 9
+    },
+    "Middle third": {
+     "attempted": 128,
+     "completed": 113,
+     "missed": 15
+    },
+    "Attacking third": {
+     "attempted": 32,
+     "completed": 23,
+     "missed": 9
+    }
+   },
+   "chains_ended_by_missed": 33,
+   "first_pass_missed": 3,
+   "completed_chains_without_miss": 24,
+   "chains_with_3plus_completed": 33
+  },
+  "2nd half": {
+   "attempted": 179,
+   "completed": 146,
+   "missed": 33,
+   "completion_pct": 82,
+   "missed_intercepted": 25,
+   "missed_out": 8,
+   "chains": 50,
+   "chains_by_outcome": {
+    "Shot": 2,
+    "Goal": 4,
+    "Them": 8,
+    "Missed pass": 33,
+    "Out of play": 1,
+    "Stoppage": 2
+   },
+   "chains_to_shot": 6,
+   "avg_completed_per_chain": 2.9,
+   "avg_completed_to_shot": 4.3,
+   "longest_chain": 16,
+   "longest_chain_time": "48:04",
+   "chains_3plus": 19,
+   "chains_5plus": 10,
+   "chains_10plus": 2,
+   "key_passes": 6,
+   "assists": 4,
+   "opp_half_completed": 38,
+   "own_half_completed": 108,
+   "opp_half_attempted": 52,
+   "opp_half_missed": 14,
+   "thirds": {
+    "Own third": {
+     "attempted": 68,
+     "completed": 58,
+     "missed": 10
+    },
+    "Middle third": {
+     "attempted": 93,
+     "completed": 74,
+     "missed": 19
+    },
+    "Attacking third": {
+     "attempted": 18,
+     "completed": 14,
+     "missed": 4
+    }
+   },
+   "chains_ended_by_missed": 33,
+   "first_pass_missed": 9,
+   "completed_chains_without_miss": 17,
+   "chains_with_3plus_completed": 19
+  }
+ },
+ "by_period": {
+  "1-15": {
+   "attempted": 99,
+   "completed": 88,
+   "missed": 11,
+   "completion_pct": 89,
+   "missed_intercepted": 9,
+   "missed_out": 2,
+   "chains": 19,
+   "chains_by_outcome": {
+    "Shot": 1,
+    "Goal": 0,
+    "Them": 3,
+    "Missed pass": 11,
+    "Out of play": 1,
+    "Stoppage": 3
+   },
+   "chains_to_shot": 1,
+   "avg_completed_per_chain": 4.6,
+   "avg_completed_to_shot": 7.0,
+   "longest_chain": 15,
+   "longest_chain_time": "10:39",
+   "chains_3plus": 11,
+   "chains_5plus": 8,
+   "chains_10plus": 1,
+   "key_passes": 1,
+   "assists": 0,
+   "opp_half_completed": 30,
+   "own_half_completed": 58,
+   "opp_half_attempted": 37,
+   "opp_half_missed": 7,
+   "thirds": {
+    "Own third": {
+     "attempted": 36,
+     "completed": 32,
+     "missed": 4
+    },
+    "Middle third": {
+     "attempted": 48,
+     "completed": 44,
+     "missed": 4
+    },
+    "Attacking third": {
+     "attempted": 15,
+     "completed": 12,
+     "missed": 3
+    }
+   },
+   "chains_ended_by_missed": 11,
+   "first_pass_missed": 1,
+   "completed_chains_without_miss": 8,
+   "chains_with_3plus_completed": 11
+  },
+  "16-30": {
+   "attempted": 79,
+   "completed": 68,
+   "missed": 11,
+   "completion_pct": 86,
+   "missed_intercepted": 7,
+   "missed_out": 4,
+   "chains": 19,
+   "chains_by_outcome": {
+    "Shot": 1,
+    "Goal": 0,
+    "Them": 6,
+    "Missed pass": 11,
+    "Out of play": 1,
+    "Stoppage": 0
+   },
+   "chains_to_shot": 1,
+   "avg_completed_per_chain": 3.6,
+   "avg_completed_to_shot": 3.0,
+   "longest_chain": 8,
+   "longest_chain_time": "23:15",
+   "chains_3plus": 12,
+   "chains_5plus": 5,
+   "chains_10plus": 0,
+   "key_passes": 1,
+   "assists": 0,
+   "opp_half_completed": 18,
+   "own_half_completed": 50,
+   "opp_half_attempted": 22,
+   "opp_half_missed": 4,
+   "thirds": {
+    "Own third": {
+     "attempted": 31,
+     "completed": 29,
+     "missed": 2
+    },
+    "Middle third": {
+     "attempted": 35,
+     "completed": 30,
+     "missed": 5
+    },
+    "Attacking third": {
+     "attempted": 13,
+     "completed": 9,
+     "missed": 4
+    }
+   },
+   "chains_ended_by_missed": 11,
+   "first_pass_missed": 0,
+   "completed_chains_without_miss": 8,
+   "chains_with_3plus_completed": 12
+  },
+  "31-45+": {
+   "attempted": 74,
+   "completed": 63,
+   "missed": 11,
+   "completion_pct": 85,
+   "missed_intercepted": 10,
+   "missed_out": 1,
+   "chains": 19,
+   "chains_by_outcome": {
+    "Shot": 1,
+    "Goal": 0,
+    "Them": 5,
+    "Missed pass": 11,
+    "Out of play": 0,
+    "Stoppage": 2
+   },
+   "chains_to_shot": 1,
+   "avg_completed_per_chain": 3.3,
+   "avg_completed_to_shot": 1.0,
+   "longest_chain": 9,
+   "longest_chain_time": "39:50",
+   "chains_3plus": 10,
+   "chains_5plus": 5,
+   "chains_10plus": 0,
+   "key_passes": 1,
+   "assists": 0,
+   "opp_half_completed": 20,
+   "own_half_completed": 43,
+   "opp_half_attempted": 24,
+   "opp_half_missed": 4,
+   "thirds": {
+    "Own third": {
+     "attempted": 25,
+     "completed": 22,
+     "missed": 3
+    },
+    "Middle third": {
+     "attempted": 45,
+     "completed": 39,
+     "missed": 6
+    },
+    "Attacking third": {
+     "attempted": 4,
+     "completed": 2,
+     "missed": 2
+    }
+   },
+   "chains_ended_by_missed": 11,
+   "first_pass_missed": 2,
+   "completed_chains_without_miss": 8,
+   "chains_with_3plus_completed": 10
+  },
+  "45-60": {
+   "attempted": 66,
+   "completed": 55,
+   "missed": 11,
+   "completion_pct": 83,
+   "missed_intercepted": 7,
+   "missed_out": 4,
+   "chains": 16,
+   "chains_by_outcome": {
+    "Shot": 1,
+    "Goal": 1,
+    "Them": 2,
+    "Missed pass": 11,
+    "Out of play": 1,
+    "Stoppage": 0
+   },
+   "chains_to_shot": 2,
+   "avg_completed_per_chain": 3.4,
+   "avg_completed_to_shot": 2.0,
+   "longest_chain": 16,
+   "longest_chain_time": "48:04",
+   "chains_3plus": 8,
+   "chains_5plus": 3,
+   "chains_10plus": 1,
+   "key_passes": 2,
+   "assists": 1,
+   "opp_half_completed": 26,
+   "own_half_completed": 29,
+   "opp_half_attempted": 33,
+   "opp_half_missed": 7,
+   "thirds": {
+    "Own third": {
+     "attempted": 15,
+     "completed": 14,
+     "missed": 1
+    },
+    "Middle third": {
+     "attempted": 39,
+     "completed": 30,
+     "missed": 9
+    },
+    "Attacking third": {
+     "attempted": 12,
+     "completed": 11,
+     "missed": 1
+    }
+   },
+   "chains_ended_by_missed": 11,
+   "first_pass_missed": 1,
+   "completed_chains_without_miss": 5,
+   "chains_with_3plus_completed": 8
+  },
+  "61-75": {
+   "attempted": 53,
+   "completed": 41,
+   "missed": 12,
+   "completion_pct": 77,
+   "missed_intercepted": 12,
+   "missed_out": 0,
+   "chains": 17,
+   "chains_by_outcome": {
+    "Shot": 0,
+    "Goal": 1,
+    "Them": 3,
+    "Missed pass": 12,
+    "Out of play": 0,
+    "Stoppage": 1
+   },
+   "chains_to_shot": 1,
+   "avg_completed_per_chain": 2.4,
+   "avg_completed_to_shot": 2.0,
+   "longest_chain": 11,
+   "longest_chain_time": "74:01",
+   "chains_3plus": 5,
+   "chains_5plus": 3,
+   "chains_10plus": 1,
+   "key_passes": 1,
+   "assists": 1,
+   "opp_half_completed": 7,
+   "own_half_completed": 34,
+   "opp_half_attempted": 12,
+   "opp_half_missed": 5,
+   "thirds": {
+    "Own third": {
+     "attempted": 21,
+     "completed": 16,
+     "missed": 5
+    },
+    "Middle third": {
+     "attempted": 27,
+     "completed": 23,
+     "missed": 4
+    },
+    "Attacking third": {
+     "attempted": 5,
+     "completed": 2,
+     "missed": 3
+    }
+   },
+   "chains_ended_by_missed": 12,
+   "first_pass_missed": 4,
+   "completed_chains_without_miss": 5,
+   "chains_with_3plus_completed": 5
+  },
+  "76-94+": {
+   "attempted": 60,
+   "completed": 50,
+   "missed": 10,
+   "completion_pct": 83,
+   "missed_intercepted": 6,
+   "missed_out": 4,
+   "chains": 17,
+   "chains_by_outcome": {
+    "Shot": 1,
+    "Goal": 2,
+    "Them": 3,
+    "Missed pass": 10,
+    "Out of play": 0,
+    "Stoppage": 1
+   },
+   "chains_to_shot": 3,
+   "avg_completed_per_chain": 2.9,
+   "avg_completed_to_shot": 6.7,
+   "longest_chain": 9,
+   "longest_chain_time": "81:51",
+   "chains_3plus": 6,
+   "chains_5plus": 4,
+   "chains_10plus": 0,
+   "key_passes": 3,
+   "assists": 2,
+   "opp_half_completed": 5,
+   "own_half_completed": 45,
+   "opp_half_attempted": 7,
+   "opp_half_missed": 2,
+   "thirds": {
+    "Own third": {
+     "attempted": 32,
+     "completed": 28,
+     "missed": 4
+    },
+    "Middle third": {
+     "attempted": 27,
+     "completed": 21,
+     "missed": 6
+    },
+    "Attacking third": {
+     "attempted": 1,
+     "completed": 1,
+     "missed": 0
+    }
+   },
+   "chains_ended_by_missed": 10,
+   "first_pass_missed": 4,
+   "completed_chains_without_miss": 7,
+   "chains_with_3plus_completed": 6
+  }
+ },
+ "shot_chain_matching": {
+  "shot_chains": 9,
+  "matched_to_event_log": 9,
+  "chain_shots_not_in_event_log": [],
+  "event_log_shots": 13,
+  "event_shots_without_chain": [
+   "1st half 27:57 Sam W (off_target)",
+   "1st half 25:52 Sam (on_target)",
+   "1st half 15:56 Charlie (Goal)",
+   "1st half 14:54 Sam W (off_target)"
+  ]
+ },
+ "length_buckets": [
+  {
+   "bucket": "0",
+   "chains": 12,
+   "Shot": 0,
+   "Goal": 0,
+   "Them": 0,
+   "Missed pass": 12,
+   "Out of play": 0,
+   "Stoppage": 0,
+   "to_shot": 0,
+   "1st half": 3,
+   "2nd half": 9
+  },
+  {
+   "bucket": "1",
+   "chains": 24,
+   "Shot": 2,
+   "Goal": 0,
+   "Them": 8,
+   "Missed pass": 14,
+   "Out of play": 0,
+   "Stoppage": 0,
+   "to_shot": 2,
+   "1st half": 10,
+   "2nd half": 14
+  },
+  {
+   "bucket": "2",
+   "chains": 19,
+   "Shot": 0,
+   "Goal": 2,
+   "Them": 2,
+   "Missed pass": 14,
+   "Out of play": 0,
+   "Stoppage": 1,
+   "to_shot": 2,
+   "1st half": 11,
+   "2nd half": 8
+  },
+  {
+   "bucket": "3-4",
+   "chains": 24,
+   "Shot": 1,
+   "Goal": 1,
+   "Them": 7,
+   "Missed pass": 13,
+   "Out of play": 1,
+   "Stoppage": 1,
+   "to_shot": 2,
+   "1st half": 15,
+   "2nd half": 9
+  },
+  {
+   "bucket": "5-6",
+   "chains": 9,
+   "Shot": 0,
+   "Goal": 0,
+   "Them": 2,
+   "Missed pass": 4,
+   "Out of play": 2,
+   "Stoppage": 1,
+   "to_shot": 0,
+   "1st half": 5,
+   "2nd half": 4
+  },
+  {
+   "bucket": "7-9",
+   "chains": 16,
+   "Shot": 2,
+   "Goal": 1,
+   "Them": 3,
+   "Missed pass": 7,
+   "Out of play": 0,
+   "Stoppage": 3,
+   "to_shot": 3,
+   "1st half": 12,
+   "2nd half": 4
+  },
+  {
+   "bucket": "10+",
+   "chains": 3,
+   "Shot": 0,
+   "Goal": 0,
+   "Them": 0,
+   "Missed pass": 2,
+   "Out of play": 0,
+   "Stoppage": 1,
+   "to_shot": 0,
+   "1st half": 1,
+   "2nd half": 2
+  }
+ ],
+ "longest_chains": [
+  {
+   "half": "2nd half",
+   "chain": 60,
+   "time": "48:04",
+   "passes": 16,
+   "outcome": "Missed pass",
+   "sequence": "8 > 14 > 9 > 8 > 2 > 5 > 4 > 6 > 5 > 6 > 4 > 8 > 6 > 14 > 8 > 14 > 4",
+   "ender": "Ruaridh"
+  },
+  {
+   "half": "1st half",
+   "chain": 13,
+   "time": "10:39",
+   "passes": 15,
+   "outcome": "Stoppage",
+   "sequence": "1 > 5 > 4 > 5 > 2 > 11 > 2 > 5 > 2 > 6 > 5 > 2 > 11 > 2 > 5",
+   "ender": ""
+  },
+  {
+   "half": "2nd half",
+   "chain": 88,
+   "time": "74:01",
+   "passes": 11,
+   "outcome": "Missed pass",
+   "sequence": "1 > 5 > 13 > 6 > 2 > 5 > 14 > 8 > 13 > 2 > 6 > 2",
+   "ender": "Isiah"
+  },
+  {
+   "half": "1st half",
+   "chain": 48,
+   "time": "39:50",
+   "passes": 9,
+   "outcome": "Stoppage",
+   "sequence": "9 > 6 > 2 > 8 > 9 > 2 > 4 > 12 > 8",
+   "ender": ""
+  },
+  {
+   "half": "2nd half",
+   "chain": 99,
+   "time": "81:51",
+   "passes": 9,
+   "outcome": "Goal",
+   "sequence": "15 > 6 > 15 > 11 > 6 > 15 > 2 > 15 > 2",
+   "ender": "Sam W"
+  },
+  {
+   "half": "2nd half",
+   "chain": 104,
+   "time": "90:49",
+   "passes": 9,
+   "outcome": "Shot",
+   "sequence": "1 > 15 > 6 > 15 > 13 > 6 > 14 > 11 > 9",
+   "ender": "Charlie"
+  },
+  {
+   "half": "1st half",
+   "chain": 2,
+   "time": "1:06",
+   "passes": 8,
+   "outcome": "Missed pass",
+   "sequence": "4 > 5 > 2 > 5 > 8 > 4 > 14 > 12 > 14",
+   "ender": "Sam W"
+  },
+  {
+   "half": "1st half",
+   "chain": 4,
+   "time": "2:23",
+   "passes": 8,
+   "outcome": "Missed pass",
+   "sequence": "1 > 6 > 11 > 8 > 12 > 4 > 5 > 2 > 6",
+   "ender": "James"
+  }
+ ],
+ "players": [
+  {
+   "jersey": 1,
+   "label": "1",
+   "name": "Kyle",
+   "attempted": 26,
+   "completed": 24,
+   "missed": 2,
+   "completion_pct": 92,
+   "missed_intercepted": 2,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 16,
+     "completed": 16
+    },
+    "2nd half": {
+     "attempted": 10,
+     "completed": 8
+    }
+   },
+   "received": 7,
+   "received_by_half": {
+    "1st half": 4,
+    "2nd half": 3
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 0,
+   "opp_half_attempted": 0,
+   "chains_involved": 26,
+   "chains_started": 20,
+   "top_target": "Ruaridh (7)",
+   "top_targets": [
+    "Ruaridh 7",
+    "Kofi G 7",
+    "Isiah 4"
+   ],
+   "ended": {
+    "total": 3,
+    "Missed pass": 2,
+    "Them": 1,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 2,
+   "label": "2",
+   "name": "Isiah",
+   "attempted": 51,
+   "completed": 46,
+   "missed": 5,
+   "completion_pct": 90,
+   "missed_intercepted": 5,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 31,
+     "completed": 29
+    },
+    "2nd half": {
+     "attempted": 20,
+     "completed": 17
+    }
+   },
+   "received": 46,
+   "received_by_half": {
+    "1st half": 30,
+    "2nd half": 16
+   },
+   "key_passes": 1,
+   "assists": 1,
+   "opp_half_completed": 4,
+   "opp_half_attempted": 5,
+   "chains_involved": 38,
+   "chains_started": 6,
+   "top_target": "Azer (11)",
+   "top_targets": [
+    "Azer 11",
+    "Kofi G 8",
+    "Dan 6"
+   ],
+   "ended": {
+    "total": 6,
+    "Missed pass": 5,
+    "Them": 1,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 3,
+   "label": "3",
+   "name": "Tom",
+   "attempted": 6,
+   "completed": 4,
+   "missed": 2,
+   "completion_pct": 67,
+   "missed_intercepted": 1,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 0,
+     "completed": 0
+    },
+    "2nd half": {
+     "attempted": 6,
+     "completed": 4
+    }
+   },
+   "received": 5,
+   "received_by_half": {
+    "1st half": 0,
+    "2nd half": 5
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 1,
+   "opp_half_attempted": 1,
+   "chains_involved": 6,
+   "chains_started": 2,
+   "top_target": "Ruaridh (1)",
+   "top_targets": [
+    "Ruaridh 1",
+    "Sam 1",
+    "Azer 1"
+   ],
+   "ended": {
+    "total": 3,
+    "Missed pass": 2,
+    "Them": 1,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 4,
+   "label": "4",
+   "name": "Ruaridh",
+   "attempted": 52,
+   "completed": 35,
+   "missed": 17,
+   "completion_pct": 67,
+   "missed_intercepted": 10,
+   "missed_out": 7,
+   "halves": {
+    "1st half": {
+     "attempted": 37,
+     "completed": 26
+    },
+    "2nd half": {
+     "attempted": 15,
+     "completed": 9
+    }
+   },
+   "received": 43,
+   "received_by_half": {
+    "1st half": 31,
+    "2nd half": 12
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 5,
+   "opp_half_attempted": 10,
+   "chains_involved": 42,
+   "chains_started": 12,
+   "top_target": "Dan (8)",
+   "top_targets": [
+    "Dan 8",
+    "Charles 5",
+    "Sam 5"
+   ],
+   "ended": {
+    "total": 20,
+    "Missed pass": 17,
+    "Them": 1,
+    "Shot": 2,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 5,
+   "label": "5",
+   "name": "Kofi G",
+   "attempted": 44,
+   "completed": 42,
+   "missed": 2,
+   "completion_pct": 95,
+   "missed_intercepted": 1,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 28,
+     "completed": 28
+    },
+    "2nd half": {
+     "attempted": 16,
+     "completed": 14
+    }
+   },
+   "received": 28,
+   "received_by_half": {
+    "1st half": 20,
+    "2nd half": 8
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 2,
+   "opp_half_attempted": 2,
+   "chains_involved": 35,
+   "chains_started": 16,
+   "top_target": "Isiah (12)",
+   "top_targets": [
+    "Isiah 12",
+    "Ruaridh 8",
+    "Dan 4"
+   ],
+   "ended": {
+    "total": 2,
+    "Missed pass": 2,
+    "Them": 0,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 6,
+   "label": "6",
+   "name": "James",
+   "attempted": 48,
+   "completed": 42,
+   "missed": 6,
+   "completion_pct": 88,
+   "missed_intercepted": 5,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 24,
+     "completed": 22
+    },
+    "2nd half": {
+     "attempted": 24,
+     "completed": 20
+    }
+   },
+   "received": 38,
+   "received_by_half": {
+    "1st half": 19,
+    "2nd half": 19
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 11,
+   "opp_half_attempted": 13,
+   "chains_involved": 37,
+   "chains_started": 11,
+   "top_target": "Isiah (9)",
+   "top_targets": [
+    "Isiah 9",
+    "Azer 6",
+    "Dan 6"
+   ],
+   "ended": {
+    "total": 7,
+    "Missed pass": 6,
+    "Them": 0,
+    "Shot": 1,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 7,
+   "label": "7",
+   "name": "Charlie",
+   "attempted": 27,
+   "completed": 22,
+   "missed": 5,
+   "completion_pct": 81,
+   "missed_intercepted": 4,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 13,
+     "completed": 12
+    },
+    "2nd half": {
+     "attempted": 14,
+     "completed": 10
+    }
+   },
+   "received": 23,
+   "received_by_half": {
+    "1st half": 9,
+    "2nd half": 14
+   },
+   "key_passes": 3,
+   "assists": 1,
+   "opp_half_completed": 12,
+   "opp_half_attempted": 17,
+   "chains_involved": 24,
+   "chains_started": 6,
+   "top_target": "Sam (5)",
+   "top_targets": [
+    "Sam 5",
+    "Sam W 4",
+    "Azer 3"
+   ],
+   "ended": {
+    "total": 7,
+    "Missed pass": 5,
+    "Them": 1,
+    "Shot": 1,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 8,
+   "label": "8",
+   "name": "Dan",
+   "attempted": 52,
+   "completed": 48,
+   "missed": 4,
+   "completion_pct": 92,
+   "missed_intercepted": 3,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 39,
+     "completed": 36
+    },
+    "2nd half": {
+     "attempted": 13,
+     "completed": 12
+    }
+   },
+   "received": 43,
+   "received_by_half": {
+    "1st half": 31,
+    "2nd half": 12
+   },
+   "key_passes": 1,
+   "assists": 0,
+   "opp_half_completed": 18,
+   "opp_half_attempted": 19,
+   "chains_involved": 38,
+   "chains_started": 10,
+   "top_target": "Ruaridh (9)",
+   "top_targets": [
+    "Ruaridh 9",
+    "Sam W 6",
+    "Isiah 6"
+   ],
+   "ended": {
+    "total": 5,
+    "Missed pass": 4,
+    "Them": 1,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 9,
+   "label": "9",
+   "name": "Sam",
+   "attempted": 25,
+   "completed": 21,
+   "missed": 4,
+   "completion_pct": 84,
+   "missed_intercepted": 4,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 13,
+     "completed": 11
+    },
+    "2nd half": {
+     "attempted": 12,
+     "completed": 10
+    }
+   },
+   "received": 26,
+   "received_by_half": {
+    "1st half": 15,
+    "2nd half": 11
+   },
+   "key_passes": 2,
+   "assists": 0,
+   "opp_half_completed": 14,
+   "opp_half_attempted": 17,
+   "chains_involved": 23,
+   "chains_started": 6,
+   "top_target": "Charlie (4)",
+   "top_targets": [
+    "Charlie 4",
+    "James 4",
+    "Sam W 3"
+   ],
+   "ended": {
+    "total": 11,
+    "Missed pass": 4,
+    "Them": 4,
+    "Shot": 1,
+    "Goal": 2
+   }
+  },
+  {
+   "jersey": 11,
+   "label": "11",
+   "name": "Azer",
+   "attempted": 33,
+   "completed": 26,
+   "missed": 7,
+   "completion_pct": 79,
+   "missed_intercepted": 6,
+   "missed_out": 1,
+   "halves": {
+    "1st half": {
+     "attempted": 22,
+     "completed": 17
+    },
+    "2nd half": {
+     "attempted": 11,
+     "completed": 9
+    }
+   },
+   "received": 33,
+   "received_by_half": {
+    "1st half": 22,
+    "2nd half": 11
+   },
+   "key_passes": 1,
+   "assists": 1,
+   "opp_half_completed": 18,
+   "opp_half_attempted": 23,
+   "chains_involved": 28,
+   "chains_started": 5,
+   "top_target": "Dan (6)",
+   "top_targets": [
+    "Dan 6",
+    "Isiah 6",
+    "James 3"
+   ],
+   "ended": {
+    "total": 12,
+    "Missed pass": 7,
+    "Them": 5,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 12,
+   "label": "12",
+   "name": "Charles",
+   "attempted": 16,
+   "completed": 13,
+   "missed": 3,
+   "completion_pct": 81,
+   "missed_intercepted": 3,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 16,
+     "completed": 13
+    },
+    "2nd half": {
+     "attempted": 0,
+     "completed": 0
+    }
+   },
+   "received": 15,
+   "received_by_half": {
+    "1st half": 15,
+    "2nd half": 0
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 8,
+   "opp_half_attempted": 10,
+   "chains_involved": 14,
+   "chains_started": 1,
+   "top_target": "Ruaridh (5)",
+   "top_targets": [
+    "Ruaridh 5",
+    "Dan 4",
+    "Charlie 2"
+   ],
+   "ended": {
+    "total": 3,
+    "Missed pass": 3,
+    "Them": 0,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 13,
+   "label": "13",
+   "name": "Oli",
+   "attempted": 12,
+   "completed": 12,
+   "missed": 0,
+   "completion_pct": 100,
+   "missed_intercepted": 0,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 0,
+     "completed": 0
+    },
+    "2nd half": {
+     "attempted": 12,
+     "completed": 12
+    }
+   },
+   "received": 10,
+   "received_by_half": {
+    "1st half": 0,
+    "2nd half": 10
+   },
+   "key_passes": 1,
+   "assists": 1,
+   "opp_half_completed": 0,
+   "opp_half_attempted": 0,
+   "chains_involved": 9,
+   "chains_started": 2,
+   "top_target": "James (3)",
+   "top_targets": [
+    "James 3",
+    "Isiah 2",
+    "Oscar Q 2"
+   ],
+   "ended": {
+    "total": 0,
+    "Missed pass": 0,
+    "Them": 0,
+    "Shot": 0,
+    "Goal": 0
+   }
+  },
+  {
+   "jersey": 14,
+   "label": "14",
+   "name": "Sam W",
+   "attempted": 29,
+   "completed": 20,
+   "missed": 9,
+   "completion_pct": 69,
+   "missed_intercepted": 7,
+   "missed_out": 2,
+   "halves": {
+    "1st half": {
+     "attempted": 13,
+     "completed": 9
+    },
+    "2nd half": {
+     "attempted": 16,
+     "completed": 11
+    }
+   },
+   "received": 28,
+   "received_by_half": {
+    "1st half": 15,
+    "2nd half": 13
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 13,
+   "opp_half_attempted": 18,
+   "chains_involved": 25,
+   "chains_started": 9,
+   "top_target": "Charles (4)",
+   "top_targets": [
+    "Charles 4",
+    "Dan 4",
+    "Ruaridh 3"
+   ],
+   "ended": {
+    "total": 17,
+    "Missed pass": 9,
+    "Them": 6,
+    "Shot": 0,
+    "Goal": 2
+   }
+  },
+  {
+   "jersey": 15,
+   "label": "15",
+   "name": "Oscar Q",
+   "attempted": 10,
+   "completed": 10,
+   "missed": 0,
+   "completion_pct": 100,
+   "missed_intercepted": 0,
+   "missed_out": 0,
+   "halves": {
+    "1st half": {
+     "attempted": 0,
+     "completed": 0
+    },
+    "2nd half": {
+     "attempted": 10,
+     "completed": 10
+    }
+   },
+   "received": 9,
+   "received_by_half": {
+    "1st half": 0,
+    "2nd half": 9
+   },
+   "key_passes": 0,
+   "assists": 0,
+   "opp_half_completed": 0,
+   "opp_half_attempted": 0,
+   "chains_involved": 5,
+   "chains_started": 1,
+   "top_target": "James (3)",
+   "top_targets": [
+    "James 3",
+    "Isiah 3",
+    "Oli 2"
+   ],
+   "ended": {
+    "total": 0,
+    "Missed pass": 0,
+    "Them": 0,
+    "Shot": 0,
+    "Goal": 0
+   }
+  }
+ ],
+ "combinations": [
+  {
+   "from": "Kofi G",
+   "to": "Isiah",
+   "total": 12,
+   "1st half": 10,
+   "2nd half": 2
+  },
+  {
+   "from": "Isiah",
+   "to": "Azer",
+   "total": 11,
+   "1st half": 9,
+   "2nd half": 2
+  },
+  {
+   "from": "James",
+   "to": "Isiah",
+   "total": 9,
+   "1st half": 5,
+   "2nd half": 4
+  },
+  {
+   "from": "Dan",
+   "to": "Ruaridh",
+   "total": 9,
+   "1st half": 9,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "Ruaridh",
+   "total": 8,
+   "1st half": 5,
+   "2nd half": 3
+  },
+  {
+   "from": "Isiah",
+   "to": "Kofi G",
+   "total": 8,
+   "1st half": 5,
+   "2nd half": 3
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Dan",
+   "total": 8,
+   "1st half": 4,
+   "2nd half": 4
+  },
+  {
+   "from": "Kyle",
+   "to": "Ruaridh",
+   "total": 7,
+   "1st half": 4,
+   "2nd half": 3
+  },
+  {
+   "from": "Kyle",
+   "to": "Kofi G",
+   "total": 7,
+   "1st half": 5,
+   "2nd half": 2
+  },
+  {
+   "from": "James",
+   "to": "Dan",
+   "total": 6,
+   "1st half": 5,
+   "2nd half": 1
+  },
+  {
+   "from": "Isiah",
+   "to": "Dan",
+   "total": 6,
+   "1st half": 5,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Isiah",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Isiah",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Dan",
+   "total": 6,
+   "1st half": 6,
+   "2nd half": 0
+  },
+  {
+   "from": "James",
+   "to": "Azer",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Dan",
+   "to": "Sam W",
+   "total": 6,
+   "1st half": 4,
+   "2nd half": 2
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Charles",
+   "total": 5,
+   "1st half": 5,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Ruaridh",
+   "total": 5,
+   "1st half": 5,
+   "2nd half": 0
+  },
+  {
+   "from": "Charlie",
+   "to": "Sam",
+   "total": 5,
+   "1st half": 2,
+   "2nd half": 3
+  },
+  {
+   "from": "Isiah",
+   "to": "James",
+   "total": 5,
+   "1st half": 4,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "James",
+   "total": 5,
+   "1st half": 3,
+   "2nd half": 2
+  },
+  {
+   "from": "Dan",
+   "to": "Kofi G",
+   "total": 5,
+   "1st half": 4,
+   "2nd half": 1
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Sam",
+   "total": 5,
+   "1st half": 4,
+   "2nd half": 1
+  },
+  {
+   "from": "James",
+   "to": "Sam W",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Kofi G",
+   "to": "Dan",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Kofi G",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Sam",
+   "to": "Charlie",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Sam W",
+   "to": "Dan",
+   "total": 4,
+   "1st half": 1,
+   "2nd half": 3
+  },
+  {
+   "from": "Sam W",
+   "to": "Charles",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Sam",
+   "to": "James",
+   "total": 4,
+   "1st half": 1,
+   "2nd half": 3
+  },
+  {
+   "from": "Kyle",
+   "to": "Isiah",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "James",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Azer",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Charlie",
+   "to": "Sam W",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Isiah",
+   "to": "Ruaridh",
+   "total": 4,
+   "1st half": 3,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Charlie",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Charles",
+   "to": "Dan",
+   "total": 4,
+   "1st half": 4,
+   "2nd half": 0
+  },
+  {
+   "from": "Isiah",
+   "to": "Kyle",
+   "total": 4,
+   "1st half": 2,
+   "2nd half": 2
+  },
+  {
+   "from": "Kyle",
+   "to": "James",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "James",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "James",
+   "to": "Sam",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Isiah",
+   "to": "Charlie",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Dan",
+   "to": "Sam",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "James",
+   "to": "Oscar Q",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "James",
+   "to": "Kofi G",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Charlie",
+   "to": "Azer",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Sam",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Charlie",
+   "total": 3,
+   "1st half": 1,
+   "2nd half": 2
+  },
+  {
+   "from": "Sam W",
+   "to": "James",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam W",
+   "to": "Ruaridh",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Oscar Q",
+   "to": "James",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Kofi G",
+   "to": "Azer",
+   "total": 3,
+   "1st half": 3,
+   "2nd half": 0
+  },
+  {
+   "from": "Oli",
+   "to": "James",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Oscar Q",
+   "to": "Isiah",
+   "total": 3,
+   "1st half": 0,
+   "2nd half": 3
+  },
+  {
+   "from": "Ruaridh",
+   "to": "James",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam",
+   "to": "Sam W",
+   "total": 3,
+   "1st half": 2,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam W",
+   "to": "Tom",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Sam W",
+   "to": "Sam",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Charlie",
+   "to": "James",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Sam W",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam",
+   "to": "Isiah",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Charlie",
+   "to": "Ruaridh",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Sam W",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Oscar Q",
+   "to": "Oli",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Oli",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Dan",
+   "to": "Charles",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Isiah",
+   "to": "Sam W",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Isiah",
+   "to": "Oli",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "James",
+   "to": "Ruaridh",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "James",
+   "to": "Charlie",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Charlie",
+   "to": "Dan",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Charlie",
+   "to": "Isiah",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Charles",
+   "to": "Charlie",
+   "total": 2,
+   "1st half": 2,
+   "2nd half": 0
+  },
+  {
+   "from": "Sam",
+   "to": "Azer",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Kofi G",
+   "to": "Sam W",
+   "total": 2,
+   "1st half": 1,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Isiah",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Oli",
+   "to": "Oscar Q",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Kofi G",
+   "to": "Oli",
+   "total": 2,
+   "1st half": 0,
+   "2nd half": 2
+  },
+  {
+   "from": "Azer",
+   "to": "Ruaridh",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Azer",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Azer",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Dan",
+   "to": "Oli",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Charles",
+   "to": "Sam W",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Charles",
+   "to": "Sam",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Charlie",
+   "to": "Oscar Q",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Charlie",
+   "to": "Kofi G",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Isiah",
+   "to": "Oscar Q",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "James",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Dan",
+   "to": "Kyle",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Sam W",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Ruaridh",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Kyle",
+   "to": "Oscar Q",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Charlie",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Kyle",
+   "to": "Sam",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "James",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Kofi G",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "Charlie",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Kofi G",
+   "to": "Kyle",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "Sam",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Kyle",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Kofi G",
+   "to": "Tom",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oscar Q",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oscar Q",
+   "to": "Charlie",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Oli",
+   "to": "Sam",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam",
+   "to": "Charles",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Charlie",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Oscar Q",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Ruaridh",
+   "to": "Kyle",
+   "total": 1,
+   "1st half": 1,
+   "2nd half": 0
+  },
+  {
+   "from": "Sam",
+   "to": "Dan",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam W",
+   "to": "Charlie",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam",
+   "to": "Oli",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Sam W",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Azer",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Ruaridh",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Sam",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  },
+  {
+   "from": "Tom",
+   "to": "Sam W",
+   "total": 1,
+   "1st half": 0,
+   "2nd half": 1
+  }
+ ],
+ "receivers_known": 354,
+ "self_passes": [],
+ "zones": {
+  "1st half": {
+   "Own third|Left": 11,
+   "Own third|Centre": 39,
+   "Own third|Right": 33,
+   "Middle third|Left": 47,
+   "Middle third|Centre": 36,
+   "Middle third|Right": 30,
+   "Attacking third|Left": 4,
+   "Attacking third|Centre": 8,
+   "Attacking third|Right": 11
+  },
+  "2nd half": {
+   "Own third|Left": 6,
+   "Own third|Centre": 20,
+   "Own third|Right": 32,
+   "Middle third|Left": 17,
+   "Middle third|Centre": 27,
+   "Middle third|Right": 30,
+   "Attacking third|Left": 3,
+   "Attacking third|Centre": 5,
+   "Attacking third|Right": 6
+  }
+ },
+ "zones_attempted": {
+  "1st half": {
+   "Own third|Left": 15,
+   "Own third|Centre": 41,
+   "Own third|Right": 36,
+   "Middle third|Left": 54,
+   "Middle third|Centre": 40,
+   "Middle third|Right": 34,
+   "Attacking third|Left": 9,
+   "Attacking third|Centre": 8,
+   "Attacking third|Right": 15
+  },
+  "2nd half": {
+   "Own third|Left": 10,
+   "Own third|Centre": 22,
+   "Own third|Right": 36,
+   "Middle third|Left": 23,
+   "Middle third|Centre": 32,
+   "Middle third|Right": 38,
+   "Attacking third|Left": 4,
+   "Attacking third|Centre": 6,
+   "Attacking third|Right": 8
+  }
+ },
+ "chain_starts": {
+  "1st half": {
+   "Own third": {
+    "chains": 29,
+    "to_shot": 0
+   },
+   "Middle third": {
+    "chains": 21,
+    "to_shot": 2
+   },
+   "Attacking third": {
+    "chains": 7,
+    "to_shot": 1
+   }
+  },
+  "2nd half": {
+   "Own third": {
+    "chains": 26,
+    "to_shot": 3
+   },
+   "Middle third": {
+    "chains": 20,
+    "to_shot": 1
+   },
+   "Attacking third": {
+    "chains": 4,
+    "to_shot": 2
+   }
+  }
+ },
+ "enders": [
+  {
+   "name": "Ruaridh",
+   "label": "4",
+   "total": 20,
+   "Missed pass": 17,
+   "Them": 1,
+   "Shot": 2,
+   "Goal": 0,
+   "intercepted": 10,
+   "out": 7
+  },
+  {
+   "name": "Sam W",
+   "label": "14",
+   "total": 17,
+   "Missed pass": 9,
+   "Them": 6,
+   "Shot": 0,
+   "Goal": 2,
+   "intercepted": 7,
+   "out": 2
+  },
+  {
+   "name": "Azer",
+   "label": "11",
+   "total": 12,
+   "Missed pass": 7,
+   "Them": 5,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 6,
+   "out": 1
+  },
+  {
+   "name": "Sam",
+   "label": "9",
+   "total": 11,
+   "Missed pass": 4,
+   "Them": 4,
+   "Shot": 1,
+   "Goal": 2,
+   "intercepted": 4,
+   "out": 0
+  },
+  {
+   "name": "Charlie",
+   "label": "7",
+   "total": 7,
+   "Missed pass": 5,
+   "Them": 1,
+   "Shot": 1,
+   "Goal": 0,
+   "intercepted": 4,
+   "out": 1
+  },
+  {
+   "name": "James",
+   "label": "6",
+   "total": 7,
+   "Missed pass": 6,
+   "Them": 0,
+   "Shot": 1,
+   "Goal": 0,
+   "intercepted": 5,
+   "out": 1
+  },
+  {
+   "name": "Isiah",
+   "label": "2",
+   "total": 6,
+   "Missed pass": 5,
+   "Them": 1,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 5,
+   "out": 0
+  },
+  {
+   "name": "Dan",
+   "label": "8",
+   "total": 5,
+   "Missed pass": 4,
+   "Them": 1,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 3,
+   "out": 1
+  },
+  {
+   "name": "Charles",
+   "label": "12",
+   "total": 3,
+   "Missed pass": 3,
+   "Them": 0,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 3,
+   "out": 0
+  },
+  {
+   "name": "Kyle",
+   "label": "1",
+   "total": 3,
+   "Missed pass": 2,
+   "Them": 1,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 2,
+   "out": 0
+  },
+  {
+   "name": "Tom",
+   "label": "3",
+   "total": 3,
+   "Missed pass": 2,
+   "Them": 1,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 1,
+   "out": 1
+  },
+  {
+   "name": "Kofi G",
+   "label": "5",
+   "total": 2,
+   "Missed pass": 2,
+   "Them": 0,
+   "Shot": 0,
+   "Goal": 0,
+   "intercepted": 1,
+   "out": 1
+  }
+ ],
+ "chains_without_ender": 11,
+ "chain_outcome_by_ender_half": {
+  "1st half": {
+   "Shot": 3,
+   "Goal": 0,
+   "Them": 14,
+   "Missed pass": 33,
+   "Out of play": 2,
+   "Stoppage": 5
+  },
+  "2nd half": {
+   "Shot": 2,
+   "Goal": 4,
+   "Them": 8,
+   "Missed pass": 33,
+   "Out of play": 1,
+   "Stoppage": 2
+  }
+ },
+ "missed_end_known": 60
+}

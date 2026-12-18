@@ -1,0 +1,94 @@
+{
+ "team": "Hammersmith FC",
+ "opponent": "Polytechnic",
+ "date": "2026-11-28",
+ "goals_against": {
+  "1st half": null,
+  "2nd half": null
+ },
+ "goals_against_total": 3,
+ "opposition_goals": [],
+ "first_half_direction": "left-to-right",
+ "short": {
+  "Azer Sedrak": "Azer",
+  "Charles Frimpong": "Charles",
+  "Charlie Joyce": "Charlie",
+  "Dan Taylor": "Dan",
+  "Isiah Fraser": "Isiah",
+  "James Tullet": "James",
+  "Kofi Gay": "Kofi G",
+  "Kyle Clark": "Kyle",
+  "Oli Burke": "Oli",
+  "Oscar Quaye": "Oscar Q",
+  "Ruaridh Kay": "Ruaridh",
+  "Sam Pilkington": "Sam",
+  "Sam Winsbury": "Sam W",
+  "Tom McGivern": "Tom"
+ },
+ "jersey": {
+  "Azer": 11,
+  "Charles": 12,
+  "Charlie": 7,
+  "Dan": 8,
+  "Isiah": 2,
+  "James": 6,
+  "Kofi G": 5,
+  "Kyle": 1,
+  "Oli": 13,
+  "Oscar Q": 15,
+  "Ruaridh": 4,
+  "Sam": 9,
+  "Sam W": 14,
+  "Tom": 3
+ },
+ "jersey_labels": {
+  "Azer": "11",
+  "Charles": "12",
+  "Charlie": "7",
+  "Dan": "8",
+  "Isiah": "2",
+  "James": "6",
+  "Kofi G": "5",
+  "Kyle": "1",
+  "Oli": "13",
+  "Oscar Q": "15",
+  "Ruaridh": "4",
+  "Sam": "9",
+  "Sam W": "14",
+  "Tom": "3"
+ },
+ "starters": [
+  "Azer",
+  "Charles",
+  "Charlie",
+  "Dan",
+  "Isiah",
+  "James",
+  "Kofi G",
+  "Kyle",
+  "Ruaridh",
+  "Sam",
+  "Sam W"
+ ],
+ "goalkeeper": "Kyle",
+ "periods": [
+  "1-15",
+  "16-30",
+  "31-45+",
+  "45-60",
+  "61-75",
+  "76-94+"
+ ],
+ "clashes": [],
+ "acknowledgement": null,
+ "notes": null,
+ "files": {
+  "events": "Hammersmith_Fc_vs_Polytechnic_2026-11-28.csv",
+  "passing": "Hammersmith_vs_Polytechnic_2026-11-28_passing - Hammersmith_vs_Polytechnic_2026-11-28_passing.csv"
+ },
+ "half_bounds": {
+  "ht_end": 2754,
+  "second_start": 2757,
+  "end": 5661
+ }
+}

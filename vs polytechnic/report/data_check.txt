@@ -1,0 +1,18 @@
+Data check - Hammersmith FC vs Polytechnic (2026-11-28)
+
+Event log   : Hammersmith_Fc_vs_Polytechnic_2026-11-28.csv  (534 rows)
+Passing log : Hammersmith_vs_Polytechnic_2026-11-28_passing - Hammersmith_vs_Polytechnic_2026-11-28_passing.csv  (538 rows)
+Opponent    : Polytechnic
+Goals conceded: {'1st half': None, '2nd half': None}
+Goalkeeper  : Kyle
+Starters    : Azer, Charles, Charlie, Dan, Isiah, James, Kofi G, Kyle, Ruaridh, Sam, Sam W
+
+Names corrected automatically
+  (none)
+
+Warnings - worth a look
+  - event log: pitch_x is empty for a Foul/Offside in file rows 50; it is counted in the tables but cannot be drawn on the map (no position was logged, none is estimated).
+  - event log: pitch_y is empty for a Foul/Offside in file rows 50; it is counted in the tables but cannot be drawn on the map (no position was logged, none is estimated).
+
+Notes
+  (none)

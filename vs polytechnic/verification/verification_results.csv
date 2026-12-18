@@ -1,0 +1,393 @@
+﻿category,item,report,csv,ok
+Cover / goals,score,['5 - 3'],['5 - 3'],True
+Cover / goals,goal 15:56,True,True,True
+Cover / goals,goal 53:30,True,True,True
+Cover / goals,goal 61:15,True,True,True
+Cover / goals,goal 81:52,True,True,True
+Cover / goals,goal 83:50,True,True,True
+Cover / goals,no goals against listed on the cover (their goals are not in the logs),False,False,True
+Shots & goals,Goals (team stats),"['5', '1', '4']","['5', '1', '4']",True
+Shots & goals,Shots / on target incl. goals,"['13/8 62%', '7/4 57%', '6/4 67%']","['13/8 62%', '7/4 57%', '6/4 67%']",True
+Shots & goals,Saved / wide / blocked,"['3/3/1', '3/3/0', '0/0/1']","['3/3/1', '3/3/0', '0/0/1']",True
+Shots & goals,Shot conversion,"['38%', '14%', '67%']","['38%', '14%', '67%']",True
+Shots & goals,Goals (overview),"['5', '1', '4']","['5', '1', '4']",True
+Shots & goals,Shots / on / off / blocked (overview),"['13/8/3/1', '7/4/3/0', '6/4/0/1']","['13/8/3/1', '7/4/3/0', '6/4/0/1']",True
+Shots & goals,Shots tile row,"['13', '8 62%', '3 23%', '3 23%', '1 8%', '5']","['13', '8 62%', '3 23%', '3 23%', '1 8%', '5']",True
+Shots & goals,Shots by player: Sam,"['4', '4', '2', '100%']","['4', '4', '2', '100%']",True
+Shots & goals,Shots by player: Sam W,"['4', '2', '2', '50%']","['4', '2', '2', '50%']",True
+Shots & goals,Shots by player: Ruaridh,"['2', '1', '-', '50%']","['2', '1', '-', '50%']",True
+Shots & goals,Shots by player: Charlie,"['2', '1', '1', '50%']","['2', '1', '1', '50%']",True
+Shots & goals,Shots by player: James,"['1', '0', '-', '0%']","['1', '0', '-', '0%']",True
+Shots & goals,Shot list #1 3:17 Ruaridh,"['1', '3:17', '1st', 'Ruaridh', 'Wide / off target']","['1', '3:17', '1st', 'Ruaridh', 'Wide / off target']",True
+Shots & goals,Shot list #2 14:54 Sam W,"['2', '14:54', '1st', 'Sam W', 'Wide / off target']","['2', '14:54', '1st', 'Sam W', 'Wide / off target']",True
+Shots & goals,Shot list #3 15:56 Charlie,"['3', '15:56', '1st', 'Charlie', 'Goal']","['3', '15:56', '1st', 'Charlie', 'Goal']",True
+Shots & goals,Shot list #4 15:56 Ruaridh,"['4', '15:56', '1st', 'Ruaridh', 'On target (saved)']","['4', '15:56', '1st', 'Ruaridh', 'On target (saved)']",True
+Shots & goals,Shot list #5 25:52 Sam,"['5', '25:52', '1st', 'Sam', 'On target (saved)']","['5', '25:52', '1st', 'Sam', 'On target (saved)']",True
+Shots & goals,Shot list #6 27:57 Sam W,"['6', '27:57', '1st', 'Sam W', 'Wide / off target']","['6', '27:57', '1st', 'Sam W', 'Wide / off target']",True
+Shots & goals,Shot list #7 45:48 Sam,"['7', '45:48', '1st', 'Sam', 'On target (saved)']","['7', '45:48', '1st', 'Sam', 'On target (saved)']",True
+Shots & goals,Shot list #8 53:30 Sam W,"['8', '53:30', '2nd', 'Sam W', 'Goal']","['8', '53:30', '2nd', 'Sam W', 'Goal']",True
+Shots & goals,Shot list #9 54:38 James,"['9', '54:38', '2nd', 'James', 'Not recorded']","['9', '54:38', '2nd', 'James', 'Not recorded']",True
+Shots & goals,Shot list #10 61:15 Sam,"['10', '61:15', '2nd', 'Sam', 'Goal']","['10', '61:15', '2nd', 'Sam', 'Goal']",True
+Shots & goals,Shot list #11 81:52 Sam W,"['11', '81:52', '2nd', 'Sam W', 'Goal']","['11', '81:52', '2nd', 'Sam W', 'Goal']",True
+Shots & goals,Shot list #12 83:50 Sam,"['12', '83:50', '2nd', 'Sam', 'Goal']","['12', '83:50', '2nd', 'Sam', 'Goal']",True
+Shots & goals,Shot list #13 90:46 Charlie,"['13', '90:46', '2nd', 'Charlie', 'Blocked']","['13', '90:46', '2nd', 'Charlie', 'Blocked']",True
+Corners / offsides / fouls / cards,Corners,"['2', '0', '2']","['2', '0', '2']",True
+Corners / offsides / fouls / cards,Offsides,"['3', '1', '2']","['3', '1', '2']",True
+Corners / offsides / fouls / cards,Fouls committed,"['9', '3', '6']","['9', '3', '6']",True
+Corners / offsides / fouls / cards,Yellow / red cards,"['0/0', '0/0', '0/0']","['0/0', '0/0', '0/0']",True
+Corners / offsides / fouls / cards,Corners taken: Tom,"['1', '-', '1']","['1', '-', '1']",True
+Corners / offsides / fouls / cards,Corners taken: Azer,"['1', '-', '1']","['1', '-', '1']",True
+Corners / offsides / fouls / cards,Corners total row,"['2', '0', '2']","['2', '0', '2']",True
+Corners / offsides / fouls / cards,Foul/offside list 7:39 James,"['6', 'James', 'Offside', '7:39', '1st']","['6', 'James', 'Offside', '7:39', '1st']",True
+Corners / offsides / fouls / cards,Foul/offside list 35:30 Sam W,"['14', 'Sam W', 'Foul committed', '35:30', '1st']","['14', 'Sam W', 'Foul committed', '35:30', '1st']",True
+Corners / offsides / fouls / cards,Foul/offside list 37:32 Kyle,"['1', 'Kyle', 'Foul committed', '37:32', '1st']","['1', 'Kyle', 'Foul committed', '37:32', '1st']",True
+Corners / offsides / fouls / cards,Foul/offside list 40:50 James,"['6', 'James', 'Foul committed', '40:50', '1st']","['6', 'James', 'Foul committed', '40:50', '1st']",True
+Corners / offsides / fouls / cards,Foul/offside list 52:15 James,"['6', 'James', 'Foul committed', '52:15', '2nd']","['6', 'James', 'Foul committed', '52:15', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 55:43 Isiah,"['2', 'Isiah', 'Foul committed', '55:43', '2nd']","['2', 'Isiah', 'Foul committed', '55:43', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 59:45 Azer,"['11', 'Azer', 'Foul committed', '59:45', '2nd']","['11', 'Azer', 'Foul committed', '59:45', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 65:31 Dan,"['8', 'Dan', 'Foul committed', '65:31', '2nd']","['8', 'Dan', 'Foul committed', '65:31', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 68:00 Isiah,"['2', 'Isiah', 'Foul committed', '68:00', '2nd']","['2', 'Isiah', 'Foul committed', '68:00', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 74:03 Sam W,"['14', 'Sam W', 'Offside', '74:03', '2nd']","['14', 'Sam W', 'Offside', '74:03', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 86:26 Sam W,"['14', 'Sam W', 'Foul committed', '86:26', '2nd']","['14', 'Sam W', 'Foul committed', '86:26', '2nd']",True
+Corners / offsides / fouls / cards,Foul/offside list 92:43 Sam W,"['14', 'Sam W', 'Offside', '92:43', '2nd']","['14', 'Sam W', 'Offside', '92:43', '2nd']",True
+Corners / offsides / fouls / cards,cards sentence,No yellow or red cards,No yellow or red cards,True
+Interceptions,Interceptions (defence table),"['42', '20', '22']","['42', '20', '22']",True
+Interceptions,Interceptions (overview),"['42', '20', '22']","['42', '20', '22']",True
+Interceptions,"Interceptions low / medium / high (1st, 2nd half)","['11/9/0', '20/2/0']","['11/9/0', '20/2/0']",True
+Interceptions,Interceptions in opponent half,"['5', '0']","['5', '0']",True
+Duels,Duels / won,"['76/54', '47/30', '29/24']","['76/54', '47/30', '29/24']",True
+Duels,Duels won % (overview),"['71%', '64%', '83%']","['71%', '64%', '83%']",True
+Duels,Aerial duels / won,"['41/30', '31/21', '10/9']","['41/30', '31/21', '10/9']",True
+Duels,Ground duels / won,"['35/24', '16/9', '19/15']","['35/24', '16/9', '19/15']",True
+Clearances / blocks / saves,Clearances,"['10', '4', '6']","['10', '4', '6']",True
+Clearances / blocks / saves,Blocks,"['3', '3', '0']","['3', '3', '0']",True
+Clearances / blocks / saves,Goalkeeper saves (defence table),"['4', '2', '2']","['4', '2', '2']",True
+Clearances / blocks / saves,Held / deflected,"['0/4', '0/2', '0/2']","['0/4', '0/2', '0/2']",True
+Clearances / blocks / saves,Saves (GK table),"['4', '2', '2']","['4', '2', '2']",True
+Clearances / blocks / saves,Held (GK table),"['0', '0', '0']","['0', '0', '0']",True
+Clearances / blocks / saves,Deflected (GK table),"['4', '2', '2']","['4', '2', '2']",True
+Clearances / blocks / saves,"Goals conceded (GK table; total from stated score, split by half not supplied)","['3', 'n/a', 'n/a']","['3', 'n/a', 'n/a']",True
+Clearances / blocks / saves,Save list #1 13:25,"['1', '13:25', '1st', 'Deflected']","['1', '13:25', '1st', 'Deflected']",True
+Clearances / blocks / saves,Save list #2 31:19,"['2', '31:19', '1st', 'Deflected']","['2', '31:19', '1st', 'Deflected']",True
+Clearances / blocks / saves,Save list #3 78:14,"['3', '78:14', '2nd', 'Deflected']","['3', '78:14', '2nd', 'Deflected']",True
+Clearances / blocks / saves,Save list #4 92:26,"['4', '92:26', '2nd', 'Deflected']","['4', '92:26', '2nd', 'Deflected']",True
+Substitutions & minutes,Substitution #1 45:57,"['1', '45:57', '2nd', '12 Charles', '3 Tom', 'Charles Frimpong', 'Tom McGivern']","['1', '45:57', '2nd', '12 Charles', '3 Tom', 'Charles Frimpong', 'Tom McGivern']",True
+Substitutions & minutes,Substitution #2 62:45,"['2', '62:45', '2nd', '11 Azer', '13 Oli', 'Azer Sedrak', 'Oli Burke']","['2', '62:45', '2nd', '11 Azer', '13 Oli', 'Azer Sedrak', 'Oli Burke']",True
+Substitutions & minutes,Substitution #3 81:52,"['3', '81:52', '2nd', '8 Dan', '11 Azer', 'Dan Taylor', 'Azer Sedrak']","['3', '81:52', '2nd', '8 Dan', '11 Azer', 'Dan Taylor', 'Azer Sedrak']",True
+Substitutions & minutes,Substitution #4 81:52,"['4', '81:52', '2nd', '5 Kofi G', '15 Oscar Q', 'Kofi Gay', 'Oscar Quaye']","['4', '81:52', '2nd', '5 Kofi G', '15 Oscar Q', 'Kofi Gay', 'Oscar Quaye']",True
+Possession,"Ball possession %, total / 1st / 2nd (overview)","['58%', '64%', '53%']","['58%', '64%', '53%']",True
+Possession,"Ball possession %, total / 1st / 2nd (possession table)","['58%', '64%', '53%']","['58%', '64%', '53%']",True
+Possession,Possession time (mm:ss),['29:58'],['29:58'],True
+Possession,Average possession duration,['0:15'],['0:15'],True
+Possession,Out-of-play time,['43:02'],['43:02'],True
+Passing: overview,"Overview strip (attempted, completed, %, chains, longest, chains to shot)","['431', '365', '85%', '107', '16', '9']","['431', '365', '85%', '107', '16', '9']",True
+Passing: overview,Passes completed / attempted (overview),"['365/431', '219/252', '146/179']","['365/431', '219/252', '146/179']",True
+Passing: overview,Pass completion % (overview),"['85%', '87%', '82%']","['85%', '87%', '82%']",True
+Passing: overview,Chains / ending in a shot (overview),"['107/9', '57/3', '50/6']","['107/9', '57/3', '50/6']",True
+Passing: overview,Passes attempted,"['431', '252', '179']","['431', '252', '179']",True
+Passing: overview,Passes completed,"['365', '219', '146']","['365', '219', '146']",True
+Passing: overview,Passes not completed,"['66', '33', '33']","['66', '33', '33']",True
+Passing: overview,Pass completion % (table),"['85%', '87%', '82%']","['85%', '87%', '82%']",True
+Passing: overview,Intercepted / went out,"['51/15', '26/7', '25/8']","['51/15', '26/7', '25/8']",True
+Passing: overview,Completed in own half,"['259', '151', '108']","['259', '151', '108']",True
+Passing: overview,Completed in opposition half,"['106', '68', '38']","['106', '68', '38']",True
+Passing: overview,Completed / attempted from own third,"['141/160', '83/92', '58/68']","['141/160', '83/92', '58/68']",True
+Passing: overview,Completed / attempted from middle third,"['187/221', '113/128', '74/93']","['187/221', '113/128', '74/93']",True
+Passing: overview,Completed / attempted from attacking third,"['37/50', '23/32', '14/18']","['37/50', '23/32', '14/18']",True
+Passing: overview,Final pass to a shot / assists,"['9/4', '3/0', '6/4']","['9/4', '3/0', '6/4']",True
+Passing: chains,Passing chains,"['107', '57', '50']","['107', '57', '50']",True
+Passing: chains,Ended in a shot / goal,"['5/4', '3/0', '2/4']","['5/4', '3/0', '2/4']",True
+Passing: chains,Ended on a missed pass (intercepted / out),"['66 (51/15)', '33 (26/7)', '33 (25/8)']","['66 (51/15)', '33 (26/7)', '33 (25/8)']",True
+Passing: chains,Ended with Polytechnic winning the ball (Them),"['22', '14', '8']","['22', '14', '8']",True
+Passing: chains,Ended out of play / stoppage,"['3/7', '2/5', '1/2']","['3/7', '2/5', '1/2']",True
+Passing: chains,Average completed passes per chain,"['3.4', '3.8', '2.9']","['3.4', '3.8', '2.9']",True
+Passing: chains,Average completed passes in chains ending in a shot,"['4.1', '3.7', '4.3']","['4.1', '3.7', '4.3']",True
+Passing: chains,Chains of 3+ / 5+ / 10+ completed passes,"['52/28/3', '33/18/1', '19/10/2']","['52/28/3', '33/18/1', '19/10/2']",True
+Passing: chains,"Longest chain (completed passes, time it ended)","['16 (48:04)', '15 (10:39)', '16 (48:04)']","['16 (48:04)', '15 (10:39)', '16 (48:04)']",True
+Passing: chains,Chains lost on the first pass,"['12', '3', '9']","['12', '3', '9']",True
+Passing: chain length table,Chains with 0 completed passes,"['0', '12', '3', '9', '-', '-', '-', '12', '-', '-']","['0', '12', '3', '9', '-', '-', '-', '12', '-', '-']",True
+Passing: chain length table,Chains with 1 completed passes,"['1', '24', '10', '14', '2', '-', '8', '14', '-', '-']","['1', '24', '10', '14', '2', '-', '8', '14', '-', '-']",True
+Passing: chain length table,Chains with 2 completed passes,"['2', '19', '11', '8', '-', '2', '2', '14', '-', '1']","['2', '19', '11', '8', '-', '2', '2', '14', '-', '1']",True
+Passing: chain length table,Chains with 3-4 completed passes,"['3-4', '24', '15', '9', '1', '1', '7', '13', '1', '1']","['3-4', '24', '15', '9', '1', '1', '7', '13', '1', '1']",True
+Passing: chain length table,Chains with 5-6 completed passes,"['5-6', '9', '5', '4', '-', '-', '2', '4', '2', '1']","['5-6', '9', '5', '4', '-', '-', '2', '4', '2', '1']",True
+Passing: chain length table,Chains with 7-9 completed passes,"['7-9', '16', '12', '4', '2', '1', '3', '7', '-', '3']","['7-9', '16', '12', '4', '2', '1', '3', '7', '-', '3']",True
+Passing: chain length table,Chains with 10+ completed passes,"['10+', '3', '1', '2', '-', '-', '-', '2', '-', '1']","['10+', '3', '1', '2', '-', '-', '-', '2', '-', '1']",True
+Passing: chain length table,Chains with Total completed passes,"['Total', '107', '57', '50', '5', '4', '22', '66', '3', '7']","['Total', '107', '57', '50', '5', '4', '22', '66', '3', '7']",True
+Passing: longest chains,Longest chain #1 ended 48:04,"['1', '48:04', '2nd', '16', '8 › 14 › 9 › 8 › 2 › 5 › 4 › 6 › 5 › 6 › 4 › 8 › 6 › 14 › 8 › 14 › 4', 'Missed pass by Ruaridh']","['1', '48:04', '2nd', '16', '8 › 14 › 9 › 8 › 2 › 5 › 4 › 6 › 5 › 6 › 4 › 8 › 6 › 14 › 8 › 14 › 4', 'Missed pass by Ruaridh']",True
+Passing: longest chains,Longest chain #2 ended 10:39,"['2', '10:39', '1st', '15', '1 › 5 › 4 › 5 › 2 › 11 › 2 › 5 › 2 › 6 › 5 › 2 › 11 › 2 › 5', 'Stoppage']","['2', '10:39', '1st', '15', '1 › 5 › 4 › 5 › 2 › 11 › 2 › 5 › 2 › 6 › 5 › 2 › 11 › 2 › 5', 'Stoppage']",True
+Passing: longest chains,Longest chain #3 ended 74:01,"['3', '74:01', '2nd', '11', '1 › 5 › 13 › 6 › 2 › 5 › 14 › 8 › 13 › 2 › 6 › 2', 'Missed pass by Isiah']","['3', '74:01', '2nd', '11', '1 › 5 › 13 › 6 › 2 › 5 › 14 › 8 › 13 › 2 › 6 › 2', 'Missed pass by Isiah']",True
+Passing: longest chains,Longest chain #4 ended 39:50,"['4', '39:50', '1st', '9', '9 › 6 › 2 › 8 › 9 › 2 › 4 › 12 › 8', 'Stoppage']","['4', '39:50', '1st', '9', '9 › 6 › 2 › 8 › 9 › 2 › 4 › 12 › 8', 'Stoppage']",True
+Passing: longest chains,Longest chain #5 ended 81:51,"['5', '81:51', '2nd', '9', '15 › 6 › 15 › 11 › 6 › 15 › 2 › 15 › 2', 'Goal']","['5', '81:51', '2nd', '9', '15 › 6 › 15 › 11 › 6 › 15 › 2 › 15 › 2', 'Goal']",True
+Passing: longest chains,Longest chain #6 ended 90:49,"['6', '90:49', '2nd', '9', '1 › 15 › 6 › 15 › 13 › 6 › 14 › 11 › 9', 'Shot']","['6', '90:49', '2nd', '9', '1 › 15 › 6 › 15 › 13 › 6 › 14 › 11 › 9', 'Shot']",True
+Passing: longest chains,Longest chain #7 ended 1:06,"['7', '1:06', '1st', '8', '4 › 5 › 2 › 5 › 8 › 4 › 14 › 12 › 14', 'Missed pass by Sam W']","['7', '1:06', '1st', '8', '4 › 5 › 2 › 5 › 8 › 4 › 14 › 12 › 14', 'Missed pass by Sam W']",True
+Passing: longest chains,Longest chain #8 ended 2:23,"['8', '2:23', '1st', '8', '1 › 6 › 11 › 8 › 12 › 4 › 5 › 2 › 6', 'Missed pass by James']","['8', '2:23', '1st', '8', '1 › 6 › 11 › 8 › 12 › 4 › 5 › 2 › 6', 'Missed pass by James']",True
+Passing: where chains started,Chains started in Own third / ending in a shot,"['55/3', '29/0', '26/3']","['55/3', '29/0', '26/3']",True
+Passing: where chains started,Chains started in Middle third / ending in a shot,"['41/3', '21/2', '20/1']","['41/3', '21/2', '20/1']",True
+Passing: where chains started,Chains started in Attacking third / ending in a shot,"['11/3', '7/1', '4/2']","['11/3', '7/1', '4/2']",True
+Windows (15-minute periods),Window length (mm:ss),"['14:59', '15:00', '15:54', '14:03', '15:00', '19:21']","['14:59', '15:00', '15:54', '14:03', '15:00', '19:21']",True
+Windows (15-minute periods),Possession %,"['70%', '62%', '59%', '64%', '54%', '43%']","['70%', '62%', '59%', '64%', '54%', '43%']",True
+Windows (15-minute periods),Passes completed / attempted,"['88/99', '68/79', '63/74', '55/66', '41/53', '50/60']","['88/99', '68/79', '63/74', '55/66', '41/53', '50/60']",True
+Windows (15-minute periods),Pass completion %,"['89%', '86%', '85%', '83%', '77%', '83%']","['89%', '86%', '85%', '83%', '77%', '83%']",True
+Windows (15-minute periods),Passing chains / ending in a shot,"['19/1', '19/1', '19/1', '16/2', '17/1', '17/3']","['19/1', '19/1', '19/1', '16/2', '17/1', '17/3']",True
+Windows (15-minute periods),Shots,"['2', '4', '1', '2', '1', '3']","['2', '4', '1', '2', '1', '3']",True
+Windows (15-minute periods),on target / off target / blocked,"['0/2/0', '3/1/0', '1/0/0', '1/0/0', '1/0/0', '2/0/1']","['0/2/0', '3/1/0', '1/0/0', '1/0/0', '1/0/0', '2/0/1']",True
+Windows (15-minute periods),Goals,"['0', '1', '0', '1', '1', '2']","['0', '1', '0', '1', '1', '2']",True
+Windows (15-minute periods),Chances created,"['1', '1', '1', '2', '1', '3']","['1', '1', '1', '2', '1', '3']",True
+Windows (15-minute periods),Interceptions,"['10', '6', '4', '5', '10', '7']","['10', '6', '4', '5', '10', '7']",True
+Windows (15-minute periods),Duels / won,"['12/7', '18/12', '17/11', '9/7', '8/8', '12/9']","['12/7', '18/12', '17/11', '9/7', '8/8', '12/9']",True
+Windows (15-minute periods),Passing table: window length,"['14:59', '15:00', '15:54', '14:03', '15:00', '19:21']","['14:59', '15:00', '15:54', '14:03', '15:00', '19:21']",True
+Windows (15-minute periods),Passing table: passes attempted,"['99', '79', '74', '66', '53', '60']","['99', '79', '74', '66', '53', '60']",True
+Windows (15-minute periods),Passing table: passes completed,"['88', '68', '63', '55', '41', '50']","['88', '68', '63', '55', '41', '50']",True
+Windows (15-minute periods),Passing table: in opposition half,"['30', '18', '20', '26', '7', '5']","['30', '18', '20', '26', '7', '5']",True
+Windows (15-minute periods),Passing table: pass completion %,"['89%', '86%', '85%', '83%', '77%', '83%']","['89%', '86%', '85%', '83%', '77%', '83%']",True
+Windows (15-minute periods),Passing table: passes not completed (intercepted / out),"['11 (9/2)', '11 (7/4)', '11 (10/1)', '11 (7/4)', '12 (12/0)', '10 (6/4)']","['11 (9/2)', '11 (7/4)', '11 (10/1)', '11 (7/4)', '12 (12/0)', '10 (6/4)']",True
+Windows (15-minute periods),Passing table: passing chains,"['19', '19', '19', '16', '17', '17']","['19', '19', '19', '16', '17', '17']",True
+Windows (15-minute periods),Passing table: ending in a shot / goal,"['1/0', '1/0', '1/0', '1/1', '0/1', '1/2']","['1/0', '1/0', '1/0', '1/1', '0/1', '1/2']",True
+Windows (15-minute periods),Passing table: missed pass / ball lost / out / stoppage,"['11/3/1/3', '11/6/1/0', '11/5/0/2', '11/2/1/0', '12/3/0/1', '10/3/0/1']","['11/3/1/3', '11/6/1/0', '11/5/0/2', '11/2/1/0', '12/3/0/1', '10/3/0/1']",True
+Windows (15-minute periods),Passing table: average completed passes per chain,"['4.6', '3.6', '3.3', '3.4', '2.4', '2.9']","['4.6', '3.6', '3.3', '3.4', '2.4', '2.9']",True
+Windows (15-minute periods),Passing table: longest chain,"['15', '8', '9', '16', '11', '9']","['15', '8', '9', '16', '11', '9']",True
+Windows (15-minute periods),Passing table: final pass to a shot,"['1', '1', '1', '2', '1', '3']","['1', '1', '1', '2', '1', '3']",True
+Player stats table,Player row: #1 Kyle,"['Started', '94', '-', '-', '-', '-', '24/26', '92%', '-', '-', '2', '-', '1', '-', '-']","['Started', '94', '-', '-', '-', '-', '24/26', '92%', '-', '-', '2', '-', '1', '-', '-']",True
+Player stats table,Player row: #2 Isiah,"['Started', '94', '-', '1', '-', '1', '46/51', '90%', '10/8 80%', '15', '1', '-', '2', '-', '-']","['Started', '94', '-', '1', '-', '1', '46/51', '90%', '10/8 80%', '15', '1', '-', '2', '-', '-']",True
+Player stats table,Player row: #3 Tom,"['Subbed on', '48', '-', '-', '-', '-', '4/6', '67%', '2/2 100%', '5', '1', '-', '-', '-', '1']","['Subbed on', '48', '-', '-', '-', '-', '4/6', '67%', '2/2 100%', '5', '1', '-', '-', '-', '1']",True
+Player stats table,Player row: #4 Ruaridh,"['Started', '94', '-', '-', '2/1', '-', '35/52', '67%', '15/13 87%', '4', '-', '-', '-', '-', '-']","['Started', '94', '-', '-', '2/1', '-', '35/52', '67%', '15/13 87%', '4', '-', '-', '-', '-', '-']",True
+Player stats table,Player row: #5 Kofi G,"['Started, subbed off', '82', '-', '-', '-', '-', '42/44', '95%', '7/6 86%', '8', '5', '1', '-', '-', '-']","['Started, subbed off', '82', '-', '-', '-', '-', '42/44', '95%', '7/6 86%', '8', '5', '1', '-', '-', '-']",True
+Player stats table,Player row: #6 James,"['Started', '94', '-', '-', '1/0', '-', '42/48', '88%', '9/8 89%', '1', '-', '-', '2', '1', '-']","['Started', '94', '-', '-', '1/0', '-', '42/48', '88%', '9/8 89%', '1', '-', '-', '2', '1', '-']",True
+Player stats table,Player row: #7 Charlie,"['Started', '94', '1', '1', '2/1', '3', '22/27', '81%', '1/1 100%', '1', '-', '-', '-', '-', '-']","['Started', '94', '1', '1', '2/1', '3', '22/27', '81%', '1/1 100%', '1', '-', '-', '-', '-', '-']",True
+Player stats table,Player row: #8 Dan,"['Started, subbed off', '82', '-', '-', '-', '1', '48/52', '92%', '6/4 67%', '3', '-', '1', '1', '-', '-']","['Started, subbed off', '82', '-', '-', '-', '1', '48/52', '92%', '6/4 67%', '3', '-', '1', '1', '-', '-']",True
+Player stats table,Player row: #9 Sam,"['Started', '94', '2', '-', '4/4', '2', '21/25', '84%', '5/1 20%', '-', '-', '-', '-', '-', '-']","['Started', '94', '2', '-', '4/4', '2', '21/25', '84%', '5/1 20%', '-', '-', '-', '-', '-', '-']",True
+Player stats table,Player row: #11 Azer,"['Started, off & on', '75', '-', '-', '-', '1', '26/33', '79%', '9/4 44%', '1', '-', '-', '1', '-', '1']","['Started, off & on', '75', '-', '-', '-', '1', '26/33', '79%', '9/4 44%', '1', '-', '-', '1', '-', '1']",True
+Player stats table,Player row: #12 Charles,"['Started, subbed off', '46', '-', '-', '-', '-', '13/16', '81%', '1/0 0%', '-', '-', '1', '-', '-', '-']","['Started, subbed off', '46', '-', '-', '-', '-', '13/16', '81%', '1/0 0%', '-', '-', '1', '-', '-', '-']",True
+Player stats table,Player row: #13 Oli,"['Subbed on', '32', '-', '1', '-', '1', '12/12', '100%', '1/0 0%', '-', '1', '-', '-', '-', '-']","['Subbed on', '32', '-', '1', '-', '1', '12/12', '100%', '1/0 0%', '-', '1', '-', '-', '-', '-']",True
+Player stats table,Player row: #14 Sam W,"['Started', '94', '2', '-', '4/2', '-', '20/29', '69%', '10/7 70%', '4', '-', '-', '2', '2', '-']","['Started', '94', '2', '-', '4/2', '-', '20/29', '69%', '10/7 70%', '4', '-', '-', '2', '2', '-']",True
+Player stats table,Player row: #15 Oscar Q,"['Subbed on', '12', '-', '-', '-', '-', '10/10', '100%', '-', '-', '-', '-', '-', '-', '-']","['Subbed on', '12', '-', '-', '-', '-', '10/10', '100%', '-', '-', '-', '-', '-', '-', '-']",True
+Player stats table,Team total row,"['5', '3', '13/8', '9', '365/431', '85%', '76/54 71%', '42', '10', '3', '9', '3', '2']","['5', '3', '13/8', '9', '365/431', '85%', '76/54 71%', '42', '10', '3', '9', '3', '2']",True
+Player stats table,"cross-check: sum of players = event-log totals (goals, shots, duels, interceptions, clearances, blocks, fouls, offsides, corners)","['5', '13', '76', '42', '10', '3', '9', '3', '2']","['5', '13', '76', '42', '10', '3', '9', '3', '2']",True
+Passing by player table,Passing row: #1 Kyle,"['26', '24', '2', '92%', '2/0', '16/16', '8/10', '-', '-', '-', '26/20', '3']","['26', '24', '2', '92%', '2/0', '16/16', '8/10', '-', '-', '-', '26/20', '3']",True
+Passing by player table,"Main target: Kyle (tie between Ruaridh (7), Kofi G (7))",Ruaridh (7),Ruaridh (7),True
+Passing by player table,Passing row: #2 Isiah,"['51', '46', '5', '90%', '5/0', '29/31', '17/20', '1', '1', '4', '38/6', '6']","['51', '46', '5', '90%', '5/0', '29/31', '17/20', '1', '1', '4', '38/6', '6']",True
+Passing by player table,Main target: Isiah,Azer (11),Azer (11),True
+Passing by player table,Passing row: #3 Tom,"['6', '4', '2', '67%', '1/1', '-', '4/6', '-', '-', '1', '6/2', '3']","['6', '4', '2', '67%', '1/1', '-', '4/6', '-', '-', '1', '6/2', '3']",True
+Passing by player table,"Main target: Tom (tie between Ruaridh (1), Sam (1), Azer (1), Sam W (1))",Ruaridh (1),Ruaridh (1),True
+Passing by player table,Passing row: #4 Ruaridh,"['52', '35', '17', '67%', '10/7', '26/37', '9/15', '-', '-', '5', '42/12', '20']","['52', '35', '17', '67%', '10/7', '26/37', '9/15', '-', '-', '5', '42/12', '20']",True
+Passing by player table,Main target: Ruaridh,Dan (8),Dan (8),True
+Passing by player table,Passing row: #5 Kofi G,"['44', '42', '2', '95%', '1/1', '28/28', '14/16', '-', '-', '2', '35/16', '2']","['44', '42', '2', '95%', '1/1', '28/28', '14/16', '-', '-', '2', '35/16', '2']",True
+Passing by player table,Main target: Kofi G,Isiah (12),Isiah (12),True
+Passing by player table,Passing row: #6 James,"['48', '42', '6', '88%', '5/1', '22/24', '20/24', '-', '-', '11', '37/11', '7']","['48', '42', '6', '88%', '5/1', '22/24', '20/24', '-', '-', '11', '37/11', '7']",True
+Passing by player table,Main target: James,Isiah (9),Isiah (9),True
+Passing by player table,Passing row: #7 Charlie,"['27', '22', '5', '81%', '4/1', '12/13', '10/14', '3', '1', '12', '24/6', '7']","['27', '22', '5', '81%', '4/1', '12/13', '10/14', '3', '1', '12', '24/6', '7']",True
+Passing by player table,Main target: Charlie,Sam (5),Sam (5),True
+Passing by player table,Passing row: #8 Dan,"['52', '48', '4', '92%', '3/1', '36/39', '12/13', '1', '-', '18', '38/10', '5']","['52', '48', '4', '92%', '3/1', '36/39', '12/13', '1', '-', '18', '38/10', '5']",True
+Passing by player table,Main target: Dan,Ruaridh (9),Ruaridh (9),True
+Passing by player table,Passing row: #9 Sam,"['25', '21', '4', '84%', '4/0', '11/13', '10/12', '2', '-', '14', '23/6', '11']","['25', '21', '4', '84%', '4/0', '11/13', '10/12', '2', '-', '14', '23/6', '11']",True
+Passing by player table,"Main target: Sam (tie between Charlie (4), James (4))",Charlie (4),Charlie (4),True
+Passing by player table,Passing row: #11 Azer,"['33', '26', '7', '79%', '6/1', '17/22', '9/11', '1', '1', '18', '28/5', '12']","['33', '26', '7', '79%', '6/1', '17/22', '9/11', '1', '1', '18', '28/5', '12']",True
+Passing by player table,"Main target: Azer (tie between Dan (6), Isiah (6))",Dan (6),Dan (6),True
+Passing by player table,Passing row: #12 Charles,"['16', '13', '3', '81%', '3/0', '13/16', '-', '-', '-', '8', '14/1', '3']","['16', '13', '3', '81%', '3/0', '13/16', '-', '-', '-', '8', '14/1', '3']",True
+Passing by player table,Main target: Charles,Ruaridh (5),Ruaridh (5),True
+Passing by player table,Passing row: #13 Oli,"['12', '12', '-', '100%', '-', '-', '12/12', '1', '1', '-', '9/2', '-']","['12', '12', '-', '100%', '-', '-', '12/12', '1', '1', '-', '9/2', '-']",True
+Passing by player table,Main target: Oli,James (3),James (3),True
+Passing by player table,Passing row: #14 Sam W,"['29', '20', '9', '69%', '7/2', '9/13', '11/16', '-', '-', '13', '25/9', '17']","['29', '20', '9', '69%', '7/2', '9/13', '11/16', '-', '-', '13', '25/9', '17']",True
+Passing by player table,"Main target: Sam W (tie between Charles (4), Dan (4))",Charles (4),Charles (4),True
+Passing by player table,Passing row: #15 Oscar Q,"['10', '10', '-', '100%', '-', '-', '10/10', '-', '-', '-', '5/1', '-']","['10', '10', '-', '100%', '-', '-', '10/10', '-', '-', '-', '5/1', '-']",True
+Passing by player table,"Main target: Oscar Q (tie between James (3), Isiah (3))",James (3),James (3),True
+Passing by player table,Passing team total row,"['431', '365', '66', '85%', '51/15', '219/252', '146/179', '9', '4', '106', '107/107', '96']","['431', '365', '66', '85%', '51/15', '219/252', '146/179', '9', '4', '106', '107/107', '96']",True
+Chain enders,Chains ended by Kyle,"['3', '2 (2/0)', '1', '-', '-']","['3', '2 (2/0)', '1', '-', '-']",True
+Chain enders,Chains ended by Isiah,"['6', '5 (5/0)', '1', '-', '-']","['6', '5 (5/0)', '1', '-', '-']",True
+Chain enders,Chains ended by Tom,"['3', '2 (1/1)', '1', '-', '-']","['3', '2 (1/1)', '1', '-', '-']",True
+Chain enders,Chains ended by Ruaridh,"['20', '17 (10/7)', '1', '2', '-']","['20', '17 (10/7)', '1', '2', '-']",True
+Chain enders,Chains ended by Kofi G,"['2', '2 (1/1)', '-', '-', '-']","['2', '2 (1/1)', '-', '-', '-']",True
+Chain enders,Chains ended by James,"['7', '6 (5/1)', '-', '1', '-']","['7', '6 (5/1)', '-', '1', '-']",True
+Chain enders,Chains ended by Charlie,"['7', '5 (4/1)', '1', '1', '-']","['7', '5 (4/1)', '1', '1', '-']",True
+Chain enders,Chains ended by Dan,"['5', '4 (3/1)', '1', '-', '-']","['5', '4 (3/1)', '1', '-', '-']",True
+Chain enders,Chains ended by Sam,"['11', '4 (4/0)', '4', '1', '2']","['11', '4 (4/0)', '4', '1', '2']",True
+Chain enders,Chains ended by Azer,"['12', '7 (6/1)', '5', '-', '-']","['12', '7 (6/1)', '5', '-', '-']",True
+Chain enders,Chains ended by Charles,"['3', '3 (3/0)', '-', '-', '-']","['3', '3 (3/0)', '-', '-', '-']",True
+Chain enders,Chains ended by Sam W,"['17', '9 (7/2)', '6', '-', '2']","['17', '9 (7/2)', '6', '-', '2']",True
+Chain enders,Chains ended: all players,"['96', '66 (51/15)', '21', '5', '4']","['96', '66 (51/15)', '21', '5', '4']",True
+Chain enders,enders are listed from most to fewest chains,True,True,True
+Key passes,Key pass #1 3:18 Charlie,"['1', '3:18', '1st', '7 Charlie', 'Ruaridh', 'Off target', '7']","['1', '3:18', '1st', '7 Charlie', 'Ruaridh', 'Off target', '7']",True
+Key passes,Key pass #2 15:56 Dan,"['2', '15:56', '1st', '8 Dan', 'Ruaridh', 'On target', '3']","['2', '15:56', '1st', '8 Dan', 'Ruaridh', 'On target', '3']",True
+Key passes,Key pass #3 45:47 Charlie,"['3', '45:47', '1st', '7 Charlie', 'Sam', 'On target', '1']","['3', '45:47', '1st', '7 Charlie', 'Sam', 'On target', '1']",True
+Key passes,Key pass #4 53:31 Azer,"['4', '53:31', '2nd', '11 Azer', 'Sam W', 'Goal', '3']","['4', '53:31', '2nd', '11 Azer', 'Sam W', 'Goal', '3']",True
+Key passes,Key pass #5 54:38 Sam,"['5', '54:38', '2nd', '9 Sam', 'James', 'Not recorded', '1']","['5', '54:38', '2nd', '9 Sam', 'James', 'Not recorded', '1']",True
+Key passes,Key pass #6 61:15 Charlie,"['6', '61:15', '2nd', '7 Charlie', 'Sam', 'Goal', '2']","['6', '61:15', '2nd', '7 Charlie', 'Sam', 'Goal', '2']",True
+Key passes,Key pass #7 81:51 Isiah,"['7', '81:51', '2nd', '2 Isiah', 'Sam W', 'Goal', '9']","['7', '81:51', '2nd', '2 Isiah', 'Sam W', 'Goal', '9']",True
+Key passes,Key pass #8 83:51 Oli,"['8', '83:51', '2nd', '13 Oli', 'Sam', 'Goal', '2']","['8', '83:51', '2nd', '13 Oli', 'Sam', 'Goal', '2']",True
+Key passes,Key pass #9 90:49 Sam,"['9', '90:49', '2nd', '9 Sam', 'Charlie', 'Blocked', '9']","['9', '90:49', '2nd', '9 Sam', 'Charlie', 'Blocked', '9']",True
+Key passes,Shot list #1: key pass from,Charlie,Charlie,True
+Key passes,Shot list #2: key pass from,-,-,True
+Key passes,Shot list #3: key pass from,-,-,True
+Key passes,Shot list #4: key pass from,Dan,Dan,True
+Key passes,Shot list #5: key pass from,-,-,True
+Key passes,Shot list #6: key pass from,-,-,True
+Key passes,Shot list #7: key pass from,Charlie,Charlie,True
+Key passes,Shot list #8: key pass from,Azer,Azer,True
+Key passes,Shot list #9: key pass from,Sam,Sam,True
+Key passes,Shot list #10: key pass from,Charlie,Charlie,True
+Key passes,Shot list #11: key pass from,Isiah,Isiah,True
+Key passes,Shot list #12: key pass from,Oli,Oli,True
+Key passes,Shot list #13: key pass from,Sam,Sam,True
+Key passes,Shots not from a passing chain (total / 1st / 2nd),"['4', '4', '0']","['4', '4', '0']",True
+Key passes,Key passes (total / 1st / 2nd),"['9', '3', '6']","['9', '3', '6']",True
+Key passes,Assists (total / 1st / 2nd),"['4', '0', '4']","['4', '0', '4']",True
+Key passes,Goals from open play,"['5', '1', '4']","['5', '1', '4']",True
+Key passes,Chances created / converted (overview),"['9/5', '3/1', '6/4']","['9/5', '3/1', '6/4']",True
+Key passes,Assist in the cover goal list matches the passing log,"['Azer', 'Charlie', 'Isiah', 'Oli']","['Charlie', 'Isiah', 'Oli']",False
+Passing combinations,"pairs with 7+ completed passes (who, to whom, total, 1st, 2nd)","[""(('Dan', 'Ruaridh'), ['9', '9', '-'])"", ""(('Isiah', 'Azer'), ['11', '9', '2'])"", ""(('Isiah', 'Kofi G'), ['8', '5', '3'])"", ""(('James', 'Isiah'), ['9', '5', '4'])"", ""(('Kofi G', 'Isiah'), ['12', '10', '2'])"", ""(('Kofi G', 'Ruaridh'), ['8', '5', '3'])"", ""(('Kyle', 'Kofi G'), ['7', '5', '2'])"", ""(('Kyle', 'Ruaridh'), ['7', '4', '3'])"", ""(('Ruaridh', 'Dan'), ['8', '4', '4'])""]","[""(('Dan', 'Ruaridh'), ['9', '9', '-'])"", ""(('Isiah', 'Azer'), ['11', '9', '2'])"", ""(('Isiah', 'Kofi G'), ['8', '5', '3'])"", ""(('James', 'Isiah'), ['9', '5', '4'])"", ""(('Kofi G', 'Isiah'), ['12', '10', '2'])"", ""(('Kofi G', 'Ruaridh'), ['8', '5', '3'])"", ""(('Kyle', 'Kofi G'), ['7', '5', '2'])"", ""(('Kyle', 'Ruaridh'), ['7', '4', '3'])"", ""(('Ruaridh', 'Dan'), ['8', '4', '4'])""]",True
+Passing combinations,combination list is in descending order,True,True,True
+Passing combinations,no other pair has 7+ (the sentence under the table),All pairs with 7 or more completed passes from one player to the other.,All pairs with 7 or more completed passes from one player to the other.,True
+Goalkeeper distribution,GK passes completed / attempted,"['24/26', '16/16', '8/10']","['24/26', '16/16', '8/10']",True
+Goalkeeper distribution,GK pass completion %,"['92%', '100%', '80%']","['92%', '100%', '80%']",True
+Goalkeeper distribution,GK chains started,"['20', '12', '8']","['20', '12', '8']",True
+Goalkeeper distribution,"GK main targets (counts, all three columns)","['7', '7', '4', '5', '4', '4', '3', '2', '2']","['7', '7', '4', '5', '4', '4', '3', '2', '2']",True
+Goalkeeper distribution,"GK main targets (names, ties allowed)","['Ruaridh', 'Kofi G', 'Isiah', 'Kofi G', 'Ruaridh', 'Isiah', 'Ruaridh', 'Kofi G', 'James']","['Ruaridh', 'Kofi G', 'Isiah', 'Kofi G', 'Ruaridh', 'Isiah', 'Ruaridh', 'Kofi G', 'James']",True
+Maps: shots,"1st half shot markers, marker + label (player, time, outcome, x, y)",14 markers,14 expected,True
+Maps: shots,1st half map heading,"('7', '&#8594;')","('7', '&#8594;')",True
+Maps: shots,1st half map summary line,"('1', '3', '3', '0')","('1', '3', '3', '0')",True
+Maps: shots,"2nd half shot markers, marker + label (player, time, outcome, x, y)",12 markers,12 expected,True
+Maps: shots,2nd half map heading,"('6', '&#8592;')","('6', '&#8592;')",True
+Maps: shots,2nd half map summary line,"('4', '0', '0', '1')","('4', '0', '0', '1')",True
+Maps: shots,shot heat map dots (all shots),13 markers,13 expected,True
+Maps: interceptions,"1st half interception markers (number in time order, player, time, x, y)",20 markers,20 expected,True
+Maps: interceptions,1st half zone counts HIGH/MID/LOW,"['0', '9', '11']","['0', '9', '11']",True
+Maps: interceptions,1st half heading,"('&#8594;', '20')","('&#8594;', '20')",True
+Maps: interceptions,"2nd half interception markers (number in time order, player, time, x, y)",22 markers,22 expected,True
+Maps: interceptions,2nd half zone counts HIGH/MID/LOW,"['0', '2', '20']","['0', '2', '20']",True
+Maps: interceptions,2nd half heading,"('&#8592;', '22')","('&#8592;', '22')",True
+Maps: duels,"1st half duel markers (number, player, time, type, outcome, x, y)",47 markers,47 expected,True
+Maps: duels,1st half heading,"('47', '31', '16', '30', '17', '&#8594;')","('47', '31', '16', '30', '17', '&#8594;')",True
+Maps: duels,"2nd half duel markers (number, player, time, type, outcome, x, y)",29 markers,29 expected,True
+Maps: duels,2nd half heading,"('29', '10', '19', '24', '5', '&#8592;')","('29', '10', '19', '24', '5', '&#8592;')",True
+Maps: fouls and offsides,1st half foul / offside markers,4 markers,4 expected,True
+Maps: fouls and offsides,1st half heading,"('1', '3', '&#8594;')","('1', '3', '&#8594;')",True
+Maps: fouls and offsides,2nd half foul / offside markers,7 markers,8 expected,False
+Maps: fouls and offsides,2nd half heading,"('2', '5', '&#8592;')","('2', '6', '&#8592;')",False
+Maps: passing zones,1st half pass zone map (completed passes per zone),9 markers,9 expected,True
+Maps: passing zones,1st half pass completion by zone map (completed of attempted),9 markers,9 expected,True
+Maps: passing zones,2nd half pass zone map (completed passes per zone),9 markers,9 expected,True
+Maps: passing zones,2nd half pass completion by zone map (completed of attempted),9 markers,9 expected,True
+Maps: key passes,"1st half key pass markers, marker + label (list number, passer, shooter, time, outcome)",6 markers,6 expected,True
+Maps: key passes,"2nd half key pass markers, marker + label (list number, passer, shooter, time, outcome)",12 markers,12 expected,True
+Maps: missed passes,"1st half missed pass markers: set of (player, chain end, reason)","['Azer, chain ending 20:17: intercepted', 'Azer, chain ending 20:35: out', 'Azer, chain ending 40:25: intercepted', 'Azer, chain ending 5:11: intercepted', 'Azer, chain ending 6:04: intercepted', 'Charles, chain ending 0:38: intercepted', 'Charles, chain ending 24:56: intercepted', 'Charles, chain ending 26:41: intercepted', 'Charlie, chain ending 5:41: intercepted', 'Dan, chain ending 23:15: out', 'Dan, chain ending 29:02: intercepted', 'Dan, chain ending 44:49: intercepted', 'Isiah, chain ending 22:13: intercepted', 'Isiah, chain ending 30:42: intercepted', 'James, chain ending 2:23: out', 'James, chain ending 31:14: intercepted', 'Ruaridh, chain ending 13:31: intercepted', 'Ruaridh, chain ending 17:47: out', 'Ruaridh, chain ending 1:24: out', 'Ruaridh, chain ending 21:52: intercepted', 'Ruaridh, chain ending 30:07: intercepted', 'Ruaridh, chain ending 33:56: intercepted', 'Ruaridh, chain ending 36:52: intercepted', 'Ruaridh, chain ending 40:07: intercepted', 'Ruaridh, chain ending 43:02: intercepted', 'Ruaridh, chain ending 44:07: out', 'Ruaridh, chain ending 9:05: intercepted', 'Sam W, chain ending 12:11: intercepted', 'Sam W, chain ending 1:06: intercepted', 'Sam W, chain ending 27:56: out', 'Sam W, chain ending 34:48: intercepted', 'Sam, chain ending 12:45: intercepted', 'Sam, chain ending 18:32: intercepted']","['Azer, chain ending 20:17: intercepted', 'Azer, chain ending 20:35: out', 'Azer, chain ending 40:25: intercepted', 'Azer, chain ending 5:11: intercepted', 'Azer, chain ending 6:04: intercepted', 'Charles, chain ending 0:38: intercepted', 'Charles, chain ending 24:56: intercepted', 'Charles, chain ending 26:41: intercepted', 'Charlie, chain ending 5:41: intercepted', 'Dan, chain ending 23:15: out', 'Dan, chain ending 29:02: intercepted', 'Dan, chain ending 44:49: intercepted', 'Isiah, chain ending 22:13: intercepted', 'Isiah, chain ending 30:42: intercepted', 'James, chain ending 2:23: out', 'James, chain ending 31:14: intercepted', 'Ruaridh, chain ending 13:31: intercepted', 'Ruaridh, chain ending 17:47: out', 'Ruaridh, chain ending 1:24: out', 'Ruaridh, chain ending 21:52: intercepted', 'Ruaridh, chain ending 30:07: intercepted', 'Ruaridh, chain ending 33:56: intercepted', 'Ruaridh, chain ending 36:52: intercepted', 'Ruaridh, chain ending 40:07: intercepted', 'Ruaridh, chain ending 43:02: intercepted', 'Ruaridh, chain ending 44:07: out', 'Ruaridh, chain ending 9:05: intercepted', 'Sam W, chain ending 12:11: intercepted', 'Sam W, chain ending 1:06: intercepted', 'Sam W, chain ending 27:56: out', 'Sam W, chain ending 34:48: intercepted', 'Sam, chain ending 12:45: intercepted', 'Sam, chain ending 18:32: intercepted']",True
+Maps: missed passes,1st half missed by third (attacking / middle / own),"['9', '15', '9']","['9', '15', '9']",True
+Maps: missed passes,"2nd half missed pass markers: set of (player, chain end, reason)","['Azer, chain ending 54:32: intercepted', 'Azer, chain ending 57:34: intercepted', 'Charlie, chain ending 55:30: out', 'Charlie, chain ending 71:11: intercepted', 'Charlie, chain ending 71:47: intercepted', 'Charlie, chain ending 78:01: intercepted', 'Dan, chain ending 59:17: intercepted', 'Isiah, chain ending 49:38: intercepted', 'Isiah, chain ending 50:35: intercepted', 'Isiah, chain ending 74:01: intercepted', 'James, chain ending 61:05: intercepted', 'James, chain ending 72:32: intercepted', 'James, chain ending 79:11: intercepted', 'James, chain ending 80:00: intercepted', 'Kofi G, chain ending 51:14: out', 'Kofi G, chain ending 67:16: intercepted', 'Kyle, chain ending 65:14: intercepted', 'Kyle, chain ending 77:05: intercepted', 'Ruaridh, chain ending 46:58: out', 'Ruaridh, chain ending 48:04: out', 'Ruaridh, chain ending 59:29: intercepted', 'Ruaridh, chain ending 64:12: intercepted', 'Ruaridh, chain ending 80:37: out', 'Ruaridh, chain ending 92:05: out', 'Sam W, chain ending 62:52: intercepted', 'Sam W, chain ending 67:44: intercepted', 'Sam W, chain ending 74:31: intercepted', 'Sam W, chain ending 75:43: out', 'Sam W, chain ending 85:30: intercepted', 'Sam, chain ending 49:03: intercepted', 'Sam, chain ending 74:41: intercepted', 'Tom, chain ending 75:00: out', 'Tom, chain ending 89:17: intercepted']","['Azer, chain ending 54:32: intercepted', 'Azer, chain ending 57:34: intercepted', 'Charlie, chain ending 55:30: out', 'Charlie, chain ending 71:11: intercepted', 'Charlie, chain ending 71:47: intercepted', 'Charlie, chain ending 78:01: intercepted', 'Dan, chain ending 59:17: intercepted', 'Isiah, chain ending 49:38: intercepted', 'Isiah, chain ending 50:35: intercepted', 'Isiah, chain ending 74:01: intercepted', 'James, chain ending 61:05: intercepted', 'James, chain ending 72:32: intercepted', 'James, chain ending 79:11: intercepted', 'James, chain ending 80:00: intercepted', 'Kofi G, chain ending 51:14: out', 'Kofi G, chain ending 67:16: intercepted', 'Kyle, chain ending 65:14: intercepted', 'Kyle, chain ending 77:05: intercepted', 'Ruaridh, chain ending 46:58: out', 'Ruaridh, chain ending 48:04: out', 'Ruaridh, chain ending 59:29: intercepted', 'Ruaridh, chain ending 64:12: intercepted', 'Ruaridh, chain ending 80:37: out', 'Ruaridh, chain ending 92:05: out', 'Sam W, chain ending 62:52: intercepted', 'Sam W, chain ending 67:44: intercepted', 'Sam W, chain ending 74:31: intercepted', 'Sam W, chain ending 75:43: out', 'Sam W, chain ending 85:30: intercepted', 'Sam, chain ending 49:03: intercepted', 'Sam, chain ending 74:41: intercepted', 'Tom, chain ending 75:00: out', 'Tom, chain ending 89:17: intercepted']",True
+Maps: missed passes,2nd half missed by third (attacking / middle / own),"['4', '19', '10']","['4', '19', '10']",True
+Maps: chain starts,"1st half chain start markers (starter, completed passes, end time, outcome)",57 markers,57 expected,True
+Maps: chain starts,"1st half chains started by third (attacking / middle / own), chains and to shot","['(7, 1)', '(21, 2)', '(29, 0)']","['(7, 1)', '(21, 2)', '(29, 0)']",True
+Maps: chain starts,"2nd half chain start markers (starter, completed passes, end time, outcome)",50 markers,50 expected,True
+Maps: chain starts,"2nd half chains started by third (attacking / middle / own), chains and to shot","['(4, 2)', '(20, 1)', '(26, 3)']","['(4, 2)', '(20, 1)', '(26, 3)']",True
+Maps: pass heat map and pass network,"1st half pass heat map dots (completed passes: player, chain end, x, y)",219 markers,219 expected,True
+Maps: pass heat map and pass network,1st half heat map heading,"('219', '&#8594;')","('219', '&#8594;')",True
+Maps: pass heat map and pass network,1st half network lines (pairs with 2+ completed passes),"['Azer - Charlie: 2 passes', 'Azer - Dan: 9 passes', 'Azer - Isiah: 13 passes', 'Azer - James: 6 passes', 'Azer - Kofi G: 3 passes', 'Azer - Sam: 3 passes', 'Charles - Charlie: 2 passes', 'Charles - Dan: 6 passes', 'Charles - Ruaridh: 10 passes', 'Charles - Sam W: 5 passes', 'Charles - Sam: 2 passes', 'Charlie - Dan: 4 passes', 'Charlie - Isiah: 2 passes', 'Charlie - Ruaridh: 3 passes', 'Charlie - Sam W: 2 passes', 'Charlie - Sam: 4 passes', 'Dan - Isiah: 9 passes', 'Dan - James: 8 passes', 'Dan - Kofi G: 7 passes', 'Dan - Ruaridh: 13 passes', 'Dan - Sam W: 5 passes', 'Dan - Sam: 3 passes', 'Isiah - James: 9 passes', 'Isiah - Kofi G: 15 passes', 'Isiah - Kyle: 6 passes', 'Isiah - Ruaridh: 3 passes', 'Isiah - Sam: 2 passes', 'James - Kofi G: 4 passes', 'James - Ruaridh: 3 passes', 'James - Sam W: 4 passes', 'James - Sam: 3 passes', 'Kofi G - Kyle: 6 passes', 'Kofi G - Ruaridh: 9 passes', 'Kyle - Ruaridh: 5 passes', 'Ruaridh - Sam W: 4 passes', 'Ruaridh - Sam: 4 passes', 'Sam - Sam W: 2 passes']","['Azer - Charlie: 2 passes', 'Azer - Dan: 9 passes', 'Azer - Isiah: 13 passes', 'Azer - James: 6 passes', 'Azer - Kofi G: 3 passes', 'Azer - Sam: 3 passes', 'Charles - Charlie: 2 passes', 'Charles - Dan: 6 passes', 'Charles - Ruaridh: 10 passes', 'Charles - Sam W: 5 passes', 'Charles - Sam: 2 passes', 'Charlie - Dan: 4 passes', 'Charlie - Isiah: 2 passes', 'Charlie - Ruaridh: 3 passes', 'Charlie - Sam W: 2 passes', 'Charlie - Sam: 4 passes', 'Dan - Isiah: 9 passes', 'Dan - James: 8 passes', 'Dan - Kofi G: 7 passes', 'Dan - Ruaridh: 13 passes', 'Dan - Sam W: 5 passes', 'Dan - Sam: 3 passes', 'Isiah - James: 9 passes', 'Isiah - Kofi G: 15 passes', 'Isiah - Kyle: 6 passes', 'Isiah - Ruaridh: 3 passes', 'Isiah - Sam: 2 passes', 'James - Kofi G: 4 passes', 'James - Ruaridh: 3 passes', 'James - Sam W: 4 passes', 'James - Sam: 3 passes', 'Kofi G - Kyle: 6 passes', 'Kofi G - Ruaridh: 9 passes', 'Kyle - Ruaridh: 5 passes', 'Ruaridh - Sam W: 4 passes', 'Ruaridh - Sam: 4 passes', 'Sam - Sam W: 2 passes']",True
+Maps: pass heat map and pass network,"1st half network nodes (completed passes made, average position)","['Azer: 17 passes, average pitch_x 0.5843, pitch_y 0.7178', 'Charles: 13 passes, average pitch_x 0.5423, pitch_y 0.2135', 'Charlie: 12 passes, average pitch_x 0.5620, pitch_y 0.5014', 'Dan: 36 passes, average pitch_x 0.4422, pitch_y 0.4969', 'Isiah: 29 passes, average pitch_x 0.3554, pitch_y 0.7820', 'James: 22 passes, average pitch_x 0.4388, pitch_y 0.5933', 'Kofi G: 28 passes, average pitch_x 0.2714, pitch_y 0.6113', 'Kyle: 16 passes, average pitch_x 0.1335, pitch_y 0.5090', 'Ruaridh: 26 passes, average pitch_x 0.3789, pitch_y 0.2903', 'Sam W: 9 passes, average pitch_x 0.5868, pitch_y 0.2740', 'Sam: 11 passes, average pitch_x 0.5535, pitch_y 0.4228']","['Azer: 17 passes, average pitch_x 0.5843, pitch_y 0.7178', 'Charles: 13 passes, average pitch_x 0.5423, pitch_y 0.2135', 'Charlie: 12 passes, average pitch_x 0.5620, pitch_y 0.5014', 'Dan: 36 passes, average pitch_x 0.4422, pitch_y 0.4969', 'Isiah: 29 passes, average pitch_x 0.3554, pitch_y 0.7820', 'James: 22 passes, average pitch_x 0.4388, pitch_y 0.5933', 'Kofi G: 28 passes, average pitch_x 0.2714, pitch_y 0.6113', 'Kyle: 16 passes, average pitch_x 0.1335, pitch_y 0.5090', 'Ruaridh: 26 passes, average pitch_x 0.3789, pitch_y 0.2903', 'Sam W: 9 passes, average pitch_x 0.5868, pitch_y 0.2740', 'Sam: 11 passes, average pitch_x 0.5535, pitch_y 0.4228']",True
+Maps: pass heat map and pass network,"2nd half pass heat map dots (completed passes: player, chain end, x, y)",146 markers,146 expected,True
+Maps: pass heat map and pass network,2nd half heat map heading,"('146', '&#8592;')","('146', '&#8592;')",True
+Maps: pass heat map and pass network,2nd half network lines (pairs with 2+ completed passes),"['Azer - Charlie: 4 passes', 'Azer - Isiah: 4 passes', 'Azer - James: 3 passes', 'Azer - Sam W: 2 passes', 'Azer - Sam: 2 passes', 'Azer - Tom: 2 passes', 'Charlie - Dan: 2 passes', 'Charlie - Isiah: 3 passes', 'Charlie - James: 3 passes', 'Charlie - Oscar Q: 2 passes', 'Charlie - Sam W: 3 passes', 'Charlie - Sam: 5 passes', 'Dan - Isiah: 3 passes', 'Dan - James: 3 passes', 'Dan - Kofi G: 2 passes', 'Dan - Oli: 2 passes', 'Dan - Ruaridh: 4 passes', 'Dan - Sam W: 5 passes', 'Isiah - James: 5 passes', 'Isiah - Kofi G: 5 passes', 'Isiah - Kyle: 2 passes', 'Isiah - Oli: 4 passes', 'Isiah - Oscar Q: 4 passes', 'Isiah - Sam W: 2 passes', 'James - Kofi G: 3 passes', 'James - Kyle: 2 passes', 'James - Oli: 3 passes', 'James - Oscar Q: 6 passes', 'James - Ruaridh: 2 passes', 'James - Sam W: 3 passes', 'James - Sam: 4 passes', 'Kofi G - Kyle: 2 passes', 'Kofi G - Oli: 2 passes', 'Kofi G - Ruaridh: 3 passes', 'Kyle - Ruaridh: 3 passes', 'Oli - Oscar Q: 4 passes', 'Oli - Ruaridh: 3 passes', 'Oli - Sam: 2 passes', 'Sam - Sam W: 3 passes', 'Sam W - Tom: 3 passes']","['Azer - Charlie: 4 passes', 'Azer - Isiah: 4 passes', 'Azer - James: 3 passes', 'Azer - Sam W: 2 passes', 'Azer - Sam: 2 passes', 'Azer - Tom: 2 passes', 'Charlie - Dan: 2 passes', 'Charlie - Isiah: 3 passes', 'Charlie - James: 3 passes', 'Charlie - Oscar Q: 2 passes', 'Charlie - Sam W: 3 passes', 'Charlie - Sam: 5 passes', 'Dan - Isiah: 3 passes', 'Dan - James: 3 passes', 'Dan - Kofi G: 2 passes', 'Dan - Oli: 2 passes', 'Dan - Ruaridh: 4 passes', 'Dan - Sam W: 5 passes', 'Isiah - James: 5 passes', 'Isiah - Kofi G: 5 passes', 'Isiah - Kyle: 2 passes', 'Isiah - Oli: 4 passes', 'Isiah - Oscar Q: 4 passes', 'Isiah - Sam W: 2 passes', 'James - Kofi G: 3 passes', 'James - Kyle: 2 passes', 'James - Oli: 3 passes', 'James - Oscar Q: 6 passes', 'James - Ruaridh: 2 passes', 'James - Sam W: 3 passes', 'James - Sam: 4 passes', 'Kofi G - Kyle: 2 passes', 'Kofi G - Oli: 2 passes', 'Kofi G - Ruaridh: 3 passes', 'Kyle - Ruaridh: 3 passes', 'Oli - Oscar Q: 4 passes', 'Oli - Ruaridh: 3 passes', 'Oli - Sam: 2 passes', 'Sam - Sam W: 3 passes', 'Sam W - Tom: 3 passes']",True
+Maps: pass heat map and pass network,"2nd half network nodes (completed passes made, average position)","['Azer: 9 passes, average pitch_x 0.3732, pitch_y 0.1961', 'Charlie: 10 passes, average pitch_x 0.4905, pitch_y 0.2586', 'Dan: 12 passes, average pitch_x 0.5467, pitch_y 0.5087', 'Isiah: 17 passes, average pitch_x 0.7043, pitch_y 0.2545', 'James: 20 passes, average pitch_x 0.5856, pitch_y 0.3937', 'Kofi G: 14 passes, average pitch_x 0.6968, pitch_y 0.5269', 'Kyle: 8 passes, average pitch_x 0.8398, pitch_y 0.4639', 'Oli: 12 passes, average pitch_x 0.6449, pitch_y 0.4188', 'Oscar Q: 10 passes, average pitch_x 0.7290, pitch_y 0.1843', 'Ruaridh: 9 passes, average pitch_x 0.6653, pitch_y 0.6241', 'Sam W: 11 passes, average pitch_x 0.4383, pitch_y 0.6098', 'Sam: 10 passes, average pitch_x 0.3737, pitch_y 0.4954', 'Tom: 4 passes, average pitch_x 0.5534, pitch_y 0.6495']","['Azer: 9 passes, average pitch_x 0.3732, pitch_y 0.1961', 'Charlie: 10 passes, average pitch_x 0.4905, pitch_y 0.2586', 'Dan: 12 passes, average pitch_x 0.5467, pitch_y 0.5087', 'Isiah: 17 passes, average pitch_x 0.7043, pitch_y 0.2545', 'James: 20 passes, average pitch_x 0.5856, pitch_y 0.3937', 'Kofi G: 14 passes, average pitch_x 0.6968, pitch_y 0.5269', 'Kyle: 8 passes, average pitch_x 0.8398, pitch_y 0.4639', 'Oli: 12 passes, average pitch_x 0.6449, pitch_y 0.4188', 'Oscar Q: 10 passes, average pitch_x 0.7290, pitch_y 0.1843', 'Ruaridh: 9 passes, average pitch_x 0.6653, pitch_y 0.6241', 'Sam W: 11 passes, average pitch_x 0.4383, pitch_y 0.6098', 'Sam: 10 passes, average pitch_x 0.3737, pitch_y 0.4954', 'Tom: 4 passes, average pitch_x 0.5534, pitch_y 0.6495']",True
+Maps: longest chains,"1st half longest chain (15 completed passes, ended 10:39): pass order, player, x, y",15 markers,15 expected,True
+Maps: longest chains,"1st half longest move ending in a shot (7 completed passes, ended 3:18)",7 markers,7 expected,True
+Maps: longest chains,"2nd half longest chain (16 completed passes, ended 48:04): pass order, player, x, y",17 markers,17 expected,True
+Maps: longest chains,"2nd half longest move ending in a shot (9 completed passes, ended 81:51)",9 markers,9 expected,True
+Maps: player pass maps,dots on all player maps = passes attempted (429),431,431,True
+Maps: player pass maps,Kyle: completed/attempted label,True,True,True
+Maps: player pass maps,Isiah: completed/attempted label,True,True,True
+Maps: player pass maps,Tom: completed/attempted label,True,True,True
+Maps: player pass maps,Ruaridh: completed/attempted label,True,True,True
+Maps: player pass maps,Kofi G: completed/attempted label,True,True,True
+Maps: player pass maps,James: completed/attempted label,True,True,True
+Maps: player pass maps,Charlie: completed/attempted label,True,True,True
+Maps: player pass maps,Dan: completed/attempted label,True,True,True
+Maps: player pass maps,Sam: completed/attempted label,True,True,True
+Maps: player pass maps,Azer: completed/attempted label,True,True,True
+Maps: player pass maps,Charles: completed/attempted label,True,True,True
+Maps: player pass maps,Oli: completed/attempted label,True,True,True
+Maps: player pass maps,Sam W: completed/attempted label,True,True,True
+Maps: player pass maps,Oscar Q: completed/attempted label,True,True,True
+Charts,chart_possession.png: plotted value per 15-minute window,"[70.0, 62.0, 59.0, 64.0, 54.0, 43.0]","[70.0, 62.0, 59.0, 64.0, 54.0, 43.0]",True
+Charts,chart_possession.png: labels above the points,"['70%', '62%', '59%', '64%', '54%', '43%']","['70%', '62%', '59%', '64%', '54%', '43%']",True
+Charts,chart_possession.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_shots.png: plotted value per 15-minute window,"[2.0, 4.0, 1.0, 2.0, 1.0, 3.0]","[2.0, 4.0, 1.0, 2.0, 1.0, 3.0]",True
+Charts,chart_shots.png: labels above the points,"['2', '4', '1', '2', '1', '3']","['2', '4', '1', '2', '1', '3']",True
+Charts,chart_shots.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_chances.png: plotted value per 15-minute window,"[1.0, 1.0, 1.0, 2.0, 1.0, 3.0]","[1.0, 1.0, 1.0, 2.0, 1.0, 3.0]",True
+Charts,chart_chances.png: labels above the points,"['1', '1', '1', '2', '1', '3']","['1', '1', '1', '2', '1', '3']",True
+Charts,chart_chances.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_duels_won.png: plotted value per 15-minute window,"[58.0, 67.0, 65.0, 78.0, 100.0, 75.0]","[58.0, 67.0, 65.0, 78.0, 100.0, 75.0]",True
+Charts,chart_duels_won.png: labels above the points,"['58%', '67%', '65%', '78%', '100%', '75%']","['58%', '67%', '65%', '78%', '100%', '75%']",True
+Charts,chart_duels_won.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_interceptions.png: plotted value per 15-minute window,"[10.0, 6.0, 4.0, 5.0, 10.0, 7.0]","[10.0, 6.0, 4.0, 5.0, 10.0, 7.0]",True
+Charts,chart_interceptions.png: labels above the points,"['10', '6', '4', '5', '10', '7']","['10', '6', '4', '5', '10', '7']",True
+Charts,chart_interceptions.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_chains_per_period.png: plotted value per 15-minute window,"[19.0, 19.0, 19.0, 16.0, 17.0, 17.0]","[19.0, 19.0, 19.0, 16.0, 17.0, 17.0]",True
+Charts,chart_chains_per_period.png: labels above the points,"['19', '19', '19', '16', '17', '17']","['19', '19', '19', '16', '17', '17']",True
+Charts,chart_chains_per_period.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_completion_per_period.png: plotted value per 15-minute window,"[89.0, 86.0, 85.0, 83.0, 77.0, 83.0]","[89.0, 86.0, 85.0, 83.0, 77.0, 83.0]",True
+Charts,chart_completion_per_period.png: labels above the points,"['89%', '86%', '85%', '83%', '77%', '83%']","['89%', '86%', '85%', '83%', '77%', '83%']",True
+Charts,chart_completion_per_period.png: x-axis window names,"['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']","['1-15', '16-30', '31-45+', '45-60', '61-75', '76-94+']",True
+Charts,chart_passes_per_period: completed in own half,"[58.0, 50.0, 43.0, 29.0, 34.0, 45.0]","[58.0, 50.0, 43.0, 29.0, 34.0, 45.0]",True
+Charts,chart_passes_per_period: completed in opposition half,"[30.0, 18.0, 20.0, 26.0, 7.0, 5.0]","[30.0, 18.0, 20.0, 26.0, 7.0, 5.0]",True
+Charts,chart_passes_per_period: not completed,"[11.0, 11.0, 11.0, 11.0, 12.0, 10.0]","[11.0, 11.0, 11.0, 11.0, 12.0, 10.0]",True
+Charts,chart_passes_per_period: bar totals (passes attempted) appear as labels,True,True,True
+Charts,chart_missed_reasons: intercepted,"[9.0, 7.0, 10.0, 7.0, 12.0, 6.0]","[9.0, 7.0, 10.0, 7.0, 12.0, 6.0]",True
+Charts,chart_missed_reasons: went out,"[2.0, 4.0, 1.0, 4.0, 0.0, 4.0]","[2.0, 4.0, 1.0, 4.0, 0.0, 4.0]",True
+Charts,"chart_shot_accumulation: all shots (x = minute of each shot, then match end)","[0.0, 3.283333333333333, 14.9, 15.933333333333334, 15.933333333333334, 25.866666666666667, 27.95, 45.8, 53.5, 54.63333333333333, 61.25, 81.86666666666666, 83.83333333333333, 90.76666666666667, 94.35]","[0.0, 3.283333333333333, 14.9, 15.933333333333334, 15.933333333333334, 25.866666666666667, 27.95, 45.8, 53.5, 54.63333333333333, 61.25, 81.86666666666666, 83.83333333333333, 90.76666666666667, 94.35]",True
+Charts,chart_shot_accumulation: all shots (running total),"[0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 13.0]","[0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 13.0]",True
+Charts,chart_shot_accumulation: shots on target (running total),"[0.0, 0.0, 0.0, 1.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 6.0, 7.0, 8.0, 8.0, 8.0]","[0.0, 0.0, 0.0, 1.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 6.0, 7.0, 8.0, 8.0, 8.0]",True
+Charts,chart_shot_accumulation: goal markers (minute),"[15.933333333333334, 53.5, 61.25, 81.86666666666666, 83.83333333333333]","[15.933333333333334, 53.5, 61.25, 81.86666666666666, 83.83333333333333]",True
+Charts,chart_shot_accumulation: goal markers (running total of shots at the goal),"[4.0, 8.0, 10.0, 11.0, 12.0]","[4.0, 8.0, 10.0, 11.0, 12.0]",True
+Charts,"chart_chain_timeline: Missed pass chains (minute the chain ended, completed passes)","['[0.633333, 2.0]', '[1.1, 8.0]', '[1.4, 4.0]', '[2.383333, 8.0]', '[5.183333, 2.0]', '[5.683333, 2.0]', '[6.066667, 3.0]', '[9.083333, 1.0]', '[12.183333, 1.0]', '[12.75, 2.0]', '[13.516667, 0.35]', '[17.783333, 4.0]', '[18.533333, 1.0]', '[20.283333, 7.0]', '[20.583333, 2.0]', '[21.866667, 2.0]', '[22.216667, 5.0]', '[23.25, 8.0]', '[24.933333, 7.0]', '[26.683333, 4.0]', '[27.933333, 2.0]', '[29.033333, 3.0]', '[30.116667, 5.0]', '[30.7, 5.0]', '[31.233333, 4.0]', '[33.933333, 2.0]', '[34.8, 0.35]', '[36.866667, 1.0]', '[40.116667, 2.0]', '[40.416667, 2.0]', '[43.033333, 0.35]', '[44.116667, 7.0]', '[44.816667, 4.0]', '[46.966667, 3.0]', '[48.066667, 16.0]', '[49.05, 2.0]', '[49.633333, 1.0]', '[50.583333, 4.0]', '[51.233333, 0.35]', '[54.533333, 1.0]', '[55.5, 3.0]', '[57.566667, 2.0]', '[59.283333, 2.0]', '[59.483333, 1.0]', '[61.083333, 0.35]', '[62.866667, 1.0]', '[64.2, 1.0]', '[65.233333, 6.0]', '[67.266667, 0.35]', '[67.733333, 3.0]', '[71.183333, 1.0]', '[71.783333, 2.0]', '[72.533333, 4.0]', '[74.016667, 11.0]', '[74.516667, 0.35]', '[74.683333, 0.35]', '[75.0, 0.35]', '[75.716667, 3.0]', '[77.083333, 0.35]', '[78.016667, 1.0]', '[79.183333, 1.0]', '[80.0, 0.35]', '[80.616667, 1.0]', '[85.5, 1.0]', '[89.283333, 8.0]', '[92.083333, 0.35]']","['[0.633333, 2.0]', '[1.1, 8.0]', '[1.4, 4.0]', '[2.383333, 8.0]', '[5.183333, 2.0]', '[5.683333, 2.0]', '[6.066667, 3.0]', '[9.083333, 1.0]', '[12.183333, 1.0]', '[12.75, 2.0]', '[13.516667, 0.35]', '[17.783333, 4.0]', '[18.533333, 1.0]', '[20.283333, 7.0]', '[20.583333, 2.0]', '[21.866667, 2.0]', '[22.216667, 5.0]', '[23.25, 8.0]', '[24.933333, 7.0]', '[26.683333, 4.0]', '[27.933333, 2.0]', '[29.033333, 3.0]', '[30.116667, 5.0]', '[30.7, 5.0]', '[31.233333, 4.0]', '[33.933333, 2.0]', '[34.8, 0.35]', '[36.866667, 1.0]', '[40.116667, 2.0]', '[40.416667, 2.0]', '[43.033333, 0.35]', '[44.116667, 7.0]', '[44.816667, 4.0]', '[46.966667, 3.0]', '[48.066667, 16.0]', '[49.05, 2.0]', '[49.633333, 1.0]', '[50.583333, 4.0]', '[51.233333, 0.35]', '[54.533333, 1.0]', '[55.5, 3.0]', '[57.566667, 2.0]', '[59.283333, 2.0]', '[59.483333, 1.0]', '[61.083333, 0.35]', '[62.866667, 1.0]', '[64.2, 1.0]', '[65.233333, 6.0]', '[67.266667, 0.35]', '[67.733333, 3.0]', '[71.183333, 1.0]', '[71.783333, 2.0]', '[72.533333, 4.0]', '[74.016667, 11.0]', '[74.516667, 0.35]', '[74.683333, 0.35]', '[75.0, 0.35]', '[75.716667, 3.0]', '[77.083333, 0.35]', '[78.016667, 1.0]', '[79.183333, 1.0]', '[80.0, 0.35]', '[80.616667, 1.0]', '[85.5, 1.0]', '[89.283333, 8.0]', '[92.083333, 0.35]']",True
+Charts,"chart_chain_timeline: Ball lost chains (minute the chain ended, completed passes)","['[9.316667, 3.0]', '[11.45, 8.0]', '[12.366667, 1.0]', '[15.566667, 4.0]', '[19.166667, 6.0]', '[24.15, 4.0]', '[27.0, 1.0]', '[27.1, 1.0]', '[29.166667, 1.0]', '[33.516667, 1.0]', '[34.983333, 3.0]', '[37.316667, 4.0]', '[41.883333, 3.0]', '[43.5, 8.0]', '[46.233333, 4.0]', '[53.4, 6.0]', '[71.066667, 2.0]', '[72.066667, 1.0]', '[73.033333, 1.0]', '[79.95, 2.0]', '[90.083333, 8.0]', '[92.383333, 1.0]']","['[9.316667, 3.0]', '[11.45, 8.0]', '[12.366667, 1.0]', '[15.566667, 4.0]', '[19.166667, 6.0]', '[24.15, 4.0]', '[27.0, 1.0]', '[27.1, 1.0]', '[29.166667, 1.0]', '[33.516667, 1.0]', '[34.983333, 3.0]', '[37.316667, 4.0]', '[41.883333, 3.0]', '[43.5, 8.0]', '[46.233333, 4.0]', '[53.4, 6.0]', '[71.066667, 2.0]', '[72.066667, 1.0]', '[73.033333, 1.0]', '[79.95, 2.0]', '[90.083333, 8.0]', '[92.383333, 1.0]']",True
+Charts,"chart_chain_timeline: Out / stoppage chains (minute the chain ended, completed passes)","['[6.566667, 6.0]', '[7.616667, 8.0]', '[10.65, 15.0]', '[14.2, 7.0]', '[25.183333, 3.0]', '[39.833333, 9.0]', '[45.066667, 2.0]', '[57.216667, 6.0]', '[70.6, 6.0]', '[92.7, 4.0]']","['[6.566667, 6.0]', '[7.616667, 8.0]', '[10.65, 15.0]', '[14.2, 7.0]', '[25.183333, 3.0]', '[39.833333, 9.0]', '[45.066667, 2.0]', '[57.216667, 6.0]', '[70.6, 6.0]', '[92.7, 4.0]']",True
+Charts,"chart_chain_timeline: Shot chains (minute the chain ended, completed passes)","['[3.3, 7.0]', '[15.933333, 3.0]', '[45.783333, 1.0]', '[54.633333, 1.0]', '[90.816667, 9.0]']","['[3.3, 7.0]', '[15.933333, 3.0]', '[45.783333, 1.0]', '[54.633333, 1.0]', '[90.816667, 9.0]']",True
+Charts,"chart_chain_timeline: Goal chains (minute the chain ended, completed passes)","['[53.516667, 3.0]', '[61.25, 2.0]', '[81.85, 9.0]', '[83.85, 2.0]']","['[53.516667, 3.0]', '[61.25, 2.0]', '[81.85, 9.0]', '[83.85, 2.0]']",True
+Charts,chart_chain_length_outcomes: Shot/goal per length bucket,"[0.0, 2.0, 2.0, 2.0, 0.0, 3.0, 0.0]","[0.0, 2.0, 2.0, 2.0, 0.0, 3.0, 0.0]",True
+Charts,chart_chain_length_outcomes: Ball lost per length bucket,"[0.0, 8.0, 2.0, 7.0, 2.0, 3.0, 0.0]","[0.0, 8.0, 2.0, 7.0, 2.0, 3.0, 0.0]",True
+Charts,chart_chain_length_outcomes: Missed pass per length bucket,"[12.0, 14.0, 14.0, 13.0, 4.0, 7.0, 2.0]","[12.0, 14.0, 14.0, 13.0, 4.0, 7.0, 2.0]",True
+Charts,chart_chain_length_outcomes: Out/stoppage per length bucket,"[0.0, 0.0, 1.0, 2.0, 3.0, 3.0, 1.0]","[0.0, 0.0, 1.0, 2.0, 3.0, 3.0, 1.0]",True
+Charts,"chart_chain_length_outcomes: ""N chains / M to a shot"" labels","['12 chains 0 to a shot', '24 chains 2 to a shot', '19 chains 2 to a shot', '24 chains 2 to a shot', '9 chains 0 to a shot', '16 chains 3 to a shot', '3 chains 0 to a shot']","['12 chains 0 to a shot', '24 chains 2 to a shot', '19 chains 2 to a shot', '24 chains 2 to a shot', '9 chains 0 to a shot', '16 chains 3 to a shot', '3 chains 0 to a shot']",True
+Charts,chart_player_passes: completed per player,"[4.0, 10.0, 12.0, 13.0, 21.0, 24.0, 22.0, 20.0, 26.0, 42.0, 42.0, 46.0, 48.0, 35.0]","[4.0, 10.0, 12.0, 13.0, 21.0, 24.0, 22.0, 20.0, 26.0, 42.0, 42.0, 46.0, 48.0, 35.0]",True
+Charts,chart_player_passes: not completed per player,"[2.0, 0.0, 0.0, 3.0, 4.0, 2.0, 5.0, 9.0, 7.0, 2.0, 6.0, 5.0, 4.0, 17.0]","[2.0, 0.0, 0.0, 3.0, 4.0, 2.0, 5.0, 9.0, 7.0, 2.0, 6.0, 5.0, 4.0, 17.0]",True
+Charts,"chart_player_passes: labels (completed/attempted, %)","['4/6 67%', '10/10 100%', '12/12 100%', '13/16 81%', '21/25 84%', '24/26 92%', '22/27 81%', '20/29 69%', '26/33 79%', '42/44 95%', '42/48 88%', '46/51 90%', '48/52 92%', '35/52 67%']","['4/6 67%', '10/10 100%', '12/12 100%', '13/16 81%', '21/25 84%', '24/26 92%', '22/27 81%', '20/29 69%', '26/33 79%', '42/44 95%', '42/48 88%', '46/51 90%', '48/52 92%', '35/52 67%']",True
+Charts,"chart_player_passes: player names (shirt, name)","['3 Tom', '15 Oscar Q', '13 Oli', '12 Charles', '9 Sam', '1 Kyle', '7 Charlie', '14 Sam W', '11 Azer', '5 Kofi G', '6 James', '2 Isiah', '8 Dan', '4 Ruaridh']","['3 Tom', '15 Oscar Q', '13 Oli', '12 Charles', '9 Sam', '1 Kyle', '7 Charlie', '14 Sam W', '11 Azer', '5 Kofi G', '6 James', '2 Isiah', '8 Dan', '4 Ruaridh']",True
+Charts,chart_chain_enders: missed pass,"[2.0, 3.0, 2.0, 2.0, 4.0, 5.0, 5.0, 6.0, 4.0, 7.0, 9.0, 17.0]","[2.0, 3.0, 2.0, 2.0, 4.0, 5.0, 5.0, 6.0, 4.0, 7.0, 9.0, 17.0]",True
+Charts,chart_chain_enders: ball lost,"[0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 4.0, 5.0, 6.0, 1.0]","[0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 4.0, 5.0, 6.0, 1.0]",True
+Charts,chart_chain_enders: shot / goal,"[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 3.0, 0.0, 2.0, 2.0]","[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 3.0, 0.0, 2.0, 2.0]",True
+Charts,chart_chain_enders: names,"['5 Kofi G', '12 Charles', '1 Kyle', '3 Tom', '8 Dan', '2 Isiah', '7 Charlie', '6 James', '9 Sam', '11 Azer', '14 Sam W', '4 Ruaridh']","['5 Kofi G', '12 Charles', '1 Kyle', '3 Tom', '8 Dan', '2 Isiah', '7 Charlie', '6 James', '9 Sam', '11 Azer', '14 Sam W', '4 Ruaridh']",True
+Charts,chart_completion_by_third: 1st half completion % (own / middle / attacking third),"[90.0, 88.0, 72.0]","[90.0, 88.0, 72.0]",True
+Charts,chart_completion_by_third: 1st half labels,"['90% 83/92', '88% 113/128', '72% 23/32']","['90% 83/92', '88% 113/128', '72% 23/32']",True
+Charts,chart_completion_by_third: 2nd half completion % (own / middle / attacking third),"[85.0, 80.0, 78.0]","[85.0, 80.0, 78.0]",True
+Charts,chart_completion_by_third: 2nd half labels,"['85% 58/68', '80% 74/93', '78% 14/18']","['85% 58/68', '80% 74/93', '78% 14/18']",True
+Charts,chart_pass_matrix: completed passes passer -> receiver (player x player cells),"[0.0, 4.0, 0.0, 7.0, 7.0, 3.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 4.0, 0.0, 0.0, 4.0, 8.0, 5.0, 3.0, 6.0, 0.0, 11.0, 0.0, 2.0, 2.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 4.0, 3.0, 1.0, 8.0, 5.0, 1.0, 5.0, 2.0, 2.0, 1.0, 1.0, 12.0, 1.0, 8.0, 0.0, 4.0, 1.0, 4.0, 1.0, 3.0, 1.0, 2.0, 2.0, 0.0, 0.0, 9.0, 1.0, 2.0, 3.0, 0.0, 2.0, 6.0, 3.0, 6.0, 1.0, 0.0, 4.0, 3.0, 0.0, 2.0, 0.0, 2.0, 1.0, 2.0, 0.0, 2.0, 5.0, 3.0, 0.0, 0.0, 4.0, 1.0, 1.0, 6.0, 0.0, 9.0, 5.0, 5.0, 4.0, 0.0, 3.0, 4.0, 2.0, 1.0, 6.0, 0.0, 0.0, 2.0, 0.0, 0.0, 0.0, 4.0, 4.0, 1.0, 0.0, 2.0, 1.0, 1.0, 3.0, 0.0, 0.0, 6.0, 1.0, 1.0, 0.0, 3.0, 3.0, 6.0, 3.0, 0.0, 1.0, 0.0, 2.0, 0.0, 0.0, 0.0, 0.0, 5.0, 0.0, 0.0, 2.0, 4.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 2.0, 0.0, 1.0, 0.0, 3.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 2.0, 0.0, 0.0, 2.0, 3.0, 0.0, 3.0, 1.0, 4.0, 2.0, 1.0, 4.0, 0.0, 0.0, 0.0, 0.0, 3.0, 0.0, 0.0, 0.0, 3.0, 1.0, 0.0, 0.0, 1.0, 0.0, 2.0, 0.0, 0.0]","[0.0, 4.0, 0.0, 7.0, 7.0, 3.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 4.0, 0.0, 0.0, 4.0, 8.0, 5.0, 3.0, 6.0, 0.0, 11.0, 0.0, 2.0, 2.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 4.0, 3.0, 1.0, 8.0, 5.0, 1.0, 5.0, 2.0, 2.0, 1.0, 1.0, 12.0, 1.0, 8.0, 0.0, 4.0, 1.0, 4.0, 1.0, 3.0, 1.0, 2.0, 2.0, 0.0, 0.0, 9.0, 1.0, 2.0, 3.0, 0.0, 2.0, 6.0, 3.0, 6.0, 1.0, 0.0, 4.0, 3.0, 0.0, 2.0, 0.0, 2.0, 1.0, 2.0, 0.0, 2.0, 5.0, 3.0, 0.0, 0.0, 4.0, 1.0, 1.0, 6.0, 0.0, 9.0, 5.0, 5.0, 4.0, 0.0, 3.0, 4.0, 2.0, 1.0, 6.0, 0.0, 0.0, 2.0, 0.0, 0.0, 0.0, 4.0, 4.0, 1.0, 0.0, 2.0, 1.0, 1.0, 3.0, 0.0, 0.0, 6.0, 1.0, 1.0, 0.0, 3.0, 3.0, 6.0, 3.0, 0.0, 1.0, 0.0, 2.0, 0.0, 0.0, 0.0, 0.0, 5.0, 0.0, 0.0, 2.0, 4.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 2.0, 0.0, 1.0, 0.0, 3.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 2.0, 0.0, 0.0, 2.0, 3.0, 0.0, 3.0, 1.0, 4.0, 2.0, 1.0, 4.0, 0.0, 0.0, 0.0, 0.0, 3.0, 0.0, 0.0, 0.0, 3.0, 1.0, 0.0, 0.0, 1.0, 0.0, 2.0, 0.0, 0.0]",True
+Charts,chart_pass_matrix: players (shirt order),"['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15']","['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15']",True
+Contents page,"""By half"" is on page 4",True,True,True
+Contents page,"""By 15-minute period"" is on page 4",True,True,True
+Contents page,"""Shot accumulation"" is on page 5",True,True,True
+Contents page,"""Substitutions"" is on page 9",True,True,True
+Contents page,"""Passing by player"" is on page 10",True,True,True
+Contents page,"""Goalkeeper saves"" is on page 11",True,True,True
+Contents page,"""Distribution"" is on page 11",True,True,True
+Contents page,"""Passing overview"" is on page 12",True,True,True
+Contents page,"""Passing by 15-minute period"" is on page 13",True,True,True
+Contents page,"""Passing chains through the match"" is on page 13",True,True,True
+Contents page,"""Chain length and outcome"" is on page 14",True,True,True
+Contents page,"""Chains by length"" is on page 15",True,True,True
+Contents page,"""Longest passing chains"" is on page 15",True,True,True
+Contents page,"""Longest chains, pass by pass"" is on page 15",True,True,True
+Contents page,"""Longest moves ending in a shot"" is on page 16",True,True,True
+Contents page,"""Where chains started"" is on page 16",True,True,True
+Contents page,"""Who ended the chains"" is on page 17",True,True,True
+Contents page,"""Passes not completed"" is on page 17",True,True,True
+Contents page,"""Pass network"" is on page 18",True,True,True
+Contents page,"""Passing zones"" is on page 18",True,True,True
+Contents page,"""Pass completion by zone"" is on page 18",True,True,True
+Contents page,"""Where passes were played"" is on page 19",True,True,True
+Contents page,"""Key passes"" is on page 19",True,True,True
+Contents page,"""Key pass list"" is on page 20",True,True,True
+Contents page,"""Player passing"" is on page 21",True,True,True
+Contents page,"""Most frequent passing combinations"" is on page 21",True,True,True
+Contents page,"""Player pass maps"" is on page 22",True,True,True
+Contents page,"""Shots by player"" is on page 24",True,True,True
+Contents page,"""Shot list"" is on page 24",True,True,True
+Contents page,"""Corners · 2"" is on page 25",True,True,True
+Contents page,"""Fouls committed: 9 Offsides · 3"" is on page 25",True,True,True

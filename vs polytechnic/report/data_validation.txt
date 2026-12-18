@@ -1,0 +1,106 @@
+DATA VALIDATION - Hammersmith FC vs Polytechnic (2026-11-28)
+==============================================================
+
+Event log  : Hammersmith_Fc_vs_Polytechnic_2026-11-28.csv (533 rows as received, 534 after cleaning)
+Passing log: Hammersmith_vs_Polytechnic_2026-11-28_passing - Hammersmith_vs_Polytechnic_2026-11-28_passing.csv (538 rows)
+
+FINAL PLAYER ROSTER (names and shirt numbers from the event log)
+--------------------------------------------------------------
+  #  Player            Role                Mins  Goals  Assists  Shots  On tgt
+  1  Kyle Clark        Started            94:21      0        0      0       0
+  2  Isiah Fraser      Started            94:21      0        1      0       0
+  3  Tom McGivern      Subbed on          48:24      0        0      0       0
+  4  Ruaridh Kay       Started            94:21      0        0      2       1
+  5  Kofi Gay          Started            81:52      0        0      0       0
+  6  James Tullet      Started            94:21      0        0      1       0
+  7  Charlie Joyce     Started            94:21      1        1      2       1
+  8  Dan Taylor        Started            81:52      0        0      0       0
+  9  Sam Pilkington    Started            94:21      2        0      4       4
+ 11  Azer Sedrak       Started, off & on  75:14      0        0      0       0
+ 12  Charles Frimpong  Started            45:57      0        0      0       0
+ 13  Oli Burke         Subbed on          31:36      0        1      0       0
+ 14  Sam Winsbury      Started            94:21      2        0      4       2
+ 15  Oscar Quaye       Subbed on          12:29      0        0      0       0
+
+Totals: goals 5, assists 3, shots incl. goals 13 (event log 12 + 1 from the passing file)
+Minutes are on the match clock from 0:00 to the last logged event 94:21.
+
+GOALS (event log)
+--------------------------------------------------------------
+1st  15:56  #7 Charlie Joyce
+2nd  53:30  #14 Sam Winsbury
+2nd  61:15  #9 Sam Pilkington  (assist: Charlie Joyce)
+2nd  81:52  #14 Sam Winsbury  (assist: Isiah Fraser)
+2nd  83:50  #9 Sam Pilkington  (assist: Oli Burke)
+
+SUBSTITUTION TIMELINE
+--------------------------------------------------------------
+2nd 45:57  OFF #12 Charles Frimpong   ON #3 Tom McGivern
+2nd 62:45  OFF #11 Azer Sedrak   ON #13 Oli Burke
+2nd 81:52  OFF #5 Kofi Gay   ON #15 Oscar Quaye
+2nd 81:52  OFF #8 Dan Taylor   ON #11 Azer Sedrak
+
+NAME MAPPINGS (passing file -> event file)
+--------------------------------------------------------------
+  'Azer Sedrak' exact match; jersey [11] confirmed
+  'Charle Joyce' -> 'Charlie Joyce'  (fuzzy, similarity 0.96; jersey [7] confirmed)
+  'Charles Frimpong' exact match; jersey [12] confirmed
+  'Dan Taylor' exact match; jersey [8] confirmed
+  'Isaiah Fraser' -> 'Isiah Fraser'  (fuzzy, similarity 0.96; jersey [2] confirmed)
+  'James Tullet' exact match; jersey [6] confirmed
+  'Kofi Gay' exact match; jersey [5] confirmed
+  'Kyle Clark' exact match; jersey [1] confirmed
+  'Oli Burke' exact match; jersey [13] confirmed
+  'Oscar Quaye' exact match; jersey [15] only in the passing file (event log has this player only as a substitute-in, with no shirt number)
+  'Ruaridh Kay' exact match; jersey [4] confirmed
+  'Sam Piklington' -> 'Sam Pilkington'  (fuzzy, similarity 0.93; jersey [9] confirmed)
+  'Sam Winsbury' exact match; jersey [14] confirmed
+  'Tom McGivern' exact match; jersey [3] confirmed
+
+GOALS
+--------------------------------------------------------------
+  passing-log goal row ignored (event log is ground truth): 2nd half 83:51 Sam Pilkington (chain 100)
+  passing-log goal row ignored (event log is ground truth): 2nd half 81:51 Sam Winsbury (chain 99)
+  passing-log goal row ignored (event log is ground truth): 2nd half 61:15 Sam Pilkington (chain 75)
+  passing-log goal row ignored (event log is ground truth): 2nd half 53:31 Sam Winsbury (chain 66)
+
+SHOTS - UNION OF BOTH FILES
+--------------------------------------------------------------
+  in both files: Shot 1st 3:17 Ruaridh Kay (passing log 3:18, 1 s apart)
+  EVENT LOG ONLY (kept): Shot 1st 14:54 Sam Winsbury - off_target - no passing chain ends in this shot
+  EVENT LOG ONLY (kept): Goal 1st 15:56 Charlie Joyce - no passing chain ends in this shot
+  in both files: Shot 1st 15:56 Ruaridh Kay (passing log 15:56, 0 s apart)
+  EVENT LOG ONLY (kept): Shot 1st 25:52 Sam Pilkington - on_target - no passing chain ends in this shot
+  EVENT LOG ONLY (kept): Shot 1st 27:57 Sam Winsbury - off_target - no passing chain ends in this shot
+  in both files: Shot 1st 45:48 Sam Pilkington (passing log 45:47, 1 s apart)
+  in both files: Goal 2nd 53:30 Sam Winsbury (passing log 53:31, 1 s apart)
+  in both files: Goal 2nd 61:15 Sam Pilkington (passing log 61:15, 0 s apart)
+  in both files: Goal 2nd 81:52 Sam Winsbury (passing log 81:51, 1 s apart)
+  in both files: Goal 2nd 83:50 Sam Pilkington (passing log 83:51, 1 s apart)
+  in both files: Shot 2nd 90:46 Charlie Joyce (passing log 90:49, 3 s apart)
+  PASSING LOG ONLY (added to the event log, outcome not recorded): Shot 2nd 54:38 James Tullet at x=0.221, y=0.319 (chain 68)
+
+SPELLS (players who came off and on)
+--------------------------------------------------------------
+  #11 Azer Sedrak: 2 spells 0:00-62:45 + 81:52-94:21 = 75:14 on the pitch (counted once)
+
+FINAL SCORE CHECK
+--------------------------------------------------------------
+  Hammersmith goals counted from the event log: 5. Stated final score: 5-3. MATCH.
+
+DISCREPANCIES AND HOW THEY WERE RESOLVED
+--------------------------------------------------------------
+  1. Oscar Quaye: shirt 15 comes from the passing file (not in the event log player columns)
+  2. Shot 54:38 James Tullet is only in the passing file; its result (on target / off target / blocked) is not recorded anywhere, so it is left blank and shown as "Not recorded" in the report tables (and "Result not recorded" on the shot map), not estimated.
+  3. Foul by Sam Winsbury at 2nd 86:26 (event-log file row 50) has no pitch_x / pitch_y. It is counted in every table but cannot be drawn on the foul map; no position is estimated.
+  4. Passing log chain 45 (1st 34 min) ends with the ball lost to the opposition but names no player, so it is counted among the chains "with nobody responsible" in the report.
+  5. Goal 1st 15:56 Charlie Joyce has no goal chain in the passing log, so it has no key pass / assist in the passing analysis.
+  6. Goal 2nd 53:30 Sam Winsbury: event log assist = none, passing log last completed pass (chain 66) = Azer Sedrak. Goals come from the event log; the report Assists / key-pass rows come from the passing log, so its Assists total (4) is higher than the 3 assists named on the cover.
+  7. Brief says jersey 11 comes off at 45'. The event log (ground truth) has #11 Azer Sedrak off at 62:45 and back on at 81:52. The event log is used (the user confirmed this). He has event rows after 45' while still on: 46:04, 46:07, 50:17, 53:24, 57:11, 59:45, 61:05.
+  8. Polytechnic's 3 goals are in neither file. The total (3) is taken from the stated score; how many fell in each half was not supplied, so the per-half split is left as 'n/a' (not estimated).
+
+Other differences noted
+--------------------------------------------------------------
+  - Event log timestamps of shots/goals differ from the passing log by 0-3 s; the event log time is used.
+  - Event log has a Goal (Charlie Joyce 15:56) and a Shot (Ruaridh Kay 15:56, on target) in the same second; both are kept.
+  - Passing log has 4 goal rows against 5 in the event log; the event log is used.

@@ -1,0 +1,108 @@
+
+===== Passing analysis (passing_analysis.py) =====
+attempted 431, completed 365 (85%), missed 66, chains 107, to shot 9, receivers known 354
+by half {'1st half': (252, 219, 87), '2nd half': (179, 146, 82)}
+by period {'1-15': (99, 88, 89, 19), '16-30': (79, 68, 86, 19), '31-45+': (74, 63, 85, 19), '45-60': (66, 55, 83, 16), '61-75': (53, 41, 77, 17), '76-94+': (60, 50, 83, 17)}
+buckets [('0', 12), ('1', 24), ('2', 19), ('3-4', 24), ('5-6', 9), ('7-9', 16), ('10+', 3)]
+longest [(16, '2nd half', '48:04', 'Missed pass'), (15, '1st half', '10:39', 'Stoppage'), (11, '2nd half', '74:01', 'Missed pass'), (9, '1st half', '39:50', 'Stoppage')]
+enders [('Ruaridh', 20), ('Sam W', 17), ('Azer', 12), ('Sam', 11), ('Charlie', 7), ('James', 7)] no ender 11
+self passes []
+unmatched event shots {'shot_chains': 9, 'matched_to_event_log': 9, 'chain_shots_not_in_event_log': [], 'event_log_shots': 13, 'event_shots_without_chain': ['1st half 27:57 Sam W (off_target)', '1st half 25:52 Sam (on_target)', '1st half 15:56 Charlie (Goal)', '1st half 14:54 Sam W (off_target)']}
+
+
+
+===== Shot, duel, interception, foul and offside maps (event_maps.py) =====
+--- cell 15
+Hammersmith FC interceptions by pitch zone
+period  1st half  2nd half  Overall
+zone                               
+Low           11        20       31
+Mid            9         2       11
+High           0         0        0
+1st half: 20 points plotted, 20 labelled; saved ../visualizations/interceptions_1st_half.svg
+2nd half: 22 points plotted, 22 labelled; saved ../visualizations/interceptions_2nd_half.svg
+--- cell 16
+1st half: 20 points, all labelled; saved ../visualizations/interceptions_1st_half_word.svg
+2nd half: 22 points, all labelled; saved ../visualizations/interceptions_2nd_half_word.svg
+--- cell 21
+1st half: 47 duels plotted and labelled; saved ../visualizations/duels_1st_half.svg
+2nd half: 29 duels plotted and labelled; saved ../visualizations/duels_2nd_half.svg
+--- cell 23
+1st half: 7 shots plotted and labelled; saved ../visualizations/shots_1st_half.svg
+2nd half: 6 shots plotted and labelled; saved ../visualizations/shots_2nd_half.svg
+--- cell 24
+13 shots; heat map saved to shots_heatmap.svg
+--- cell 25
+1st half: 4 events plotted and labelled (1 offsides, 3 fouls); saved ../visualizations/offsides_fouls_1st_half.svg
+2nd half: 7 events plotted and labelled (2 offsides, 5 fouls); saved ../visualizations/offsides_fouls_2nd_half.svg
+Total plotted: 11 (should equal 2 offsides + 4 fouls = 6)
+
+
+
+===== Numbered interception and duel maps (numbered_event_maps.py) =====
+('C:\\Users\\Dell 9430\\Desktop\\HammersmithFC\\HammersmithFCwork\\vs polytechnic\\visualizations\\interceptions_1st_half_numbered.svg', 20) ('C:\\Users\\Dell 9430\\Desktop\\HammersmithFC\\HammersmithFCwork\\vs polytechnic\\visualizations\\duels_1st_half_numbered.svg', 47)
+('C:\\Users\\Dell 9430\\Desktop\\HammersmithFC\\HammersmithFCwork\\vs polytechnic\\visualizations\\interceptions_2nd_half_numbered.svg', 22) ('C:\\Users\\Dell 9430\\Desktop\\HammersmithFC\\HammersmithFCwork\\vs polytechnic\\visualizations\\duels_2nd_half_numbered.svg', 29)
+
+
+
+===== Passing maps (passing_pitch_maps.py) =====
+1st half network {'pairs_shown': 37, 'passes_in_network': 211}
+2nd half network {'pairs_shown': 40, 'passes_in_network': 143}
+1st half longest 13 15 longest to shot 5 7
+2nd half longest 60 16 longest to shot 99 9
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_network_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_zones_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_accuracy_zones_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_heatmap_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\key_passes_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\chain_starts_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\missed_passes_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_network_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_zones_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_accuracy_zones_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\pass_heatmap_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\key_passes_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\chain_starts_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\missed_passes_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\longest_chain_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\longest_shot_move_1st.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\longest_chain_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\longest_shot_move_2nd.svg
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\passing\player_pass_maps.svg
+
+
+
+===== Turning the maps into pictures (svg_to_png.py) =====
+34 pictures written (browser: chrome.exe)
+
+
+
+===== Charts (charts.py) =====
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_possession.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_shots.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_chances.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_duels_won.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_interceptions.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_shot_accumulation.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_chains_per_period.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_completion_per_period.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_passes_per_period.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_missed_reasons_per_period.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_chain_timeline.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_chain_length_outcomes.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_player_passes.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_chain_enders.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_completion_by_third.png
+C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\charts\chart_pass_matrix.png
+
+
+
+===== Word report (build_report.py) =====
+written C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\Hammersmith_FC_vs_Polytechnic_Match_Report.docx entries 38
+
+
+
+===== Word report (page numbers) (build_report.py) =====
+written C:\Users\Dell 9430\Desktop\HammersmithFC\HammersmithFCwork\vs polytechnic\report\Hammersmith_FC_vs_Polytechnic_Match_Report.docx entries 38
+
+
