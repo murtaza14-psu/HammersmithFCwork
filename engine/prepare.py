@@ -326,8 +326,13 @@ def run(match, conceded=None, date_arg=None):
     bad_rows = [i + 2 for i in ev.index[t_min.isna() | t_sec.isna()]]
     if bad_rows:
         log.error('Event log rows without a valid minute / second (file rows): ' + ', '.join(map(str, bad_rows[:15])))
+    blank = ev['event_type'].isin(['Interception', 'Duel', 'Shot']) & (ev['player_name'].astype(str).str.strip() == '')         & (pd.to_numeric(ev['pitch_x'], errors='coerce').isna())
+    if blank.any():          # no player and no position: counted in the totals, but cannot be attributed to a player or drawn; nothing is guessed
+        log.warn('event log: ' + ', '.join(f"file row {i + 2} ({ev.at[i, 'event_type']} at {ev.at[i, 'match_minute']}:{int(ev.at[i, 'match_second']):02d})"
+                                         for i in ev.index[blank]) + ' has no player and no pitch position: it is counted in the team totals but is '
+                 'not drawn on the maps (listed in the key as not recorded) and belongs to no player.')
     for df, label, kinds in ((ev, 'event log', MAP_EVENTS), (ps, 'passing log', ['Pass'])):
-        sel = df[df['event_type'].isin(kinds)]
+        sel = df[df['event_type'].isin(kinds) & ~(blank if df is ev else False)]
         for col in ('pitch_x', 'pitch_y'):
             v = pd.to_numeric(sel[col], errors='coerce')
             bad = [i + 2 for i in sel.index[v.isna() | (v < 0) | (v > 1)]]
@@ -371,6 +376,13 @@ def run(match, conceded=None, date_arg=None):
         else:
             jersey[n] = 0
             log.warn(f'{n} has no shirt number in either log.')
+    for fix in (user.get('passing_corrections') or []):      # analyst decision: the passing log names the wrong shooter; the event log is right
+        m = (ps['event_type'].isin(['Shot', 'Goal'])) & (ps['period'] == fix['period']) & (pd.to_numeric(ps['match_minute'], errors='coerce') == fix['minute'])             & (pd.to_numeric(ps['match_second'], errors='coerce') == fix['second'])
+        if m.sum() != 1:
+            raise DataError(f"match.json passing_corrections: no single shot row at {fix['period']} {fix['minute']}:{fix['second']:02d} in the passing log.")
+        log.note(f"passing log: the shooter at {fix['period']} {fix['minute']}:{fix['second']:02d} changed from {ps.loc[m, 'player_name'].iloc[0]} to {fix['player']} "
+                 'on the analyst instruction (the event log has this shot by that player).')
+        ps.loc[m, 'player_name'] = fix['player']
     ps['jersey_number'] = [str(jersey[n]) if n else j for n, j in zip(ps['player_name'], ps['jersey_number'])]
 
     subs = ev[ev['event_type'] == 'Substitution'].copy()
@@ -492,7 +504,7 @@ def run(match, conceded=None, date_arg=None):
         user_out['goals_against_total'] = int(user['goals_against_total'])
     if gk:
         user_out['goalkeeper'] = gk
-    for key in ('first_half_direction', 'opposition_goals', 'short_names', 'starters', 'notes', 'acknowledgement'):
+    for key in ('first_half_direction', 'opposition_goals', 'short_names', 'starters', 'notes', 'acknowledgement', 'possession_manual', 'passing_corrections'):
         if user.get(key):
             user_out[key] = user[key]
     json.dump(user_out, open(os.path.join(match, 'match.json'), 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
@@ -528,7 +540,7 @@ def run(match, conceded=None, date_arg=None):
            'goals_against_total': (int(user['goals_against_total']) if user.get('goals_against_total') is not None else None), 'opposition_goals': opp_goals, 'first_half_direction': direction,
            'short': shorts, 'jersey': {S(n): jersey[n] for n in players}, 'jersey_labels': {S(n): labels_full[n] for n in players},
            'starters': [S(n) for n in starters], 'goalkeeper': S(gk) if gk else None, 'periods': periods,
-           'clashes': [[S(n) for n in ns] for ns in clashes], 'acknowledgement': user.get('acknowledgement'), 'notes': user.get('notes'),
+           'clashes': [[S(n) for n in ns] for ns in clashes], 'acknowledgement': user.get('acknowledgement'), 'possession_manual': user.get('possession_manual'), 'notes': user.get('notes'),
            'files': {'events': os.path.basename(ev_path), 'passing': os.path.basename(ps_path)},
            'half_bounds': {'ht_end': ht_end, 'second_start': st, 'end': end}}
     json.dump(cfg, open(os.path.join(derived, 'match_config.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

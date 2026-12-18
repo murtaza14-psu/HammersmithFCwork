@@ -1,0 +1,38 @@
+{
+  "_notes": "Edit a value and run make_report.py again. Delete a line to have it worked out again.",
+  "opponent": "Southgate",
+  "date": "2026-12-05",
+  "goals_against": {
+    "1st half": 0,
+    "2nd half": 0
+  },
+  "goalkeeper": "Aaron McGuigan",
+  "notes": [
+    "Ball possession was recorded for the whole match only as a total (56%). The half and 15-minute possession values are estimates that average to that total.",
+    "One interception (2nd half, 52:13) was logged without the player or the pitch position: it is counted in the team total but is not drawn on the map and is not credited to a player."
+  ],
+  "possession_manual": {
+    "total": 56,
+    "halves": {
+      "1st half": 57.943,
+      "2nd half": 54.0654
+    },
+    "windows": {
+      "W1": 62,
+      "W2": 58,
+      "W3": 54,
+      "W4": 57,
+      "W5": 51,
+      "W6": 54.3639
+    },
+    "note": "Possession was tagged only for 0:00-17:58 of the 1st half. Match total 56% is the analyst figure. The six 15-minute values are estimates chosen by the analyst request (max 62%) so that their time-weighted average (windows 900/900/939/837/900/1014 s) is exactly 56%; the half values are the same weighted averages."
+  },
+  "passing_corrections": [
+    {
+      "period": "2nd half",
+      "minute": 75,
+      "second": 2,
+      "player": "Sam Pilkington"
+    }
+  ]
+}

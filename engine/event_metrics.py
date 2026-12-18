@@ -82,6 +82,17 @@ def possession_spells(ev):
     return s
 
 
+def apply_possession_manual(E, cfg):
+    """Possession that was not tagged for the whole match (match.json "possession_manual"): the analyst's match total and
+    half / 15-minute values replace the tag-based ones; possession time, spell length and out-of-play time cannot be worked out."""
+    pm = cfg.get('possession_manual')
+    if pm:
+        E['window_possession'] = {w: float(pm['windows'][w]) for w in WINDOWS}
+        E['possession'] = {'total': float(pm['total']), '1st half': float(pm['halves']['1st half']), '2nd half': float(pm['halves']['2nd half'])}
+        E['possession_time'] = None
+    return E
+
+
 def event_metrics(ev, flip_half='2nd half'):
     mine = ev[ev['team_name'] == TEAM]
     out = {'halves': {}, 'windows': {}}
@@ -90,7 +101,7 @@ def event_metrics(ev, flip_half='2nd half'):
     duels = mine[mine['event_type'] == 'Duel']
     ints = mine[mine['event_type'] == 'Interception'].copy()
     saves = mine[mine['event_type'] == 'Save']
-    px = pd.to_numeric(ints['pitch_x'])
+    px = pd.to_numeric(ints['pitch_x'], errors='coerce')
     ints['attack_x'] = px.where(ints['period'] != flip_half, 1 - px)
     ints['zone'] = pd.cut(ints['attack_x'], [-0.001, 1 / 3, 2 / 3, 1.001], right=False, labels=['Low', 'Mid', 'High'])
 

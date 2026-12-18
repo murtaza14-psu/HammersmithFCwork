@@ -17,6 +17,9 @@ WISEMAN_CSV = 'Hammersmith_FC_vs_Wiseman_FC_2026-10-17_new.csv'
 # The shot maps crop to the attacking half and put the labels in a column beside the shots; these changes keep that working
 # for shots taken from further out, and for a half without any shots.
 FIXES = {
+    # an interception logged without a position is counted in the team totals (build_report) but cannot be drawn
+    15: [("ints = df[(df['team_name'] == 'Hammersmith FC') & (df['event_type'] == 'Interception')].copy()",
+          "ints = df[(df['team_name'] == 'Hammersmith FC') & (df['event_type'] == 'Interception')].copy()\nints = ints.dropna(subset=['pitch_x', 'pitch_y']).copy()")],
     23: [
         ("return 'goal' if row['event_type'] == 'Goal' else row['outcome']",
          "return 'goal' if row['event_type'] == 'Goal' else (row['outcome'] or 'unknown')"),

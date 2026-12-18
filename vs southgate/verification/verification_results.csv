@@ -1,0 +1,153 @@
+﻿part,item,expected,found,status,source
+A overview,Goals: 1 | 1 | 0,in report,page 4,PASS,events: event_type=Goal
+A overview,Interceptions: 45 | 20 | 25,in report,page 4,PASS,events: event_type=Interception (incl. row 74 and 52:13 blank row)
+A overview,Duels / won: 81/46 | 35/20 | 46/26,in report,page 4,PASS,events: Duel rows / outcome=won
+A overview,Duels won %: 57% | 57% | 57%,in report,page 4,PASS,"won / duels, half up"
+A overview,Shots / on target / off target / blocked: 16/8/7/1 | 7/5/2/0 | 9/3/5/1,in report,page 4,PASS,events: Shot+Goal (goal = on target)
+A overview,Passes completed / attempted: 275/351 | 160/199 | 115/152,in report,page 4,PASS,passing csv: Pass rows / pass_completed=yes
+A overview,"Pass completion, %: 78% | 80% | 76%",in report,page 4,PASS,completed / attempted
+A overview,Passing chains / ending in a shot: 116/9 | 60/3 | 56/6,in report,page 4,PASS,passing csv: unique chain_number; chain_outcome Shot/Goal
+A overview,Chances created / converted: 9/1 | 3/1 | 6/0,in report,page 4,PASS,chains ending in shot / goals
+A possession,time-weighted average of the six 15-minute values,56.00,56.00,PASS,match.json possession_manual x window lengths from event csv
+A possession,highest 15-minute value <= 65,<=65,62.00,PASS,match.json
+A possession,"Ball possession, %: 56% | 58% | 54%",in report,page 4,PASS,analyst total 56%; halves = weighted window averages
+A possession,"Possession, %: 62% | 58% | 54% | 57% | 51% | 54%",in report,page 4,PASS,"match.json windows, half up"
+A possession,"possession is ESTIMATED, not measured (only 0:00-17:58 of the 1st half was tagged)",FLAG,FLAG,FLAG,event csv: Possession rows end at 17:58
+A windows,Shots: 0 | 2 | 5 | 1 | 4 | 4,in report,page 4,PASS,events: Shot+Goal by window
+A windows,Interceptions: 10 | 6 | 4 | 14 | 5 | 6,in report,page 4,PASS,events: Interception by window
+A windows,Duels / won: 11/6 | 13/8 | 11/6 | 18/11 | 14/7 | 14/8,in report,page 4,PASS,events: Duel by window
+A team stats,Corners total/1st/2nd = 5/4/1,in report,page 6,PASS,events: Corner
+A team stats,Fouls committed total/1st/2nd = 3/2/1,in report,page 6,PASS,events: Foul
+A team stats,Offsides total/1st/2nd = 2/2/0,in report,page 6,PASS,events: Offside
+A team stats,Clearances total/1st/2nd = 2/2/0,in report,page 6,PASS,events: Clearance
+A cover,score 1 - 0,1 - 0,1 - 0,PASS,events: 1 Goal row; Southgate 0 (match.json)
+A cover,goal 39' Sam (assist James),in cover,found,PASS,events row 95
+A passing,sum of per-player attempted = team attempted,351,351,PASS,passing csv
+B sample event,"csv row 207: Interception Kofi G 1st half 4:52 (0.3635, 0.3765)",marker in interceptions_1st_half_numbered.svg,"#7 Kofi G 4:52 - pitch_x 0.3635, pitch_y 0.3765",PASS,events csv row 207
+B sample event,"csv row 57: Interception Kofi G 2nd half 57:32 (0.6472, 0.7176)",marker in interceptions_2nd_half_numbered.svg,"#11 Kofi G 57:32 - pitch_x 0.6472, pitch_y 0.7176",PASS,events csv row 57
+B sample event,"csv row 227: Interception Isiah 1st half 2:17 (0.1488, 0.5741)",marker in interceptions_1st_half_numbered.svg,"#3 Isiah 2:17 - pitch_x 0.1488, pitch_y 0.5741",PASS,events csv row 227
+B sample event,"csv row 112: Duel Isiah 1st half 26:47 (0.3436, 0.5506)",marker in duels_1st_half_numbered.svg,"#23 Isiah 26:47 - aerial duel, won - pitch_x 0.3436, pitch_y 0.5506",PASS,events csv row 112
+B sample event,"csv row 56: Shot Sam 2nd half 58:22 (0.1350, 0.5788)",marker in shots_2nd_half.svg,"Sam 58:22 - on target - pitch_x 0.1350, pitch_y 0.5788",PASS,events csv row 56
+B sample event,"csv row 60: Interception Nick 2nd half 56:12 (0.4218, 0.3929)",marker in interceptions_2nd_half_numbered.svg,"#9 Nick 56:12 - pitch_x 0.4218, pitch_y 0.3929",PASS,events csv row 60
+B sample event,"csv row 69: Interception Isiah 2nd half 53:22 (0.6549, 0.6871)",marker in interceptions_2nd_half_numbered.svg,"#6 Isiah 53:22 - pitch_x 0.6549, pitch_y 0.6871",PASS,events csv row 69
+B sample event,"csv row 147: Duel James 1st half 15:18 (0.4126, 0.4071)",marker in duels_1st_half_numbered.svg,"#12 James 15:18 - aerial duel, won - pitch_x 0.4126, pitch_y 0.4071",PASS,events csv row 147
+B sample event,"csv row 91: Shot Sam W 1st half 42:47 (0.8604, 0.3906)",marker in shots_1st_half.svg,"Sam W 42:47 - off target - pitch_x 0.8604, pitch_y 0.3906",PASS,events csv row 91
+B sample event,"csv row 7: Duel Nick 2nd half 89:17 (0.4509, 0.6635)",marker in duels_2nd_half_numbered.svg,"#43 Nick 89:17 - aerial duel, won - pitch_x 0.4509, pitch_y 0.6635",PASS,events csv row 7
+B sample event,"csv row 19: Duel Nick 2nd half 81:52 (0.5644, 0.4894)",marker in duels_2nd_half_numbered.svg,"#36 Nick 81:52 - aerial duel, lost - pitch_x 0.5644, pitch_y 0.4894",PASS,events csv row 19
+B sample event,"csv row 22: Interception Kofi G 2nd half 79:11 (0.6610, 0.6753)",marker in interceptions_2nd_half_numbered.svg,"#21 Kofi G 79:11 - pitch_x 0.6610, pitch_y 0.6753",PASS,events csv row 22
+B sample event,"csv row 45: Duel Sam W 2nd half 63:59 (0.2362, 0.2565)",marker in duels_2nd_half_numbered.svg,"#22 Sam W 63:59 - grounded duel, won - pitch_x 0.2362, pitch_y 0.2565",PASS,events csv row 45
+B sample event,"csv row 46: Duel Sam 2nd half 63:52 (0.3052, 0.3506)",marker in duels_2nd_half_numbered.svg,"#21 Sam 63:52 - aerial duel, lost - pitch_x 0.3052, pitch_y 0.3506",PASS,events csv row 46
+B sample event,"csv row 121: Duel Nick 1st half 20:32 (0.3972, 0.5788)",marker in duels_1st_half_numbered.svg,"#18 Nick 20:32 - aerial duel, lost - pitch_x 0.3972, pitch_y 0.5788",PASS,events csv row 121
+B sample event,"csv row 87: Duel Isiah 1st half 45:24 (0.3482, 0.6376)",marker in duels_1st_half_numbered.svg,"#33 Isiah 45:24 - aerial duel, won - pitch_x 0.3482, pitch_y 0.6376",PASS,events csv row 87
+B sample event,"csv row 77: Interception Stavros 2nd half 50:19 (0.6012, 0.6988)",marker in interceptions_2nd_half_numbered.svg,"#3 Stavros 50:19 - pitch_x 0.6012, pitch_y 0.6988",PASS,events csv row 77
+B sample event,"csv row 114: Interception Sam W 1st half 24:37 (0.1856, 0.4118)",marker in interceptions_1st_half_numbered.svg,"#14 Sam W 24:37 - pitch_x 0.1856, pitch_y 0.4118",PASS,events csv row 114
+B sample event,"csv row 136: Duel Sam 1st half 16:55 (0.3926, 0.7859)",marker in duels_1st_half_numbered.svg,"#15 Sam 16:55 - grounded duel, won - pitch_x 0.3926, pitch_y 0.7859",PASS,events csv row 136
+B sample event,"csv row 49: Shot Sam 2nd half 61:29 (0.1656, 0.3906)",marker in shots_2nd_half.svg,"Sam 61:29 - off target - pitch_x 0.1656, pitch_y 0.3906",PASS,events csv row 49
+B sample event,"csv row 8: Interception Stavros 2nd half 88:54 (0.7807, 0.7624)",marker in interceptions_2nd_half_numbered.svg,"#23 Stavros 88:54 - pitch_x 0.7807, pitch_y 0.7624",PASS,events csv row 8
+B sample event,"csv row 85: Duel Sam W 1st half 45:39 (0.5813, 0.7200)",marker in duels_1st_half_numbered.svg,"#35 Sam W 45:39 - aerial duel, won - pitch_x 0.5813, pitch_y 0.7200",PASS,events csv row 85
+B sample event,"csv row 168: Foul Isiah 1st half 10:21 (0.5138, 0.7341)",marker in offsides_fouls_1st_half.svg,"Isiah 10:21 - foul committed - pitch_x 0.5138, pitch_y 0.7341",PASS,events csv row 168
+B sample event,"csv row 73: Interception Isiah 2nd half 52:13 (0.5736, 0.7224)",marker in interceptions_2nd_half_numbered.svg,"#4 Isiah 52:13 - pitch_x 0.5736, pitch_y 0.7224",PASS,events csv row 73
+B sample event,"csv row 12: Duel James 2nd half 87:31 (0.5752, 0.6918)",marker in duels_2nd_half_numbered.svg,"#39 James 87:31 - aerial duel, lost - pitch_x 0.5752, pitch_y 0.6918",PASS,events csv row 12
+B sample event,"csv row 96: Interception Isiah 1st half 38:49 (0.5138, 0.5341)",marker in interceptions_1st_half_numbered.svg,"#19 Isiah 38:49 - pitch_x 0.5138, pitch_y 0.5341",PASS,events csv row 96
+B sample event,"csv row 241: Interception Sam W 1st half 0:15 (0.4908, 0.1553)",marker in interceptions_1st_half_numbered.svg,"#1 Sam W 0:15 - pitch_x 0.4908, pitch_y 0.1553",PASS,events csv row 241
+B sample event,"csv row 34: Interception Tom 2nd half 68:51 (0.7623, 0.6376)",marker in interceptions_2nd_half_numbered.svg,"#17 Tom 68:51 - pitch_x 0.7623, pitch_y 0.6376",PASS,events csv row 34
+B sample event,"csv row 97: Duel James 1st half 38:39 (0.5537, 0.1741)",marker in duels_1st_half_numbered.svg,"#28 James 38:39 - aerial duel, won - pitch_x 0.5537, pitch_y 0.1741",PASS,events csv row 97
+B sample event,"csv row 83: Duel Nick 2nd half 47:13 (0.7853, 0.3035)",marker in duels_2nd_half_numbered.svg,"#1 Nick 47:13 - aerial duel, won - pitch_x 0.7853, pitch_y 0.3035",PASS,events csv row 83
+B sample event,"csv row 74: Interception 2nd half 52:13 - no player, no position","listed in key as not recorded, no marker",listed,PASS,events csv row 74
+B sample player,"Azer: passes completed/attempted 23/29, 79%",in player table,page 9,PASS,passing csv
+B sample player,"Kofi G: passes completed/attempted 39/48, 81%",in player table,page 9,PASS,passing csv
+B sample player,"Sam: passes completed/attempted 8/18, 44%",in player table,page 9,PASS,passing csv
+B sample player,"Sam W: passes completed/attempted 18/22, 82%",in player table,page 9,PASS,passing csv
+B sample player,"Tom: passes completed/attempted 29/34, 85%",in player table,page 9,PASS,passing csv
+B sample player,"Oscar Q: passes completed/attempted 1/1, 100%",in player table,page 10,PASS,passing csv
+B sample pass,chain 15 (1st half) pass 2 by Tom: chain_length 7 = Pass rows in chain,7,7,PASS,passing csv
+B sample pass,chain 113 (2nd half) pass 1 by Tom: chain_length 1 = Pass rows in chain,1,1,PASS,passing csv
+B sample pass,chain 56 (1st half) pass 1 by Tom: chain_length 2 = Pass rows in chain,2,2,PASS,passing csv
+B sample pass,chain 32 (1st half) pass 3 by James: chain_length 3 = Pass rows in chain,3,3,PASS,passing csv
+B sample pass,chain 52 (1st half) pass 3 by Tom: chain_length 6 = Pass rows in chain,6,6,PASS,passing csv
+B sample pass,chain 18 (1st half) pass 8 by Aaron: chain_length 9 = Pass rows in chain,9,9,PASS,passing csv
+B sample pass,chain 100 (2nd half) pass 2 by James: chain_length 2 = Pass rows in chain,2,2,PASS,passing csv
+B sample pass,chain 78 (2nd half) pass 5 by Stavros: chain_length 7 = Pass rows in chain,7,7,PASS,passing csv
+B sample pass,chain 86 (2nd half) pass 1 by Charles: chain_length 2 = Pass rows in chain,2,2,PASS,passing csv
+B sample pass,chain 5 (1st half) pass 1 by Kofi G: chain_length 5 = Pass rows in chain,5,5,PASS,passing csv
+C player table,Azer: shots/on = 4/3,in row,found,PASS,events csv / passing csv
+C player table,Azer: passes = 23/29,in row,found,PASS,events csv / passing csv
+C player table,Azer: duels = 2/0  0%,in row,found,PASS,events csv / passing csv
+C player table,Azer: interceptions = 5,in row,found,PASS,events csv / passing csv
+C player table,Azer: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Azer: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Azer: corners = 1,in row,found,PASS,events csv / passing csv
+C player table,Stavros: shots/on = 1/0,in row,found,PASS,events csv / passing csv
+C player table,Stavros: passes = 23/35,in row,found,PASS,events csv / passing csv
+C player table,Stavros: duels = 1/1  100%,in row,found,PASS,events csv / passing csv
+C player table,Stavros: interceptions = 4,in row,found,PASS,events csv / passing csv
+C player table,Stavros: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Stavros: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Stavros: corners = 3,in row,found,PASS,events csv / passing csv
+C player table,Tom: shots/on = -,in row,found,PASS,events csv / passing csv
+C player table,Tom: passes = 29/34,in row,found,PASS,events csv / passing csv
+C player table,Tom: duels = 9/7  78%,in row,found,PASS,events csv / passing csv
+C player table,Tom: interceptions = 2,in row,found,PASS,events csv / passing csv
+C player table,Tom: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Tom: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Tom: corners = 1,in row,found,PASS,events csv / passing csv
+C player table,Isiah: shots/on = -,in row,found,PASS,events csv / passing csv
+C player table,Isiah: passes = 15/17,in row,found,PASS,events csv / passing csv
+C player table,Isiah: duels = 11/5  45%,in row,found,PASS,events csv / passing csv
+C player table,Isiah: interceptions = 11,in row,found,PASS,events csv / passing csv
+C player table,Isiah: fouls = 1,in row,found,PASS,events csv / passing csv
+C player table,Isiah: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Isiah: corners = -,in row,found,PASS,events csv / passing csv
+C player table,James: shots/on = 1/0,in row,found,PASS,events csv / passing csv
+C player table,James: passes = 36/48,in row,found,PASS,events csv / passing csv
+C player table,James: duels = 9/4  44%,in row,found,PASS,events csv / passing csv
+C player table,James: interceptions = 2,in row,found,PASS,events csv / passing csv
+C player table,James: fouls = 1,in row,found,PASS,events csv / passing csv
+C player table,James: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,James: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: shots/on = 2/1,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: passes = 39/48,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: duels = 7/4  57%,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: interceptions = 7,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Kofi G: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Sam: shots/on = 6/4,in row,found,PASS,events csv / passing csv
+C player table,Sam: passes = 8/18,in row,found,PASS,events csv / passing csv
+C player table,Sam: duels = 5/4  80%,in row,found,PASS,events csv / passing csv
+C player table,Sam: interceptions = -,in row,found,PASS,events csv / passing csv
+C player table,Sam: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Sam: offsides = 1,in row,found,PASS,events csv / passing csv
+C player table,Sam: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Nick: shots/on = 1/0,in row,found,PASS,events csv / passing csv
+C player table,Nick: passes = 36/45,in row,found,PASS,events csv / passing csv
+C player table,Nick: duels = 21/10  48%,in row,found,PASS,events csv / passing csv
+C player table,Nick: interceptions = 3,in row,found,PASS,events csv / passing csv
+C player table,Nick: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Nick: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Nick: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Charles: shots/on = -,in row,found,PASS,events csv / passing csv
+C player table,Charles: passes = 24/28,in row,found,PASS,events csv / passing csv
+C player table,Charles: duels = 7/7  100%,in row,found,PASS,events csv / passing csv
+C player table,Charles: interceptions = 7,in row,found,PASS,events csv / passing csv
+C player table,Charles: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Charles: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Charles: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Sam W: shots/on = 1/0,in row,found,PASS,events csv / passing csv
+C player table,Sam W: passes = 18/22,in row,found,PASS,events csv / passing csv
+C player table,Sam W: duels = 7/4  57%,in row,found,PASS,events csv / passing csv
+C player table,Sam W: interceptions = 3,in row,found,PASS,events csv / passing csv
+C player table,Sam W: fouls = 1,in row,found,PASS,events csv / passing csv
+C player table,Sam W: offsides = 1,in row,found,PASS,events csv / passing csv
+C player table,Sam W: corners = -,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: shots/on = -,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: passes = 1/1,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: duels = 2/0  0%,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: interceptions = -,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: fouls = -,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: offsides = -,in row,found,PASS,events csv / passing csv
+C player table,Oscar Q: corners = -,in row,found,PASS,events csv / passing csv
+FLAG,Possession: windows/halves are analyst estimates,only the 56% total is the analyst figure; tags cover 0:00-17:58 of the 1st half only,only the 56% total is the analyst figure; tags cover 0:00-17:58 of the 1st half only,FLAG,data audit
+FLAG,Event row 74 (52:13 interception),"no player, no position: counted in team interceptions (45; per-player tables hold 44), no marker, listed in the key","no player, no position: counted in team interceptions (45; per-player tables hold 44), no marker, listed in the key",FLAG,data audit
+FLAG,Shot ~75:00,events: Sam Pilkington 75:11 on target; passing log: Sam Winsbury 75:02 (same place). Analyst confirmed Pilkington: passing log corrected (match.json passing_corrections),events: Sam Pilkington 75:11 on target; passing log: Sam Winsbury 75:02 (same place). Analyst confirmed Pilkington: passing log corrected (match.json passing_corrections),FLAG,data audit
+FLAG,Name fixes,"events 'Azer' -> Azer Sedrak, 'Stavros Arkriviadis' -> Stavros Akriviadis; passing 'Stavros', 'Aaron' (goalkeeper, #1) expanded","events 'Azer' -> Azer Sedrak, 'Stavros Arkriviadis' -> Stavros Akriviadis; passing 'Stavros', 'Aaron' (goalkeeper, #1) expanded",FLAG,data audit

@@ -118,13 +118,15 @@ def save(parts, name, n):
 def ordered(frame):
     f = frame.copy()
     f['order'] = -f.index                       # the log is newest-first, so a higher row is earlier within the same second
-    f['pitch_x'] = pd.to_numeric(f['pitch_x'])
-    f['pitch_y'] = pd.to_numeric(f['pitch_y'])
+    f['pitch_x'] = pd.to_numeric(f['pitch_x'], errors='coerce')
+    f['pitch_y'] = pd.to_numeric(f['pitch_y'], errors='coerce')
     return f.sort_values(['t', 'order'])
 
 
 def interceptions(period):
-    d = ordered(MINE[(MINE['event_type'] == 'Interception') & (MINE['period'] == period)])
+    allint = ordered(MINE[(MINE['event_type'] == 'Interception') & (MINE['period'] == period)])
+    d = allint[allint['pitch_x'].notna()]
+    unrec = allint[allint['pitch_x'].isna()]           # logged without player or position: not drawn, listed in the key
     ax = d['pitch_x'] if period != FLIP_HALF else 1 - d['pitch_x']
     zone = pd.cut(ax, [-0.001, 1 / 3, 2 / 3, 1.001], right=False, labels=['Low', 'Mid', 'High'])
     counts = {z: int((zone == z).sum()) for z in ['Low', 'Mid', 'High']}
@@ -137,9 +139,12 @@ def interceptions(period):
         parts.append(f'<g><title>{tip}</title>{numbered_circle(r.pitch_x * W, r.pitch_y * H, n, BLUE)}</g>')
         rows.append((n, f'{r.player_name} {clock(r.t)}'))
     arrow = '&#8594;' if direction == 'right' else '&#8592;'
-    parts.append(text(W / 2, 3120, f'{period}: attacking {arrow} ({len(d)} interceptions)', size=120))
+    for r in unrec.itertuples():
+        rows.append(('-', f'{clock(r.t)}  not recorded'))
+    extra = f', {len(unrec)} not drawn' if len(unrec) else ''
+    parts.append(text(W / 2, 3120, f'{period}: attacking {arrow} ({len(allint)} interceptions{extra})', size=120))
     parts.append(key_block(rows, 'Key (time order)'))
-    return save(parts, f'interceptions_{period[:3]}_half_numbered.svg', len(d)), len(d)
+    return save(parts, f'interceptions_{period[:3]}_half_numbered.svg', len(rows)), len(allint)
 
 
 def duels(period):

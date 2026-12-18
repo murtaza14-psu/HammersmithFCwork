@@ -1,0 +1,20 @@
+Data check - Hammersmith FC vs Southgate (2026-12-05)
+
+Event log   : Hammersmith_vs_Southgate_2026-12-05.csv  (243 rows)
+Passing log : Hammersmith_vs_Southgate_2026-12-05_passing.csv  (467 rows)
+Opponent    : Southgate
+Goals conceded: {'1st half': 0, '2nd half': 0}
+Goalkeeper  : Aaron
+Starters    : Aaron, Azer, Charles, Isiah, James, Kofi G, Nick, Sam, Sam W, Stavros, Tom
+
+Names corrected automatically
+  - event log: 'Azer' -> 'Azer Sedrak' (12x)
+  - event log: 'Stavros Arkriviadis' -> 'Stavros Akriviadis' (9x)
+  - passing log: 'Stavros' -> 'Stavros Akriviadis' (63x)
+  - passing log: 'Aaron' -> 'Aaron McGuigan' (37x)
+
+Warnings - worth a look
+  - event log: file row 74 (Interception at 52:13) has no player and no pitch position: it is counted in the team totals but is not drawn on the maps (listed in the key as not recorded) and belongs to no player.
+
+Notes
+  - passing log: the shooter at 2nd half 75:02 changed from Sam Winsbury to Sam Pilkington on the analyst instruction (the event log has this shot by that player).

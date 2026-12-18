@@ -17,7 +17,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (CFG, DERIVED, DIR_TEXT, DIRECTION, ENGINE, FLIP_HALF, FULL, GOALKEEPER, HALVES, JERSEY, JERSEY_LABEL, OPP, PASS_DIR, PERIODS, REPORT, STARTERS,  # noqa: E402
                     TEAM, TEMPLATE, VIS, clock, load_events)
-from event_metrics import WINDOWS, event_metrics  # noqa: E402
+from event_metrics import WINDOWS, apply_possession_manual, event_metrics  # noqa: E402
 from report_lib import (LAND_W, MAROON, TEXT_W, DocxPackage, block_table, grid_table, kpi_table, note, run, spacer)  # noqa: E402
 
 OPP_NAME = OPP
@@ -59,6 +59,7 @@ SUBTITLE = f'Hammersmith FC vs {OPP_NAME} ({DATE_SHORT})'
 
 EV = load_events()
 E = event_metrics(EV, FLIP_HALF)
+E = apply_possession_manual(E, CFG)
 M = json.load(open(os.path.join(PASS_DIR, 'passing_metrics.json')))
 P = pd.read_csv(os.path.join(PASS_DIR, 'passes_enriched.csv'))
 C = pd.read_csv(os.path.join(PASS_DIR, 'chains_enriched.csv'))
@@ -196,7 +197,7 @@ def card_note(cards):
 
 def opp_half_interceptions(period):
     q = MINE[(MINE['event_type'] == 'Interception') & (MINE['period'] == period)]
-    px = pd.to_numeric(q['pitch_x'])
+    px = pd.to_numeric(q['pitch_x'], errors='coerce')
     ax = px if period != FLIP_HALF else 1 - px
     return int((ax >= 0.5).sum())
 
@@ -359,22 +360,28 @@ def team_stats(pk):
         ('Ground duels / won', [pair_(d['ground'], d['ground_won']) for d in D]),
     ]))
     S.append(note('Low / medium / high = own third / middle third / attacking third of the pitch, measured along its length in '
-                  "Hammersmith's attacking direction.", before=60, after=120))
+                  "Hammersmith's attacking direction."
+                  + (' The interception logged without a position is not in the low / medium / high counts or on the map.'
+                     if ((MINE['event_type'] == 'Interception') & (MINE['player_name'] == '')).any() else ''), before=60, after=120))
     S.append(pk.image_full(f'{VIS}/duels_1st_half_numbered.png', 7.0,
                            caption='Duels type, outcome, locations in first half (attacking @@1ST@@). Triangle = aerial, circle = ground; blue = won, '
                                    'red = lost. Numbers follow time order; the key gives player, time, type and outcome.'))
     S.append(pk.image_full(f'{VIS}/duels_2nd_half_numbered.png', 7.0,
                            caption='Duels type, outcome, locations in second half (attacking @@2ND@@).'))
-    pt = E['possession_time']
+    pt = E['possession_time'] or {'seconds': None, 'avg': None, 'out_of_play': None}
+    PM_MANUAL = bool(CFG.get('possession_manual'))
+    nm = lambda v: 'n/a' if v is None else mmss(v)
     S.append(block_table('Possession', ['Hammersmith FC'], [
         ('Ball possession, %', [f"{rp(E['possession']['total'])}%"]),
         ('1st half', [f"{rp(E['possession']['1st half'])}%"], True),
         ('2nd half', [f"{rp(E['possession']['2nd half'])}%"], True),
-        ('Possession time (mm:ss)', [mmss(pt['seconds'])]),
-        ('Average possession duration', [mmss(pt['avg'])]),
-        ('Out-of-play time', [mmss(pt['out_of_play'])]),
+        *([] if PM_MANUAL else [('Possession time (mm:ss)', [nm(pt['seconds'])]),
+        ('Average possession duration', [nm(pt['avg'])]),
+        ('Out-of-play time', [nm(pt['out_of_play'])])]),
     ], widths=(4506, 3000)))
-    S.append(note('Possession = Hammersmith time with the ball as a share of the time either team had it (out-of-play time is not '
+    S.append(note('Possession over the whole match is the figure tracked by the analyst; the half and 15-minute values are estimates that average to it.'
+                  if PM_MANUAL else
+                  'Possession = Hammersmith time with the ball as a share of the time either team had it (out-of-play time is not '
                   "counted for either team). Out-of-play time includes stoppages such as injuries and substitutions.", before=60, after=0))
     return ''.join(S)
 
@@ -402,17 +409,18 @@ def player_stats(pk):
                      dash(s['interceptions']), dash(s['clearances']), dash(s['blocks']), dash(s['fouls']), dash(s['offsides']),
                      dash(s['corners'])])
     tot = lambda k: sum(PES[n][k] for n in ORDER)
+    UNREC = int(((MINE['event_type'] == 'Interception') & (MINE['player_name'] == '')).sum())      # interceptions logged without a player
     total = ['', 'Team total', '', '', str(tot('goals')), str(tot('assists')), f"{tot('shots')}/{tot('on_target')}", str(PT['key_passes']),
              pair_(PT['completed'], PT['attempted']), f"{PT['completion_pct']}%",
-             f"{tot('duels')}/{tot('duels_won')}  {pct(tot('duels_won'), tot('duels'))}", str(tot('interceptions')), str(tot('clearances')),
+             f"{tot('duels')}/{tot('duels_won')}  {pct(tot('duels_won'), tot('duels'))}", str(tot('interceptions') + UNREC), str(tot('clearances')),
              str(tot('blocks')), str(tot('fouls')), str(tot('offsides')), str(tot('corners'))]
-    assert tot('goals') == T['goals'] and tot('shots') == T['shots'] and tot('duels') == T['duels'] and tot('interceptions') == T['interceptions']
+    assert tot('goals') == T['goals'] and tot('shots') == T['shots'] and tot('duels') == T['duels'] and tot('interceptions') + UNREC == T['interceptions']
     assert tot('clearances') == T['clearances'] and tot('blocks') == T['blocks'] and tot('fouls') == T['fouls'] and tot('corners') == T['corners']
     assert tot('offsides') == T['offsides'] and sum(PM[n]['key_passes'] for n in ORDER) == PT['key_passes']
     S.append(grid_table(headers, rows, widths, ['center', 'left', 'left'] + ['center'] * 14, total=total))
     S.append(note('Shots include goals, and "on target" includes goals. Chances created = key passes: the last completed pass before a '
                   'shot, from the passing log. Mins = minutes on the pitch on the match clock (0:00 to ' + clock(END_T) + '). '
-                  + clash_text(), before=80, after=100))
+                  + clash_text() + (f' The team total of interceptions includes {UNREC} whose player was not recorded.' if UNREC else ''), before=80, after=100))
     S.append(pk.heading('Substitutions'))
     rows = []
     for i, r in enumerate(SUBS, 1):
@@ -466,7 +474,7 @@ def goalkeeper(pk):
     ]))
     S.append(spacer(120))
     saves = MINE[MINE['event_type'] == 'Save'].sort_values('t')
-    rows = [[str(i), clock(r.t), r.period[:3], r.outcome.capitalize()] for i, r in enumerate(saves.itertuples(), 1)]
+    rows = [[str(i), clock(r.t), r.period[:3], r.outcome.capitalize() if r.outcome else 'Not recorded'] for i, r in enumerate(saves.itertuples(), 1)]
     S.append(grid_table(['#', 'Time', 'Half', 'Save type'], rows, [700, 3000, 3000, 3506]))
     S.append(note(f"Goals conceded: {'none' if GA == 0 else GA} (final score {GF}-{GA}; opposition goals are not part of the event log"
                   + ('' if GA == 0 else ', so the goals conceded were entered by the analyst') + ').'

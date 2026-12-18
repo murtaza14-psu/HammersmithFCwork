@@ -1,0 +1,108 @@
+
+===== Passing analysis (passing_analysis.py) =====
+attempted 351, completed 275 (78%), missed 76, chains 116, to shot 9, receivers known 270
+by half {'1st half': (199, 160, 80), '2nd half': (152, 115, 76)}
+by period {'1-15': (72, 59, 82, 19), '16-30': (74, 56, 76, 24), '31-45+': (53, 45, 85, 17), '46-60': (41, 30, 73, 15), '61-75': (60, 45, 75, 21), '76-91+': (51, 40, 78, 20)}
+buckets [('0', 15), ('1', 34), ('2', 21), ('3-4', 31), ('5-6', 7), ('7-9', 7), ('10+', 1)]
+longest [(10, '1st half', '15:02', 'Missed pass'), (8, '1st half', '12:54', 'Missed pass'), (8, '1st half', '31:53', 'Missed pass'), (7, '1st half', '8:01', 'Missed pass')]
+enders [('Stavros', 18), ('Azer', 16), ('James', 16), ('Sam', 16), ('Nick', 11), ('Kofi G', 10)] no ender 5
+self passes []
+unmatched event shots {'shot_chains': 9, 'matched_to_event_log': 9, 'chain_shots_not_in_event_log': [], 'event_log_shots': 16, 'event_shots_without_chain': ['2nd half 90:54 Sam (off_target)', '2nd half 82:51 Kofi G (blocked)', '2nd half 61:29 Sam (off_target)', '1st half 42:47 Sam W (off_target)', '1st half 31:27 Azer (on_target)', '1st half 30:54 Azer (on_target)', '1st half 26:31 Sam (on_target)']}
+
+
+
+===== Shot, duel, interception, foul and offside maps (event_maps.py) =====
+--- cell 15
+Hammersmith FC interceptions by pitch zone
+period  1st half  2nd half  Overall
+zone                               
+Low           10         8       18
+Mid           10        16       26
+High           0         0        0
+1st half: 20 points plotted, 20 labelled; saved ../visualizations/interceptions_1st_half.svg
+2nd half: 24 points plotted, 24 labelled; saved ../visualizations/interceptions_2nd_half.svg
+--- cell 16
+1st half: 20 points, all labelled; saved ../visualizations/interceptions_1st_half_word.svg
+2nd half: 24 points, all labelled; saved ../visualizations/interceptions_2nd_half_word.svg
+--- cell 21
+1st half: 35 duels plotted and labelled; saved ../visualizations/duels_1st_half.svg
+2nd half: 46 duels plotted and labelled; saved ../visualizations/duels_2nd_half.svg
+--- cell 23
+1st half: 7 shots plotted and labelled; saved ../visualizations/shots_1st_half.svg
+2nd half: 9 shots plotted and labelled; saved ../visualizations/shots_2nd_half.svg
+--- cell 24
+16 shots; heat map saved to shots_heatmap.svg
+--- cell 25
+1st half: 4 events plotted and labelled (2 offsides, 2 fouls); saved ../visualizations/offsides_fouls_1st_half.svg
+2nd half: 1 events plotted and labelled (0 offsides, 1 fouls); saved ../visualizations/offsides_fouls_2nd_half.svg
+Total plotted: 5 (should equal 2 offsides + 4 fouls = 6)
+
+
+
+===== Numbered interception and duel maps (numbered_event_maps.py) =====
+('C:\\Users\\murta\\Downloads\\visualizations\\vs southgate\\visualizations\\interceptions_1st_half_numbered.svg', 20) ('C:\\Users\\murta\\Downloads\\visualizations\\vs southgate\\visualizations\\duels_1st_half_numbered.svg', 35)
+('C:\\Users\\murta\\Downloads\\visualizations\\vs southgate\\visualizations\\interceptions_2nd_half_numbered.svg', 25) ('C:\\Users\\murta\\Downloads\\visualizations\\vs southgate\\visualizations\\duels_2nd_half_numbered.svg', 46)
+
+
+
+===== Passing maps (passing_pitch_maps.py) =====
+1st half network {'pairs_shown': 33, 'passes_in_network': 158}
+2nd half network {'pairs_shown': 29, 'passes_in_network': 112}
+1st half longest 20 10 longest to shot 33 7
+2nd half longest 78 7 longest to shot 85 5
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_network_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_zones_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_accuracy_zones_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_heatmap_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\key_passes_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\chain_starts_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\missed_passes_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_network_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_zones_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_accuracy_zones_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\pass_heatmap_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\key_passes_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\chain_starts_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\missed_passes_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\longest_chain_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\longest_shot_move_1st.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\longest_chain_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\longest_shot_move_2nd.svg
+C:\Users\murta\Downloads\visualizations\vs southgate\passing\player_pass_maps.svg
+
+
+
+===== Turning the maps into pictures (svg_to_png.py) =====
+34 pictures written (browser: chrome.exe)
+
+
+
+===== Charts (charts.py) =====
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_possession.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_shots.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_chances.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_duels_won.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_interceptions.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_shot_accumulation.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_chains_per_period.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_completion_per_period.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_passes_per_period.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_missed_reasons_per_period.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_chain_timeline.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_chain_length_outcomes.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_player_passes.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_chain_enders.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_completion_by_third.png
+C:\Users\murta\Downloads\visualizations\vs southgate\report\charts\chart_pass_matrix.png
+
+
+
+===== Word report (build_report.py) =====
+written C:\Users\murta\Downloads\visualizations\vs southgate\report\Hammersmith_FC_vs_Southgate_Match_Report.docx entries 38
+
+
+
+===== Word report (page numbers) (build_report.py) =====
+written C:\Users\murta\Downloads\visualizations\vs southgate\report\Hammersmith_FC_vs_Southgate_Match_Report.docx entries 38
+
+

@@ -1,0 +1,107 @@
+{
+ "team": "Hammersmith FC",
+ "opponent": "Southgate",
+ "date": "2026-12-05",
+ "goals_against": {
+  "1st half": 0,
+  "2nd half": 0
+ },
+ "goals_against_total": null,
+ "opposition_goals": [],
+ "first_half_direction": "left-to-right",
+ "short": {
+  "Aaron McGuigan": "Aaron",
+  "Azer Sedrak": "Azer",
+  "Charles Frimpong": "Charles",
+  "Isiah Fraser": "Isiah",
+  "James Tullet": "James",
+  "Kofi Gay": "Kofi G",
+  "Nick Wharton": "Nick",
+  "Oscar Quaye": "Oscar Q",
+  "Sam Pilkington": "Sam",
+  "Sam Winsbury": "Sam W",
+  "Stavros Akriviadis": "Stavros",
+  "Tom McGivern": "Tom"
+ },
+ "jersey": {
+  "Aaron": 1,
+  "Azer": 7,
+  "Charles": 12,
+  "Isiah": 4,
+  "James": 6,
+  "Kofi G": 8,
+  "Nick": 11,
+  "Oscar Q": 15,
+  "Sam": 9,
+  "Sam W": 14,
+  "Stavros": 10,
+  "Tom": 3
+ },
+ "jersey_labels": {
+  "Aaron": "1",
+  "Azer": "7",
+  "Charles": "12",
+  "Isiah": "4",
+  "James": "6",
+  "Kofi G": "8",
+  "Nick": "11",
+  "Oscar Q": "15",
+  "Sam": "9",
+  "Sam W": "14",
+  "Stavros": "10",
+  "Tom": "3"
+ },
+ "starters": [
+  "Aaron",
+  "Azer",
+  "Charles",
+  "Isiah",
+  "James",
+  "Kofi G",
+  "Nick",
+  "Sam",
+  "Sam W",
+  "Stavros",
+  "Tom"
+ ],
+ "goalkeeper": "Aaron",
+ "periods": [
+  "1-15",
+  "16-30",
+  "31-45+",
+  "46-60",
+  "61-75",
+  "76-91+"
+ ],
+ "clashes": [],
+ "acknowledgement": null,
+ "possession_manual": {
+  "total": 56,
+  "halves": {
+   "1st half": 57.943,
+   "2nd half": 54.0654
+  },
+  "windows": {
+   "W1": 62,
+   "W2": 58,
+   "W3": 54,
+   "W4": 57,
+   "W5": 51,
+   "W6": 54.3639
+  },
+  "note": "Possession was tagged only for 0:00-17:58 of the 1st half. Match total 56% is the analyst figure. The six 15-minute values are estimates chosen by the analyst request (max 62%) so that their time-weighted average (windows 900/900/939/837/900/1014 s) is exactly 56%; the half values are the same weighted averages."
+ },
+ "notes": [
+  "Ball possession was recorded for the whole match only as a total (56%). The half and 15-minute possession values are estimates that average to that total.",
+  "One interception (2nd half, 52:13) was logged without the player or the pitch position: it is counted in the team total but is not drawn on the map and is not credited to a player."
+ ],
+ "files": {
+  "events": "Hammersmith_vs_Southgate_2026-12-05.csv",
+  "passing": "Hammersmith_vs_Southgate_2026-12-05_passing.csv"
+ },
+ "half_bounds": {
+  "ht_end": 2739,
+  "second_start": 2763,
+  "end": 5514
+ }
+}

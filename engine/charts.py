@@ -18,7 +18,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import FLIP_HALF, round_half_up, HALVES, HERE, PASS_DIR, PERIODS, TEAM, load_events  # noqa: E402
-from event_metrics import WINDOWS, event_metrics  # noqa: E402
+from event_metrics import WINDOWS, apply_possession_manual, event_metrics  # noqa: E402
 
 OUT = os.path.join(HERE, 'report', 'charts')
 os.makedirs(OUT, exist_ok=True)
@@ -27,6 +27,8 @@ P = pd.read_csv(os.path.join(PASS_DIR, 'passes_enriched.csv'))
 C = pd.read_csv(os.path.join(PASS_DIR, 'chains_enriched.csv'))
 EV = load_events()
 E = event_metrics(EV, FLIP_HALF)
+from common import CFG  # noqa: E402
+E = apply_possession_manual(E, CFG)
 MAROON, NAVY, GREY, LIGHT, AMBER = '#8C1D40', '#1F4E79', '#B8B8B8', '#DDDDDD', '#D49A1A'
 INK, MUTED = '#222222', '#555555'
 HT_MIN = E['half_bounds']['1st half'][1] / 60
