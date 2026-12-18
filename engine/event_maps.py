@@ -18,6 +18,19 @@ WISEMAN_CSV = 'Hammersmith_FC_vs_Wiseman_FC_2026-10-17_new.csv'
 # for shots taken from further out, and for a half without any shots.
 FIXES = {
     23: [
+        ("return 'goal' if row['event_type'] == 'Goal' else row['outcome']",
+         "return 'goal' if row['event_type'] == 'Goal' else (row['outcome'] or 'unknown')"),
+        ("'off_target': ('Off target', '#dc2626'), 'blocked': ('Blocked', '#e5e7eb')}",
+         "'off_target': ('Off target', '#dc2626'), 'blocked': ('Blocked', '#e5e7eb'), 'unknown': ('Result not recorded', '#9ca3af')}"),
+        ("    return f'<rect x=\"{x - 50:.1f}\" y=\"{y - 50:.1f}\" width=\"100\" height=\"100\" {common}/>'   # blocked: square",
+         "    if k == 'unknown':     # a shot found in only one file, with no result logged: triangle\n"
+         "        return f'<polygon points=\"{x:.1f},{y - 70:.1f} {x + 66:.1f},{y + 50:.1f} {x - 66:.1f},{y + 50:.1f}\" {common}/>'\n"
+         "    return f'<rect x=\"{x - 50:.1f}\" y=\"{y - 50:.1f}\" width=\"100\" height=\"100\" {common}/>'   # blocked: square"),
+        ("    for k in ('goal', 'on_target', 'off_target', 'blocked'):\n        parts.append(marker(x + 70, y, k))",
+         "    for k in ('goal', 'on_target', 'off_target', 'blocked') + (('unknown',) if ((shots['outcome'] == '') & (shots['event_type'] == 'Shot')).any() else ()):\n        parts.append(marker(x + 70, y, k))"),
+        ("f'{counts[\"off_target\"]} off target, {counts[\"blocked\"]} blocked</text>')",
+         "f'{counts[\"off_target\"]} off target, {counts[\"blocked\"]} blocked' + (f', {counts[\"unknown\"]} result not recorded' if counts['unknown'] else '') + '</text>')"),
+        ("rank = {'blocked': 0, 'off_target': 1, 'on_target': 2, 'goal': 3}", "rank = {'unknown': 0, 'blocked': 0, 'off_target': 1, 'on_target': 2, 'goal': 3}"),
         ("x_lo, x_hi = (1800, W) if direction == 'right' else (0, 3200)     # crop to the attacking half",
          "_xs = [v * W for v in half['pitch_x']] or [W / 2]\n"
          "    x_lo, x_hi = ((max(0, min(1800, int(min(_xs)) - 1250)), W) if direction == 'right' "
@@ -28,7 +41,9 @@ FIXES = {
     ],
     24: [("heat /= heat.max()", "heat /= (heat.max() or 1)")],
     # the Wiseman notebook ends cell 25 with a check hard-coded to that match (2 offsides + 4 fouls = 6)
-    25: [("assert len(ev) == 6", 'assert len(ev) == int(ev["event_type"].isin(["Offside", "Foul"]).sum())')],
+    25: [("assert ev['pitch_x'].notna().all() and ev['pitch_y'].notna().all()",
+          "ev = ev.dropna(subset=['pitch_x', 'pitch_y']).copy()      # a foul / offside logged without a position is counted in the tables but not drawn"),
+         ("assert len(ev) == 6", 'assert len(ev) == int(ev["event_type"].isin(["Offside", "Foul"]).sum())')],
 }
 
 

@@ -331,6 +331,10 @@ def run(match, conceded=None, date_arg=None):
         for col in ('pitch_x', 'pitch_y'):
             v = pd.to_numeric(sel[col], errors='coerce')
             bad = [i + 2 for i in sel.index[v.isna() | (v < 0) | (v > 1)]]
+            if bad and df is ev and set(sel.loc[[b - 2 for b in bad], 'event_type']) <= {'Foul', 'Offside'} and v.loc[[b - 2 for b in bad]].isna().all():
+                log.warn(f'{label}: {col} is empty for a Foul/Offside in file rows ' + ', '.join(map(str, bad[:15]))
+                         + '; it is counted in the tables but cannot be drawn on the map (no position was logged, none is estimated).')
+                continue
             if bad:
                 log.error(f'{label}: {col} is empty or outside 0-1 in file rows ' + ', '.join(map(str, bad[:15])))
     if not (ev['event_type'] == 'Possession').any():
@@ -474,6 +478,8 @@ def run(match, conceded=None, date_arg=None):
         ga = {h: sum(g['period'] == h for g in opp_goals) for h in ('1st half', '2nd half')}
     if conceded is not None:
         ga = {'1st half': conceded[0], '2nd half': conceded[1]}
+    if not ga and user.get('goals_against_total') is not None:      # only the final total is known: the split by half stays empty
+        ga = {'1st half': None, '2nd half': None}
     if not ga:
         print(f'\nThe logs do not record the opposition goals, so please tell me ({TEAM} vs {opponent}):')
         ga = {'1st half': ask_int('  goals conceded by Hammersmith in the 1st half'),
@@ -482,6 +488,8 @@ def run(match, conceded=None, date_arg=None):
             log.warn('Goals conceded were not given: 0 was assumed. Put "goals_against" in match.json or run with --conceded A B.')
     user_out = {'_notes': 'Edit a value and run make_report.py again. Delete a line to have it worked out again.',
                 'opponent': opponent, 'date': date.isoformat(), 'goals_against': ga}
+    if user.get('goals_against_total') is not None:
+        user_out['goals_against_total'] = int(user['goals_against_total'])
     if gk:
         user_out['goalkeeper'] = gk
     for key in ('first_half_direction', 'opposition_goals', 'short_names', 'starters', 'notes', 'acknowledgement'):
@@ -516,7 +524,8 @@ def run(match, conceded=None, date_arg=None):
     ps.to_csv(os.path.join(derived, 'passing_clean.csv'), index=False)
     S = lambda n: shorts[n]
     cfg = {'team': TEAM, 'opponent': opponent, 'date': date.isoformat(),
-           'goals_against': {'1st half': int(ga['1st half']), '2nd half': int(ga['2nd half'])}, 'opposition_goals': opp_goals, 'first_half_direction': direction,
+           'goals_against': {h: (None if ga[h] is None else int(ga[h])) for h in ('1st half', '2nd half')},
+           'goals_against_total': (int(user['goals_against_total']) if user.get('goals_against_total') is not None else None), 'opposition_goals': opp_goals, 'first_half_direction': direction,
            'short': shorts, 'jersey': {S(n): jersey[n] for n in players}, 'jersey_labels': {S(n): labels_full[n] for n in players},
            'starters': [S(n) for n in starters], 'goalkeeper': S(gk) if gk else None, 'periods': periods,
            'clashes': [[S(n) for n in ns] for ns in clashes], 'acknowledgement': user.get('acknowledgement'), 'notes': user.get('notes'),

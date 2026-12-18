@@ -51,7 +51,10 @@ DATE_LONG = f'{DATE.day:02d}-{MONTHS[DATE.month - 1][:3]}-{DATE.year}'
 DATE_SHORT = f'{DATE.day:02d}.{DATE.month:02d}.{DATE.year}'
 DATE_WORDS = f'{DATE.day} {MONTHS[DATE.month - 1]} {DATE.year}'
 GA1, GA2 = CFG['goals_against']['1st half'], CFG['goals_against']['2nd half']
-GA = GA1 + GA2
+if GA1 is None or GA2 is None:                                 # only the final total is known (match.json "goals_against_total")
+    GA, GA1, GA2 = CFG['goals_against_total'], 'n/a', 'n/a'
+else:
+    GA = GA1 + GA2
 SUBTITLE = f'Hammersmith FC vs {OPP_NAME} ({DATE_SHORT})'
 
 EV = load_events()
@@ -59,7 +62,7 @@ E = event_metrics(EV, FLIP_HALF)
 M = json.load(open(os.path.join(PASS_DIR, 'passing_metrics.json')))
 P = pd.read_csv(os.path.join(PASS_DIR, 'passes_enriched.csv'))
 C = pd.read_csv(os.path.join(PASS_DIR, 'chains_enriched.csv'))
-SHOT_RES = pd.read_csv(os.path.join(PASS_DIR, 'shot_results.csv'), index_col=0).iloc[:, 0].to_dict()
+SHOT_RES = pd.read_csv(os.path.join(PASS_DIR, 'shot_results.csv'), index_col=0, keep_default_na=False).iloc[:, 0].to_dict()
 MINE = EV[EV['team_name'] == TEAM]
 T, H1, H2 = E['total'], E['halves']['1st half'], E['halves']['2nd half']
 PT, PH1, PH2 = M['total'], M['by_half']['1st half'], M['by_half']['2nd half']
@@ -703,7 +706,7 @@ def passing(pk, media_dir):
     S.append(pk.heading('Key pass list', page_break_before=True))
     kp = P[P['key_pass']].sort_values(['half', 't']).reset_index(drop=True)
     rows, hl = [], []
-    res_word = {'goal': 'Goal', 'on_target': 'On target', 'off_target': 'Off target', 'blocked': 'Blocked'}
+    res_word = {'goal': 'Goal', 'on_target': 'On target', 'off_target': 'Off target', 'blocked': 'Blocked', '': 'Not recorded'}
     for i, r in enumerate(kp.itertuples()):
         res = res_word.get(SHOT_RES.get(f'{r.half}|{r.chain_number}'), 'Not in shot log')
         cl = int(C[(C['half'] == r.half) & (C['chain_number'] == r.chain_number)]['completed_passes'].iloc[0])

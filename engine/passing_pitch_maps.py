@@ -34,7 +34,7 @@ PA = pd.read_csv(os.path.join(OUT, 'passes_enriched.csv'))
 P = PA[PA['completed']].copy()
 C = pd.read_csv(os.path.join(OUT, 'chains_enriched.csv'))
 M = json.load(open(os.path.join(OUT, 'passing_metrics.json')))
-SHOT_RESULT = pd.read_csv(os.path.join(OUT, 'shot_results.csv'), index_col=0).iloc[:, 0].to_dict()
+SHOT_RESULT = pd.read_csv(os.path.join(OUT, 'shot_results.csv'), index_col=0, keep_default_na=False).iloc[:, 0].to_dict()
 
 
 def clock(sec):
@@ -283,7 +283,7 @@ def pass_heatmap(half):
 # ---------------------------------------------------------------- 5. key passes
 SHOT_STYLE = {'goal': ('star', YELLOW, 'Goal'), 'on_target': ('circle', BLUE, 'On target'),
               'off_target': ('diamond', RED, 'Off target'), 'blocked': ('square', '#e5e7eb', 'Blocked'),
-              None: ('circle', 'white', 'Not in shot log')}
+              None: ('circle', 'white', 'Not in shot log'), '': ('circle', 'white', 'Not recorded')}   # '' = in the shot log, result not logged
 
 
 def key_pass_list():
@@ -316,12 +316,12 @@ def key_passes(half):
         tip = f"#{row['n']} {r.player_name} to {row['shooter'] or 'shooter not in shot log'}, {row['time']} - {lab.lower()}"
         lines.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="white" stroke-width="7" '
                      f'stroke-dasharray="26 16"/>')
-        rank = {'Blocked': 0, 'Not in shot log': 0, 'Off target': 1, 'On target': 2, 'Goal': 3}[lab]
+        rank = {'Blocked': 0, 'Not in shot log': 0, 'Not recorded': 0, 'Off target': 1, 'On target': 2, 'Goal': 3}[lab]
         shots.append((rank, f'<g><title>{tip}</title>{marker(x1, y1, shape, color, 0.8)}</g>'))
         marks.append(numbered(x0, y0, row['n'], 'white', r=60, tip=tip))
     present = {r['result'] for r in rows}
     leg = [(lambda x, y: numbered(x, y, '1', 'white', r=52), 'Key pass (list no.)')]
-    for res in ('goal', 'on_target', 'off_target', 'blocked', None):
+    for res in ('goal', 'on_target', 'off_target', 'blocked', None, ''):
         shape, color, lab = SHOT_STYLE[res]
         if lab in present:
             leg.append((lambda x, y, s=shape, c=color: marker(x, y, s, c, 0.8), lab))
